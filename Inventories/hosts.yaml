@@ -1,0 +1,398 @@
+# Name:    TopLevel  Inventories  hosts.yaml
+# Updated: 2025-02-24
+---
+
+all:  # keys must be unique, i.e. only one 'hosts' per group
+    hosts:  # Global
+
+        a-dummy:
+            ansible_host: 10.87.0.1
+
+        deb-01:         # 02:00:00:01:09:01
+            ansible_host: 10.87.1.71
+        deb-02:         # 02:00:00:01:09:02
+            ansible_host: 10.87.1.72
+        deb-03:         # 02:00:00:01:09:03
+            ansible_host: 10.87.1.73
+
+        devel-01:       # 02:00:00:01:09:07
+            ansible_host: 10.87.1.77
+        devel-11:       # 02:00:00:02:09:07
+            ansible_host: 10.87.1.78
+
+        dns-02:
+            ansible-host: 10.87.1.212
+
+        dock-m:         # 02:00:00:aa:22:01
+            ansible_host: 10.87.3.129
+
+        km-01:
+            ansible_host: 10.87.32.32
+            eth_mac: 02:00:00:30:00:01
+        km-02:
+            ansible_host: 10.87.32.33
+            eth_mac: 02:00:00:30:00:02
+        km-03:
+            ansible_host: 10.87.32.34
+            eth_mac: 02:00:00:30:00:03
+
+        kw-01:
+            ansible_host: 10.87.32.64
+            eth_mac: 02:00:00:30:01:01
+        kw-02:
+            ansible_host: 10.87.32.65
+            eth_mac: 02:00:00:30:01:02
+        kw-03:
+            ansible_host: 10.87.32.66
+            eth_mac: 02:00:00:30:01:03
+
+        lap-2023:
+            ansible_host: 10.87.1.81
+        lap-gar_01:
+            ansible_host: 10.87.1.82  # WiFi x
+        lap-zbook:
+            ansible_host: 10.87.1.83
+
+        linode-01:
+            ansible_host: 173.230.139.213
+
+        nas-01:
+            ansible_host: 10.87.1.90
+        nas-01A:
+            ansible_host: 10.87.1.91
+
+        pi-01:
+            ansible_host: 10.87.1.41  # (E)
+            # ansible_host: 10.87.2.41  # (W)
+        pi-02:
+            ansible_host: 10.87.1.42  # (E)
+            # ansible_host: 10.87.2.42  # (W)
+        pi-03:
+            ansible_host: 10.87.1.43  # (E)  B8:27:EB:A0:03:CF
+            # ansible_host: 10.87.2.43  # (W)  b8:27:eb:f5:56:9a
+        pi-04:
+            ansible_host: 10.87.1.44  # (E)  E4:5F:01:03:2B:7A
+            # ansible_host: 10.87.2.44  # (W)
+        pi-05:
+            ansible_host: 10.87.1.45
+        pi-06:
+            ansible_host: 10.87.1.46
+        pi-07:
+            ansible_host: 10.87.1.47
+        pi-08:
+            ansible_host: 10.87.1.48  # (E)
+            # ansible_host: 10.87.3.202  # (W)
+        pi-09:
+            ansible_host: 10.87.1.49 # (E)  dc:a6:32:37:33:bc
+            # ansible_host: 10.87.2.49 # (W)  dc:a6:32:37:33:c0
+        pi-10:
+            ansible_host: 10.87.1.50
+        # pi-11:
+        #     ansible_host: 10.87.1.51
+        #     # ansible_host: 10.87.20.43
+        pi-12:
+            # ansible_host: 10.87.3.199  # (E)  B8:27:EB:E0:A4:57
+            ansible_host: 10.87.1.52    # (W)  B8:27:EB:B5:F1:02
+        pi-13:
+            ansible_host: 10.87.1.53  # (E)
+            # ansible_host: 10.87.2.53  # (W)
+        pi-14:
+            ansible_host: 10.87.1.54
+        pi-15:
+            ansible_host: 10.87.1.55  # (E)
+            # ansible_host: 10.87.20.47  # (W)
+        pi-16:
+            ansible_host: 10.87.1.56  # (E)
+            # ansible_host: 10.87.2.56  # (W)
+        pi-17:
+            ansible_host: 10.87.1.57
+        pi-18:
+            ansible_host: 10.87.1.58  # (E)
+            # ansible_host: 10.87.2.58  # (W)
+        pi-19:
+            ansible_host: 10.87.1.59
+
+        pi-hole-01:
+            ansible_host: 10.87.3.100
+        pi-hole-03:
+            ansible_host: 10.87.1.203
+
+        proxy-01:
+            ansible_host: root@10.87.1.4
+            ansible_user: root
+        proxy-02:
+            ansible_host: root@10.87.1.5
+            ansible_user: root
+
+        suse-01:
+            ansible_host: 10.87.2.61
+
+        ubuntu-01:
+            ansible_host: 10.87.1.61
+        ubuntu-02:
+            ansible_host: 10.87.1.62
+        ubuntu-03:
+            ansible_host: 10.87.1.63
+        ubuntu-04:
+            ansible_host: 10.87.1.64
+        ubuntu-05:
+            ansible_host: 10.87.1.65
+        ubuntu-06:
+            ansible_host: 10.87.1.66
+
+        ubuntu-serv-01:
+            ansible_host: 10.87.2.11
+        ubuntu-serv-02:
+            ansible_host: 10.87.2.12
+        ubuntu-serv-03:
+            ansible_host: 10.87.2.13
+        ubuntu-serv-04:
+            ansible_host: 10.87.2.14
+#
+    vars:  # Global
+        group_all_var: value
+        ansible_user: briank
+        ansible_password: SuperSecretPassword
+        ansible_port: 22
+
+    children:   # key order does not matter, indentation does
+
+        aaa_group:
+            # hosts:
+            vars:
+                aaa_var:  aaa
+            children:
+                bbb_group:
+                    # hosts:
+                    vars:
+                        bbb_var:  bbb
+                    children:
+                        ccc_group:
+                            hosts:
+                                pi-06:
+                            vars:
+                                ccc_var:  ccc
+
+        kubernetes_group:
+            # hosts:
+            vars:
+                aaa_var:  aaa
+            children:
+                kubernetes_master_group:
+                    # hosts:
+                    vars:
+                        bbb_var:  bbb
+                    children:
+                        k_m__group:
+                            hosts:
+                                km-01:
+                kubernetes_worker_group:
+                    # hosts:
+                    vars:
+                        ddd_var:  ddd
+                    children:
+                        k_w_group:
+                            hosts:
+                                kw-01:
+                                kw-02:
+
+        all_group:
+            children:
+
+                deb_group:
+                    hosts:
+                        deb-01:
+                        deb-02:
+                        deb-03:
+
+                development_group:
+                    hosts:
+                        devel-01:
+                        devel-11:
+                        lap-2023:
+                        lap-gar-01:
+                        proxy-01:
+
+                docker_repo_group:
+                    hosts:
+                        devel-01:
+                        devel-11:
+
+                docker_swarm_group:
+                    hosts:
+                        dock-m:
+                        deb-01:
+
+                laptop_group:
+                    hosts:
+                        lap-2023:
+                        lap-gar-01:
+                        # lap-zbook:
+
+                lxc_group:
+                    hosts:
+                        pi-hole-01:
+
+                mpd_server_group:
+                    hosts:
+                        pi-07:  # Connected to Onkyo Zone 1 and Zone 2
+
+                mpd_client_group:
+                    hosts:
+                        deb-02:
+
+                pi_group:
+                    hosts:
+                        pi-01:
+                        # pi-02:
+                        pi-03:
+                        pi-04:
+                        # pi-05:
+                        # pi-06:
+                        pi-07:
+                        pi-08: # Octoprint
+                        # pi-09:
+                        # pi-10:
+                        # pi-11:
+                        pi-12:
+                        pi-13:
+                        # pi-14:
+                        pi-15:
+                        pi-16:
+                        # pi-17:
+                        # pi-18:
+                        # pi-19:
+
+                printer_group: # 3D and paper printer utilities
+                    hosts:
+                        deb-03:
+
+                proxy_node_group:
+                    hosts:
+                        proxy-01:
+                        proxy-02:
+
+                suse_group:
+                    hosts:
+                        suse-01:
+
+                ubuntu_group:
+                    hosts:
+                        ubuntu-01:
+                        ubuntu-02:
+                        ubuntu-03:
+                        ubuntu-04:
+                        ubuntu-05:
+                        ubuntu-06:
+
+                ubuntu_serv_group:
+                    hosts:
+                        ubuntu-serv-01:
+                        ubuntu-serv-02:
+                        ubuntu-serv-03:
+                        ubuntu-serv-04:
+
+# Functional groups
+        dashboard_group:
+            hosts:
+                ubuntu-06:
+                # ubuntu-serv-01:
+
+        database_group:
+            hosts:
+                ubuntu-01:
+
+        ddns_group:
+            hosts:
+                ubuntu-01:
+
+        # dns_host_group:
+        #     hosts:
+        #         dns-01:
+
+        gitlab_group:
+            hosts:
+                ubuntu-03:
+
+        guacamole_group:
+            hosts:
+                ubuntu-03:
+
+        homeassistant_group:
+            hosts:
+                ubuntu-02:
+                # ubuntu-serv-02:
+
+        # laptop_group:
+        #     hosts:
+        #         lap-2023:
+        #         lap-zbook:
+        #         lap-gar_01:
+
+        mqtt_host_group:
+            hosts:
+                ubuntu-02:
+                ubuntu-serv-02:
+
+        netbox_group:
+            hosts:
+                ubuntu-04:
+
+        octoprint_group:
+            hosts:
+                pi-08:
+
+        pihole_group:
+            hosts:
+                ubuntu-02:
+                pi-hole-01:
+
+        portainer_master_group:
+            hosts:
+                ubuntu-01:
+
+        portainer_agent_group:
+            hosts:
+                ubuntu-02:
+                ubuntu-03:
+                #ubuntu-05:
+
+        sdr_group:
+            hosts:
+                pi-12:
+                pi-16:
+
+        ups_group:
+            # These are the computer or VM that control the UPS
+            hosts:
+                ubuntu-serv-04:
+
+        website_group:
+            hosts:
+                deb-01:
+
+        wireguard_group:
+            hosts:
+                devel-01:
+                devel-11:
+                deb-01:
+                linode-01:
+                pi-04:
+
+        xyz_sample_group:
+            hosts:
+                ubuntu-02:  # same host as above, additional group membership
+            vars:
+                group_last_var: value
+
+
+        prox_01_vms_group:
+            children:
+                ubuntu_serv_vms:
+
+        prox_02_vms_group:
+            children:
+                ubuntu_vms:
+                deb_vms:
+
+### END DBK

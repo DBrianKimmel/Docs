@@ -1,0 +1,24 @@
+# Name:     host_vars  pi-12.yaml
+# Updated:  2024-05-14
+
+# system        Raspberry Pi 4 Model B Rev 1.2
+# Memory        1799MiB System memory
+---
+
+has_Waveshare_PoE_HAT_B: true
+
+extra_packages:
+  - lshw
+  - build-essential
+  - git
+  - curl
+
+features:
+  - waveshare_poe_hat
+
+install_roles:
+  snmp:
+    location: Office desk
+    community: pinkpoppy
+
+### END DBK

@@ -1,0 +1,62 @@
+# Name:  loggers.yaml
+# Updated: 2023-02-09
+
+# https://docs.python.org/3/library/logging.config.html#logging-config-dictschema
+# https://docs.python.org/3/library/logging.config.html#logging.config.dictConfig
+# https://docs.python.org/3/howto/logging-cookbook.html#logging-cookbook
+---
+
+version: 1
+
+# Define the various formatters we can use
+#formatters:
+    # <id of formatter>
+        # format
+        # datefmt
+        # style
+        # validate
+#    simple:
+#        format: '%(asctime)-25s - %(name)s - %(levelname)s - %(message)s'
+#    brief:
+#        format: '%(message)s'
+#    default:
+#        format: '%(asctime)s %(levelname)-8s %(name)-15s %(message)s'
+#        datefmt: '%Y-%m-%d %H:%M:%S'
+
+# Filters
+
+# Define all the handlers
+#handlers:
+    # <id of handler>
+        # class (mandatory). This is the fully qualified name of the handler class.
+        # level (optional).
+        # formatter (optional). The id of the formatter for this handler.
+        # filters (optional). A list of ids of the filters for this handler.
+
+#    console:
+#        class: logging.StreamHandler
+#        level: DEBUG
+#        formatter: simple
+#        #filters: [allow_foo]
+#        stream: ext://sys.stdout
+
+#    file_handler:
+#        class : logging.handlers.FileHandler
+#        filename: omada.log
+#        formatter: simple
+
+#loggers:
+#    omadaSetup:
+#        level: DEBUG
+#        handlers: [file_handler, console]
+#        propagate: no
+
+#root:
+#    level: DEBUG
+#    handlers: [file_handler]
+
+#omadaSetup:
+#    level: DEBUG
+#    handlers: [file_handler]
+
+### END DBK

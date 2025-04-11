@@ -1,0 +1,24 @@
+# Name:     host_vars  deb-01.yaml
+# Updated:  2025-01-18
+---
+
+install_roles:
+  automount:
+  - NetBackup
+  - Projects
+  docker:
+    - reverse_proxy
+  snmp:
+    location: VM in proxy-02
+    community: pinkpoppy
+  tailscale:
+    - keys_expire: false
+    - ssh: true
+    - subnet_router: true
+    - tags: server
+
+wireguard_config:
+  role: secondary  # secondary, none
+  network: 10.12.14.21/24
+
+### END DBK

@@ -1,0 +1,21 @@
+# Name:     pi-01.yaml
+# Updated:  2025-02-23
+#
+#    product: Raspberry Pi 2 Model B Rev 1.1
+#    serial: 0000000046ed90e9
+#    width: 32 bits
+#    capabilities: smp
+#    OS: Raspbian GNU/Linux 11 (bullseye)
+
+---
+
+configure_networking:
+  management: dhcpcd
+ # resolver: systemd #  systemd, resolvconf, tailscale, file
+
+extra_packages:
+  - lshw
+
+install_roles:
+
+### END DBK

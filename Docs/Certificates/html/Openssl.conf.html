@@ -1,0 +1,469 @@
+<!DOCTYPE html>
+<html>
+<head>
+ <link href="../phildev.css" rel="stylesheet" type="text/css"/>
+ <title>Openssl.conf</title>
+</head>
+
+<body>
+
+<div class="body">
+
+<h1>Openssl.conf Walkthru</h1>
+
+<p>
+The man page for openssl.conf covers syntax, and in some cases specifics. But most options are documented in in the man pages of the subcommands they relate to, and its hard to get a full picture of how the config file works. This page aims to provide that.</p>
+
+<p>
+Let's start with how the file is structured. For starters, it's an INI-type file, which means sections begin with <code>[section_name]</code> and run until the next section begins. Anything within a section is a simple <code>key=value</code> pair.</p>
+
+<p>
+There is one additional caveat. Sometimes a key's value is expected to be a section name. This means there is no finite list of possible sections that the parser understands.</p>
+
+<p>
+So let's get started...</p>
+
+<pre class="conf">
+[ ca ]
+default_ca      = CA_default
+</pre>
+
+<p>
+The "ca" section defines the way the CA acts when using the <code>ca</code> command to sign certificates. However, the only thing that should be in the CA section is the name of the default CA's section. This "default" section to use can be overridden by passing <code>-name</code> to <code>ca</code>.</p>
+
+<pre class="conf">
+[ CA_default ]
+dir             = /var/ca
+</pre>
+
+<p>
+Here we start our CA_default section and defined a variable to hold our base directory. "dir" is not a key that openssl recognizes, so it's just a varible.</p>
+
+<pre class="conf">
+certs		= $dir/certsdb
+new_certs_dir	= $certs
+database	= $dir/index.txt
+certificate	= $dir/cacert.pem
+private_key	= $dir/private/cakey.pem
+serial		= $dir/serial
+crldir		= $dir/crl
+crlnumber	= $dir/crlnumber
+crl		= $crldir/crl.pem
+RANDFILE	= $dir/private/.rand
+</pre>
+
+
+<dl>
+<dt>certs / new_certs_dir</dt>
+<dd>Depending on version, one or the other of these may be used, so we assign one a value and assign it to the other. This is, as you might expect, where certs go after we sign them.</dd>
+
+<dt>database</dt>
+<dd>This is the database of signed certificates. Openssl uses this internally to keep track of things.</dd>
+
+<dt>certificate</dt>
+<dd>CA certificate</dd>
+
+<dt>private_key</dt>
+<dd>CA private key</dd>
+
+<dt>serial</dt>
+<dd>The serial number which the CA is currently at. <em>You should not initialize this with a number!</em> instead, use the <code>-create_serial</code> option, as mentioned in our <a href="creating_ca.html">Creating a CA</a> page.</dd>
+
+<dt>crldir</dt>
+<dd>This isn't a config option to openssl, so it's just defining a variable like $dir</dd>
+
+<dt>crlnumber</dt>
+<dd>This is the serial number, but for CRLs</dd>
+
+<dt>crl</dt>
+<dd>The current CRL</dd>
+
+<dt>RANDFILE</dt>
+<dd>This is a random file to read/write random data to/from.</dd>
+</dl>
+
+<pre class="conf">
+x509_extensions = usr_cert
+</pre>
+
+<p>
+This defines the section in the file to find the x509v3 extensions to be added to signed certificates.</p>
+
+<pre class="conf">
+copy_extensions	= copy
+</pre>
+
+<p>
+When acting as a CA, we want to honor the extensions that are requested. Note that you do <em>not</em> want <code>copyall</code> here as it's a security risk and should only be used if you really know what you're doing.</p>
+
+<pre class="conf">
+name_opt        = ca_default
+cert_opt        = ca_default
+</pre>
+
+<p>
+These simply define the way that the name and certificate information are displayed to you for "confirmation" before signing a certificate and should be left as-is.</p>
+
+<pre class="conf">
+default_days    = 365
+default_crl_days= 30
+</pre>
+
+<p>
+The default life for a certificate and a CRL.</p>
+
+<pre class="conf">
+default_md      = sha1
+preserve        = no
+</pre>
+
+<p>
+The default digest algorithm - this can be left alone unless you know what you're doing - and whether or not to preserve the DN. Preserving the DN is a site-specific thing: if you want all your certs to have the same DN order, than so "no" here and openssl will re-order the attributes in the DNs of CSRs to make them consistent. However, if you want to let people determind the order of their DN, set this to "yes."</p>
+
+<pre class="conf">
+policy          = policy_match
+</pre>
+
+<p>
+This is the default policy section to use if none is specified.</p>
+
+<pre class="conf">
+[ policy_match ]
+countryName             = match
+stateOrProvinceName     = match
+localityName            = supplied
+organizationName        = match
+organizationalUnitName  = optional
+commonName              = supplied
+emailAddress            = optional
+</pre>
+
+<p>
+In the "policy_match" policy, all fields listed as "match" must contain the exact same contents as that field in the CA's DN. All fields listed as "supplied" must be present. All fields listed as "optional" are allowed, but not required to be there. Anything allowed must be listed! So this policy requires the same country, State, and Organization name as the CA for all certs it signs.</p>
+
+<pre class="conf">
+[ policy_anything ]
+countryName             = optional
+stateOrProvinceName     = optional
+localityName            = optional
+organizationName        = optional
+organizationalUnitName  = optional
+commonName              = supplied
+emailAddress            = optional
+</pre>
+
+<p>
+Here we define a "policy_anything" policy where we accept anything, and only require a CN. We can refer to this with a <code>-policy policy_anything</code>.</p>
+
+<p>
+At this point, we officially leave the <code>ca</code> area, and move into <code>req</code>.</p>
+
+<pre class="conf">
+[ req ]
+default_bits            = 2048
+default_keyfile         = privkey.pem
+distinguished_name      = req_distinguished_name
+attributes              = req_attributes
+x509_extensions		= v3_ca
+req_extensions		= v3_req
+</pre>
+
+<p>
+Here we define the section for the <code>req</code> command. We define the default size, the name of the keyfile, the section that defines how to form the DN, what attributes to put in the request, and the section that defines what x509 extensions to request. Note there is a <code>req_extensions</code> where you can define a section that includes req extensions as well.</p>
+
+<pre class="conf">
+string_mask = nombstr
+</pre>
+
+<p>
+This defines what kind of strings to accept. nombstr is basically non-UTF, printable strings. See the man page for details.</p>
+
+<p>
+We're now done with the <code>req</code> section and move onto <code>req_distinguished_name</code>, which as you'll recall is just value we assigned to the <code>distinguished_name</code> key in <code>req</code>. Again, this will define how to form the DN.</p>
+
+<pre class="conf">
+[ req_distinguished_name ]
+countryName                     = Country Name (2 letter code)
+countryName_default             = US
+countryName_min                 = 2
+countryName_max                 = 2
+
+stateOrProvinceName             = State or Province Name (full name)
+stateOrProvinceName_default     = California
+
+localityName                    = Locality Name (eg, city)
+localityName_default            = Los Angeles
+</pre>
+
+<p>
+This says that <code>countryName</code>'s description is "Country Name (2 letter code)", it's default is "US" and that it's min and max is 2 letters. We also provide a description and default for <code>stateOrProvinceName</code> and <code>localityName</code>, but define no size restrictions for them.</p>
+
+<pre class="conf">
+0.organizationName              = Organization Name (eg, company)
+0.organizationName_default      = ABCDEF Corporation
+</pre>
+
+<p>
+This works similar to the above, except that starting with a "0." denotes that this is the first entry for <code>organizationName</code>. Since it can be a multi-valued field, you have to define which one you're referring to. Here we'll only allow one.</p>
+
+<pre class="conf">
+organizationalUnitName          = Organizational Unit Name (eg, section)
+
+commonName                      = Common Name (eg, YOUR name)
+commonName_max                  = 64
+
+emailAddress                    = Email Address
+emailAddress_max                = 64
+</pre>
+
+<p>
+Here we specify a description (but no default) for <code>organizationalUnitName</code> and a description and max size for <code>commonName</code>, and <code>emailAddress</code>. This ends the <code>req_distinguished_name</code> section, and thus what we can put in the DN.</p>
+
+<pre class="conf">
+[ req_attributes ]</pre>
+
+<p>
+This would define extra attributes for our requests such as Challenge Passwords. I keep this section empty, but <b>it must exist</b>!</p>
+
+<pre class="conf">
+[ usr_cert ]
+basicConstraints = CA:false
+subjectKeyIdentifier = hash
+authorityKeyIdentifier = keyid,issuer
+</pre>
+
+<p>
+The <code>usr_cert</code>, like <code>req_distinguished_name</code> was simply defined above. We previously did, <code>x509_extensions = usr_cert</code>, denoting the place to find the x509 extensions to put in certificates we'll be signing is <code>usr_cert</code>. You should refer to <a href="extensions.html">Extensions page</a> for details on these extensions.</p>
+
+<p>
+The first x509 extension we set is <code>basicConstraints</code>, and we provide it a value of <code>CA:false</code> which, as you might have guessed, says the certificate cannot be used as a CA. Next we set <code>subjectKeyIdentifier</code> to <code>hash</code> - this means the method for finding the SKI is to hash the public key. We then define <code>authorityKeyIdentifier</code> as <em>both</em> the SKI of the CA that signed us, and the issuer of the CA that signed us (<code>keyid</code> and <code>issue</code> respectively).</p>
+
+<pre class="conf">
+[ v3_req ]
+subjectAltName = email:move</pre>
+
+<p>
+This section defines x509v3 extensions to request in our requests. We always want to put email addresses here instead of the DN, as it's PKIX compliant. If you want a PKIX complaint CA, be sure to see the <a href="creating_ca.html">Creating a CA page</a></p>
+
+<pre class="conf">
+[ v3_ca ]
+subjectKeyIdentifier=hash
+authorityKeyIdentifier=keyid:always,issuer:always
+basicConstraints = CA:true
+</pre>
+
+<p>
+This section is used to define what extensions to use when signing a CA, and you would use this sectin (instead of the <code>usr_cert</code>, the previously defined default), by specifying <code>-extensions v3_ca</code> on the <code>ca</code> command line.</p>
+
+<p>
+Here, we define the same extensions as we did in <code>usr_cert</code>, but with some different values. First, we specifically require our AKI settings (if we can't get access to the required information, we'll fail) and our <code>basicConstraints</code> sets CA to true instead of false.</p>
+
+<p>
+That's it! Now, here's a sample openssl.conf with comments:</p>
+
+<pre class="conf">
+HOME                    = .
+RANDFILE                = $ENV::HOME/.rnd
+
+####################################################################
+# CA Definition
+[ ca ]
+default_ca      = CA_default            # The default ca section
+
+####################################################################
+# Per the above, this is where we define CA values
+[ CA_default ]
+
+dir             = .                     # Where everything is kept
+certs           = $dir/certsdb          # Where the issued certs are kept
+new_certs_dir   = $certs                # default place for new certs.
+database        = $dir/index.txt        # database index file.
+certificate     = $dir/cacert.pem       # The CA certificate
+private_key     = $dir/private/cakey.pem# The private key
+serial          = $dir/serial           # The current serial number
+RANDFILE        = $dir/private/.rand    # private random number file
+
+crldir          = $dir/crl
+crlnumber       = $dir/crlnumber        # the current crl number
+crl             = $crldir/crl.pem       # The current CRL
+
+# By default we use "user certificate" extensions when signing
+x509_extensions = usr_cert              # The extentions to add to the cert
+
+# Honor extensions requested of us
+copy_extensions	= copy
+
+# Comment out the following two lines for the "traditional"
+# (and highly broken) format.
+name_opt        = ca_default            # Subject Name options
+cert_opt        = ca_default            # Certificate field options
+
+# Extensions to add to a CRL. Note: Netscape communicator chokes on V2 CRLs
+# so this is commented out by default to leave a V1 CRL.
+# crlnumber must also be commented out to leave a V1 CRL.
+#crl_extensions        = crl_ext
+default_days    = 365                   # how long to certify for
+default_crl_days= 30                    # how long before next CRL
+default_md      = sha1                  # which md to use.
+preserve        = no                    # keep passed DN ordering
+
+# A few difference way of specifying how similar the request should look
+# For type CA, the listed attributes must be the same, and the optional
+# and supplied fields are just that :-)
+policy          = policy_match
+
+####################################################################
+# The default policy for the CA when signing requests, requires some
+# resemblence to the CA cert
+#
+[ policy_match ]
+countryName             = match         # Must be the same as the CA
+stateOrProvinceName     = match         # Must be the same as the CA
+organizationName        = match         # Must be the same as the CA
+organizationalUnitName  = optional      # not required
+commonName              = supplied      # must be there, whatever it is
+emailAddress            = optional      # not required
+
+####################################################################
+# An alternative policy not referred to anywhere in this file. Can
+# be used by specifying '-policy policy_anything' to ca(8).
+#
+[ policy_anything ]
+countryName             = optional
+stateOrProvinceName     = optional
+localityName            = optional
+organizationName        = optional
+organizationalUnitName  = optional
+commonName              = supplied
+emailAddress            = optional
+
+####################################################################
+# This is where we define how to generate CSRs
+[ req ]
+default_bits            = 2048
+default_keyfile         = privkey.pem
+distinguished_name      = req_distinguished_name # where to get DN for reqs
+attributes              = req_attributes         # req attributes
+x509_extensions		= v3_ca  # The extentions to add to self signed certs
+req_extensions		= v3_req # The extensions to add to req's
+
+# This sets a mask for permitted string types. There are several options. 
+# default: PrintableString, T61String, BMPString.
+# pkix   : PrintableString, BMPString.
+# utf8only: only UTF8Strings.
+# nombstr : PrintableString, T61String (no BMPStrings or UTF8Strings).
+# MASK:XXXX a literal mask value.
+# WARNING: current versions of Netscape crash on BMPStrings or UTF8Strings
+# so use this option with caution!
+string_mask = nombstr
+
+
+####################################################################
+# Per "req" section, this is where we define DN info
+[ req_distinguished_name ]
+countryName                     = Country Name (2 letter code)
+countryName_default             = US
+countryName_min                 = 2
+countryName_max                 = 2
+
+stateOrProvinceName             = State or Province Name (full name)
+stateOrProvinceName_default     = California
+
+localityName                    = Locality Name (eg, city)
+localityName_default            = Hawthorne
+
+0.organizationName              = Organization Name (eg, company)
+0.organizationName_default      = PhilNet
+
+organizationalUnitName          = Organizational Unit Name (eg, section)
+
+commonName                      = Common Name (eg, YOUR name)
+commonName_max                  = 64
+
+emailAddress                    = Email Address
+emailAddress_max                = 64
+
+
+####################################################################
+# We don't want these, but the section must exist
+[ req_attributes ]
+#challengePassword              = A challenge password
+#challengePassword_min          = 4
+#challengePassword_max          = 20
+#unstructuredName               = An optional company name
+
+
+####################################################################
+# Extensions for when we sign normal certs (specified as default)
+[ usr_cert ]
+
+# User certs aren't CAs, by definition
+basicConstraints=CA:false
+
+# Here are some examples of the usage of nsCertType. If it is omitted
+# the certificate can be used for anything *except* object signing.
+# This is OK for an SSL server.
+#nsCertType = server
+# For an object signing certificate this would be used.
+#nsCertType = objsign
+# For normal client use this is typical
+#nsCertType = client, email
+# and for everything including object signing:
+#nsCertType = client, email, objsign
+# This is typical in keyUsage for a client certificate.
+#keyUsage = nonRepudiation, digitalSignature, keyEncipherment
+
+# PKIX recommendations harmless if included in all certificates.
+subjectKeyIdentifier=hash
+authorityKeyIdentifier=keyid,issuer
+
+# This stuff is for subjectAltName and issuerAltname.
+# Import the email address.
+#subjectAltName=email:copy
+# An alternative to produce certificates that aren't
+# deprecated according to PKIX.
+#subjectAltName=email:move
+
+
+####################################################################
+# Extension for requests
+[ v3_req ]
+# Lets at least make our requests PKIX complaint
+subjectAltName=email:move
+
+
+####################################################################
+# An alternative section of extensions, not referred to anywhere
+# else in the config. We'll use this via '-extensions v3_ca' when
+# using ca(8) to sign another CA.
+#
+[ v3_ca ]
+
+# PKIX recommendation.
+subjectKeyIdentifier=hash
+authorityKeyIdentifier=keyid:always,issuer:always
+
+# This is what PKIX recommends but some broken software chokes on critical
+# extensions.
+#basicConstraints = critical,CA:true
+# So we do this instead.
+basicConstraints = CA:true
+
+# Key usage: this is typical for a CA certificate. However since it will
+# prevent it being used as an test self-signed certificate it is best
+# left out by default.
+# keyUsage = cRLSign, keyCertSign
+
+# Some might want this also
+# nsCertType = sslCA, emailCA
+
+# Include email address in subject alt name: another PKIX recommendation
+#subjectAltName=email:move
+# Copy issuer details
+#issuerAltName=issuer:copy
+</pre>
+<br/>
+
+</div>
+</body>
+</html>

@@ -1,0 +1,64 @@
+# Name:     pi-16.yaml
+# Updated:  2024-08-13
+
+# pi-16-pp
+#     description: Computer
+#     product: Raspberry Pi 4 Model B Rev 1.4
+#     serial: 10000000c38067ba
+#     width: 64 bits
+#     capabilities: smp cp15_barrier setend swp tagged_addr_disabled
+    # *-memory
+    #       description: System memory
+    #       size: 7809MiB
+    # *-disk
+    #       description: SCSI Disk
+    #       product: Tech
+    #       vendor: JMicron
+    #       logical name: /dev/sda
+    #       size: 238GiB (256GB)
+    #       capabilities: gpt-1.00 partitioned partitioned:gpt
+    #       configuration: ansiversion=6 guid=122de396-12a0-4f88-8268-35e5d34198ae logicalsectorsize=512 sectorsize=4096
+#            *-volume:0
+#                 description: data partition
+#                 physical id: 1
+#                 logical name: /dev/sda1
+#                 serial: 9af68b40-bed8-4dd0-b3c9-884d2a491420
+#                 capacity: 255MiB
+#            *-volume:1
+#                 description: EXT4 volume
+#                 logical name: /dev/sda2
+#                 serial: 352ed1b1-4a1e-4cc5-b0e3-c9c3cb34215d
+#                 size: 16GiB
+#            *-volume:2
+#                 description: EXT4 volume
+#                 vendor: Linux
+#                 logical name: /dev/sda3
+#                 logical name: /
+#                 serial: 33ad9dc7-82c8-4f49-9521-b0590044d68c
+#                 size: 16GiB
+#            *-volume:3
+#                 description: EFI partition
+#                 physical id: 4
+#                 logical name: /dev/sda4
+#                 serial: X7LxNz-0G1w-ZAAi-uiXQ-WwWK-ZEvR-r6R16z
+#                 size: 206GiB
+#                 capabilities: lvm2
+
+---
+
+has_Waveshare_PoE_HAT_B: true
+
+run_services:
+  - vnc
+  - ssh
+
+configure_networking:
+  # management: netplan #  netplan, dhcpd, NetworkManager
+  resolver: systemd
+
+install_roles:
+  snmp:
+    location: Office, Desktop
+    community: pinkpoppy
+
+### END DBK

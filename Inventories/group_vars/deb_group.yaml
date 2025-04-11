@@ -1,0 +1,15 @@
+# Name:     group_vars  deb_group.yaml
+# Updated:  2024-08-24
+
+# What does this do?
+---
+
+group_deb_member: true
+install_network_interface: false
+
+docker_repo_packages:
+  - docker.io
+  - docker-compose
+  - docker-compose-v2
+
+### END DBK

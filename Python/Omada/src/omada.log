@@ -1,0 +1,1080 @@
+2023-06-18 10:02:12,749 INFO   appOmada       17    appOmada                Importing appOmada now.
+2023-06-18 10:02:13,372 INFO   appPostgres    14    appPostgres             Importing appPostgres now.
+2023-06-18 10:02:17,758 INFO   routes         10    appWeb                  Importing routes now.
+2023-06-18 10:02:17,778 INFO   middlewares    23    appWeb                  Importing middlewares now.
+2023-06-18 10:02:17,779 INFO   appWeb         20    appWeb                  Importing appWeb now.
+2023-06-18 10:02:18,244 INFO   appMain        74    appMain                 appMain.main_app() starting at 10:02:18
+2023-06-18 10:02:18,245 DEBUG  appMain        76    appMain                 Config: {'postgres': {'database': 'pink_poppy', 'user': 'netuser', 'password': 'admin', 'host': '172.16.23.11', 'port': 5432, 'minsize': 1, 'maxsize': 5}, 'omada': {'host': '172.16.252.2', 'baseurl': 'https://172.16.252.2', 'site': 'Default', 'username': 'briank', 'password': 'xxx', 'verify': False, 'debug': False, 'warnings': False, 'verbose': False}, 'web': {'host': 'localhost'}}
+2023-06-18 10:02:18,245 INFO   appMain        64    appMain                 Started at 10:02:18
+2023-06-18 10:02:18,252 INFO   appMain        50    appMain                 Starting AppWeb Server now 10:02:18
+2023-06-18 10:02:18,259 INFO   appWeb         29    appWeb                  Running appWeb module at 10:02:18
+2023-06-18 10:02:18,277 DEBUG  appWeb         36    appWeb                  Config: {'host': 'localhost'}
+2023-06-18 10:02:18,277 INFO   routes         20    appWeb                  Setting up routes now.
+2023-06-18 10:02:18,284 INFO   middlewares    47    appWeb                  Setting up middlewares now.
+2023-06-18 10:02:18,284 INFO   appMain        43    appMain                 Starting Postgres App 10:02:18
+2023-06-18 10:02:18,291 INFO   appPostgres    17    appPostgres             Running appPostgres module now. 10:02:18
+2023-06-18 10:02:18,298 DEBUG  appPostgres    18    appPostgres             Config: {'postgres': {'database': 'pink_poppy', 'user': 'netuser', 'password': 'admin', 'host': '172.16.23.11', 'port': 5432, 'minsize': 1, 'maxsize': 5}, 'omada': {'host': '172.16.252.2', 'baseurl': 'https://172.16.252.2', 'site': 'Default', 'username': 'briank', 'password': 'xxxxxxx', 'verify': False, 'debug': False, 'warnings': False, 'verbose': False}, 'web': {'host': 'localhost'}}
+2023-06-18 10:02:18,310 INFO   appMain        36    appMain                 Starting Omada API App 10:02:18
+2023-06-18 10:02:18,312 INFO   appOmada       22    appOmada                Running appOmada module now. 10:02:18
+2023-06-18 10:02:18,323 DEBUG  appOmada       25    appOmada                Config: {'postgres': {'database': 'pink_poppy', 'user': 'netuser', 'password': 'admin', 'host': '172.16.23.11', 'port': 5432, 'minsize': 1, 'maxsize': 5}, 'omada': {'host': '172.16.252.2', 'baseurl': 'https://172.16.252.2', 'site': 'Default', 'username': 'briank', 'password': 'xxxxx', 'verify': False, 'debug': False, 'warnings': False, 'verbose': False}, 'web': {'host': 'localhost'}}
+2023-06-18 10:02:18,323 DEBUG  login          166   login                   Login init Omada Data:
+	BaseUrl: https://172.16.252.2
+	Current User: {}
+
+2023-06-18 10:02:18,326 DEBUG  connectionpool 1014  urllib3.connectionpool  Starting new HTTPS connection (1): 172.16.252.2:443
+2023-06-18 10:02:18,487 DEBUG  connectionpool 473   urllib3.connectionpool  https://172.16.252.2:443 "GET /api/info HTTP/1.1" 200 None
+2023-06-18 10:02:19,672 DEBUG  connectionpool 473   urllib3.connectionpool  https://172.16.252.2:443 "POST /ad34197ceafee03ceb999a9668ed7683/api/v2/login HTTP/1.1" 200 None
+2023-06-18 10:02:19,753 DEBUG  connectionpool 473   urllib3.connectionpool  https://172.16.252.2:443 "GET /ad34197ceafee03ceb999a9668ed7683/api/v2/users/current HTTP/1.1" 200 None
+2023-06-18 10:02:19,846 DEBUG  connectionpool 473   urllib3.connectionpool  https://172.16.252.2:443 "GET /ad34197ceafee03ceb999a9668ed7683/api/v2/sites/6352bf36ba8c220ebd101513/setting HTTP/1.1" 200 None
+2023-06-18 10:02:19,847 DEBUG  login          171   login                   Login:
+Settings:
+	omadacId: id
+	Primary: True
+	Name: Default
+
+
+2023-06-18 10:02:19,923 DEBUG  connectionpool 473   urllib3.connectionpool  https://172.16.252.2:443 "GET /ad34197ceafee03ceb999a9668ed7683/api/v2/users/current HTTP/1.1" 200 None
+2023-06-18 10:02:19,926 DEBUG  users          57    users                   CurrentUser
+Current User:
+	Type:  0    briank
+	Email: 	d.briankimmel@gmail.com
+	UnKnown: 	{'roleId': 'master_admin_id', 'roleName': 'Master Administrator', 'privilege': {'sites': [{'name': 'Default', 'key': '6352bf36ba8c220ebd101513'}], 'lastVisited': '6352bf36ba8c220ebd101513', 'all': True}, 'view': 0, 'root': True}
+
+2023-06-18 10:02:19,993 DEBUG  connectionpool 473   urllib3.connectionpool  https://172.16.252.2:443 "GET /ad34197ceafee03ceb999a9668ed7683/api/v2/sites?_=1687111339931&token=e5a1078a8b5f4330812de636cc5207ac&currentPage=1&currentPageSize=10 HTTP/1.1" 200 None
+2023-06-18 10:02:19,994 DEBUG  sites          66    sites                   Site Data   Sites:
+	Name:       Default   6352bf36ba8c220ebd101513
+	Region:     United States   America/New_York
+	Rest:       {'primary': True, 'alertNum': 0, 'wan': True, 'lan': True, 'lanDeviceConnectedNum': 7, 'lanDeviceDisconnectedNum': 0, 'wlan': True, 'wlanDeviceConnectedNum': 3, 'wlanDeviceDisconnectedNum': 0, 'wlanDeviceIsolatedNum': 0, 'lanUserNum': 44, 'wlanUserNum': 22, 'lanGuestNum': 0, 'wlanGuestNum': 1, 'unplaced': False, 'wirelessUpgrade': False, 'wiredUpgrade': False, 'scenario': 'Homelab', 'deviceAccount': {'username': 'briank', 'password': xxxxx}}
+
+2023-06-18 10:02:20,072 DEBUG  connectionpool 473   urllib3.connectionpool  https://172.16.252.2:443 "GET /ad34197ceafee03ceb999a9668ed7683/api/v2/sites/6352bf36ba8c220ebd101513/clients?filters.active=true&_=1687111340000&token=e5a1078a8b5f4330812de636cc5207ac&currentPage=1&currentPageSize=10 HTTP/1.1" 200 None
+2023-06-18 10:02:20,075 DEBUG  clients        204   clients                 Client Data   Client Info:
+	Name:       Camera-05    DefaultHostname
+	Mac:        EC-71-DB-0C-7E-E1    172.16.8.5
+	Connect:    2    switch    unknown
+	Last Seen   2023-06-18 10:02:14.554000
+	Uptime      3 days, 19:16:52
+	** Switch -----
+	Name:       Sw-16 O-Rack-01  34-60-F9-EF-C6-26
+	Port:       5
+	Vlan:       1	Admin	0
+	Rest:
+
+2023-06-18 10:02:20,080 DEBUG  clients        204   clients                 Client Data   Client Info:
+	Name:       PfSense FW    DefaultHostname
+	Mac:        26-57-52-D6-A3-5C    DefaultIp
+	Connect:    2    switch    unknown
+	Last Seen   2023-06-18 10:02:08.938000
+	Uptime      3 days, 19:08:12
+	** Switch -----
+	Name:       Sw-17  G-Rack-03  14-EB-B6-CE-DD-CF
+	Port:       2
+	Vlan:       1	Admin	0
+	Rest:
+
+2023-06-18 10:02:20,086 DEBUG  clients        204   clients                 Client Data   Client Info:
+	Name:       raspberrypi    pi-12
+	Mac:        DC-A6-32-AE-2B-AE    172.16.2.12
+	Connect:    2    switch    unknown
+	Last Seen   2023-06-18 10:01:57.174000
+	Uptime      3 days, 19:17:16
+	** Switch -----
+	Name:       Sw-14  O-desk  34-60-F9-EE-3A-69
+	Port:       2
+	Vlan:       1	Admin	0
+	Rest:       {'ipv6List': ['fd44:f900:da2b:79ea:a5fe:b99c:b09:589d']}
+
+2023-06-18 10:02:20,094 DEBUG  clients        207   clients                 Client Data   Client Info:
+	Name:       shelly-01    shelly1-8CAAB56DE249
+	Mac:        8C-AA-B5-6D-E2-49    172.16.15.101
+	Connect:    1    ap    unknown
+	Last Seen   2023-06-18 10:01:50.255000
+	Uptime      3 days, 19:16:21
+	** Access Point -----
+	Name:       Default
+	Mac:        Default
+	SSID:       PinkPoppyMain 	Ap-13 Lanai
+	Rssi:       -75
+	Rest:
+
+2023-06-18 10:02:20,100 DEBUG  clients        204   clients                 Client Data   Client Info:
+	Name:       pi-19-E    DefaultHostname
+	Mac:        B8-27-EB-35-89-31    172.16.2.19
+	Connect:    2    switch    unknown
+	Last Seen   2023-06-18 10:02:14.554000
+	Uptime      3 days, 19:17:19
+	** Switch -----
+	Name:       Sw-16 O-Rack-01  34-60-F9-EF-C6-26
+	Port:       24
+	Vlan:       1	Admin	0
+	Rest:
+
+2023-06-18 10:02:20,108 DEBUG  clients        204   clients                 Client Data   Client Info:
+	Name:       Accurite Hub Weather    W550-0B4C44
+	Mac:        24-C8-6E-0B-4C-44    172.16.13.3
+	Connect:    2    switch    unknown
+	Last Seen   2023-06-18 10:01:57.174000
+	Uptime      3 days, 19:17:43
+	** Switch -----
+	Name:       Sw-14  O-desk  34-60-F9-EE-3A-69
+	Port:       4
+	Vlan:       1	Admin	0
+	Rest:       {'ipv6List': []}
+
+2023-06-18 10:02:20,116 DEBUG  clients        204   clients                 Client Data   Client Info:
+	Name:       insteon-hub    DefaultHostname
+	Mac:        00-0E-F3-3B-73-EA    172.16.13.1
+	Connect:    2    switch    unknown
+	Last Seen   2023-06-18 10:02:08.938000
+	Uptime      16:59:25
+	** Switch -----
+	Name:       Sw-17  G-Rack-03  14-EB-B6-CE-DD-CF
+	Port:       24
+	Vlan:       1	Admin	0
+	Rest:
+
+2023-06-18 10:02:20,124 DEBUG  clients        204   clients                 Client Data   Client Info:
+	Name:       Camera-01    DefaultHostname
+	Mac:        EC-71-DB-33-A8-51    172.16.8.11
+	Connect:    2    switch    unknown
+	Last Seen   2023-06-18 10:02:14.554000
+	Uptime      3 days, 19:17:10
+	** Switch -----
+	Name:       Sw-16 O-Rack-01  34-60-F9-EF-C6-26
+	Port:       1
+	Vlan:       1	Admin	0
+	Rest:
+
+2023-06-18 10:02:20,131 DEBUG  clients        204   clients                 Client Data   Client Info:
+	Name:       pi-01-E    pi-01-pp
+	Mac:        B8-27-EB-ED-90-E9    172.16.2.1
+	Connect:    2    switch    unknown
+	Last Seen   2023-06-18 10:02:14.554000
+	Uptime      3 days, 19:17:04
+	** Switch -----
+	Name:       Sw-16 O-Rack-01  34-60-F9-EF-C6-26
+	Port:       11
+	Vlan:       1	Admin	0
+	Rest:
+
+2023-06-18 10:02:20,138 DEBUG  clients        204   clients                 Client Data   Client Info:
+	Name:       Onkyo-Tx-555    am335x-opt
+	Mac:        00-09-B0-DD-21-73    172.16.10.1
+	Connect:    2    switch    unknown
+	Last Seen   2023-06-18 10:01:52.371000
+	Uptime      34 days, 19:19:19
+	** Switch -----
+	Name:       Sw-13  Cc-entertain  60-A4-B7-CF-E6-85
+	Port:       6
+	Vlan:       1	Admin	0
+	Rest:
+
+2023-06-18 10:02:20,193 DEBUG  connectionpool 473   urllib3.connectionpool  https://172.16.252.2:443 "GET /ad34197ceafee03ceb999a9668ed7683/api/v2/sites/6352bf36ba8c220ebd101513/clients?filters.active=true&_=1687111340145&token=e5a1078a8b5f4330812de636cc5207ac&currentPage=2&currentPageSize=10 HTTP/1.1" 200 None
+2023-06-18 10:02:20,196 DEBUG  clients        207   clients                 Client Data   Client Info:
+	Name:       pi-05-W    pi-05-pp
+	Mac:        B8-27-EB-37-40-2D    172.16.3.5
+	Connect:    1    ap    unknown
+	Last Seen   2023-06-18 10:02:07.712000
+	Uptime      3 days, 19:16:52
+	** Access Point -----
+	Name:       Default
+	Mac:        Default
+	SSID:       PinkPoppyMain 	Ap-11 Foyer
+	Rssi:       -75
+	Rest:
+
+2023-06-18 10:02:20,202 DEBUG  clients        207   clients                 Client Data   Client Info:
+	Name:       Echo-03    DefaultHostname
+	Mac:        44-00-49-A4-7B-07    172.16.12.3
+	Connect:    1    ap    unknown
+	Last Seen   2023-06-18 10:02:07.712000
+	Uptime      3 days, 19:17:06
+	** Access Point -----
+	Name:       Default
+	Mac:        Default
+	SSID:       PinkPoppyMain 	Ap-11 Foyer
+	Rssi:       -61
+	Rest:
+
+2023-06-18 10:02:20,209 DEBUG  clients        204   clients                 Client Data   Client Info:
+	Name:       pi-11-E    pi-11-pp
+	Mac:        B8-27-EB-E0-A4-57    172.16.2.11
+	Connect:    2    switch    unknown
+	Last Seen   2023-06-18 10:02:14.554000
+	Uptime      3 days, 19:17:13
+	** Switch -----
+	Name:       Sw-16 O-Rack-01  34-60-F9-EF-C6-26
+	Port:       8
+	Vlan:       1	Admin	0
+	Rest:
+
+2023-06-18 10:02:20,219 DEBUG  clients        207   clients                 Client Data   Client Info:
+	Name:       amazon-955328112    amazon-955328112
+	Mac:        AC-63-BE-F2-C2-56    172.16.253.2
+	Connect:    1    ap    unknown
+	Last Seen   2023-06-18 10:01:50.255000
+	Uptime      3 days, 19:16:09
+	** Access Point -----
+	Name:       Default
+	Mac:        Default
+	SSID:       PinkPoppyMain 	Ap-13 Lanai
+	Rssi:       -66
+	Rest:
+
+2023-06-18 10:02:20,225 DEBUG  clients        207   clients                 Client Data   Client Info:
+	Name:       Brian-s-A13    Brian-s-A13
+	Mac:        9C-2E-7A-EC-CB-54    172.16.14.3
+	Connect:    1    ap    unknown
+	Last Seen   2023-06-18 10:02:07.712000
+	Uptime      13:31:23
+	** Access Point -----
+	Name:       Default
+	Mac:        Default
+	SSID:       PinkPoppyMain 	Ap-11 Foyer
+	Rssi:       -57
+	Rest:
+
+2023-06-18 10:02:20,233 DEBUG  clients        207   clients                 Client Data   Client Info:
+	Name:       MyQ-566    MyQ-566
+	Mac:        2C-D2-6B-49-69-E9    172.16.13.5
+	Connect:    1    ap    unknown
+	Last Seen   2023-06-18 10:02:07.712000
+	Uptime      3 days, 19:12:47
+	** Access Point -----
+	Name:       Default
+	Mac:        Default
+	SSID:       PinkPoppyMain 	Ap-11 Foyer
+	Rssi:       -77
+	Rest:
+
+2023-06-18 10:02:20,240 DEBUG  clients        204   clients                 Client Data   Client Info:
+	Name:       Camera-02    Camera-02
+	Mac:        EC-71-DB-20-40-E0    172.16.8.2
+	Connect:    2    switch    unknown
+	Last Seen   2023-06-18 10:02:14.554000
+	Uptime      3 days, 19:16:55
+	** Switch -----
+	Name:       Sw-16 O-Rack-01  34-60-F9-EF-C6-26
+	Port:       2
+	Vlan:       1	Admin	0
+	Rest:
+
+2023-06-18 10:02:20,247 DEBUG  clients        207   clients                 Client Data   Client Info:
+	Name:       80-5B-65-17-D6-59    DefaultHostname
+	Mac:        80-5B-65-17-D6-59    172.16.253.8
+	Connect:    1    ap    unknown
+	Last Seen   2023-06-18 10:02:07.712000
+	Uptime      3 days, 19:17:04
+	** Access Point -----
+	Name:       Default
+	Mac:        Default
+	SSID:       PinkPoppyMain 	Ap-11 Foyer
+	Rssi:       -59
+	Rest:
+
+2023-06-18 10:02:20,256 DEBUG  clients        207   clients                 Client Data   Client Info:
+	Name:       ADT Security Panel    hon-grip-generic
+	Mac:        B8-2C-A0-A0-7D-36    172.16.17.1
+	Connect:    1    ap    unknown
+	Last Seen   2023-06-18 10:01:50.255000
+	Uptime      3 days, 19:16:27
+	** Access Point -----
+	Name:       Default
+	Mac:        Default
+	SSID:       PinkPoppyMain 	Ap-13 Lanai
+	Rssi:       -74
+	Rest:
+
+2023-06-18 10:02:20,261 DEBUG  clients        204   clients                 Client Data   Client Info:
+	Name:       Ubuntu-01    DefaultHostname
+	Mac:        02-00-00-01-05-01    172.16.23.11
+	Connect:    2    switch    unknown
+	Last Seen   2023-06-18 10:02:08.938000
+	Uptime      3 days, 19:14:15
+	** Switch -----
+	Name:       Sw-17  G-Rack-03  14-EB-B6-CE-DD-CF
+	Port:       4
+	Vlan:       1	Admin	0
+	Rest:
+
+2023-06-18 10:02:20,332 DEBUG  connectionpool 473   urllib3.connectionpool  https://172.16.252.2:443 "GET /ad34197ceafee03ceb999a9668ed7683/api/v2/sites/6352bf36ba8c220ebd101513/clients?filters.active=true&_=1687111340266&token=e5a1078a8b5f4330812de636cc5207ac&currentPage=3&currentPageSize=10 HTTP/1.1" 200 None
+2023-06-18 10:02:20,340 DEBUG  clients        204   clients                 Client Data   Client Info:
+	Name:       pi-04-E    pi-04-pp
+	Mac:        E4-5F-01-03-2B-7A    172.16.2.4
+	Connect:    2    switch    unknown
+	Last Seen   2023-06-18 10:02:07.117000
+	Uptime      7 days, 22:21:17
+	** Switch -----
+	Name:       Sw-12  G-Irrig  B0-A7-B9-A6-22-AA
+	Port:       2
+	Vlan:       1	Admin	0
+	Rest:
+
+2023-06-18 10:02:20,341 DEBUG  clients        204   clients                 Client Data   Client Info:
+	Name:       Ubuntu-02    ubuntu-02
+	Mac:        02-00-00-01-05-02    172.16.23.12
+	Connect:    2    switch    unknown
+	Last Seen   2023-06-18 10:02:08.938000
+	Uptime      3 days, 19:13:42
+	** Switch -----
+	Name:       Sw-17  G-Rack-03  14-EB-B6-CE-DD-CF
+	Port:       4
+	Vlan:       1	Admin	0
+	Rest:
+
+2023-06-18 10:02:20,350 DEBUG  clients        204   clients                 Client Data   Client Info:
+	Name:       ubuntu-03    DefaultHostname
+	Mac:        02-00-00-01-05-03    172.16.23.13
+	Connect:    2    switch    unknown
+	Last Seen   2023-06-18 10:02:08.938000
+	Uptime      3 days, 19:13:06
+	** Switch -----
+	Name:       Sw-17  G-Rack-03  14-EB-B6-CE-DD-CF
+	Port:       4
+	Vlan:       1	Admin	0
+	Rest:
+
+2023-06-18 10:02:20,358 DEBUG  clients        207   clients                 Client Data   Client Info:
+	Name:       Rain-Bird    DefaultHostname
+	Mac:        4C-A1-61-00-30-E5    172.16.17.2
+	Connect:    1    ap    unknown
+	Last Seen   2023-06-18 10:02:03.596000
+	Uptime      3 days, 19:16:25
+	** Access Point -----
+	Name:       Default
+	Mac:        Default
+	SSID:       PinkPoppyMain 	Ap-12 Garage
+	Rssi:       -58
+	Rest:
+
+2023-06-18 10:02:20,369 DEBUG  clients        204   clients                 Client Data   Client Info:
+	Name:       ubuntu-04    DefaultHostname
+	Mac:        02-00-00-01-05-04    172.16.23.14
+	Connect:    2    switch    unknown
+	Last Seen   2023-06-18 10:02:08.938000
+	Uptime      3 days, 19:12:36
+	** Switch -----
+	Name:       Sw-17  G-Rack-03  14-EB-B6-CE-DD-CF
+	Port:       4
+	Vlan:       1	Admin	0
+	Rest:
+
+2023-06-18 10:02:20,377 DEBUG  clients        204   clients                 Client Data   Client Info:
+	Name:       proxy-02    DefaultHostname
+	Mac:        B8-CA-3A-5C-1E-D0    172.16.1.102
+	Connect:    2    switch    unknown
+	Last Seen   2023-06-18 10:02:08.938000
+	Uptime      3 days, 19:15:51
+	** Switch -----
+	Name:       Sw-17  G-Rack-03  14-EB-B6-CE-DD-CF
+	Port:       4
+	Vlan:       1	Admin	0
+	Rest:
+
+2023-06-18 10:02:20,387 DEBUG  clients        204   clients                 Client Data   Client Info:
+	Name:       ubuntu-05    DefaultHostname
+	Mac:        02-00-00-01-05-05    172.16.23.15
+	Connect:    2    switch    unknown
+	Last Seen   2023-06-18 10:02:08.938000
+	Uptime      3 days, 19:12:09
+	** Switch -----
+	Name:       Sw-17  G-Rack-03  14-EB-B6-CE-DD-CF
+	Port:       4
+	Vlan:       1	Admin	0
+	Rest:
+
+2023-06-18 10:02:20,394 DEBUG  clients        204   clients                 Client Data   Client Info:
+	Name:       Ctlr-01 Unifi    UniFi-CloudKey
+	Mac:        74-83-C2-1D-26-01    172.16.252.3
+	Connect:    2    switch    unknown
+	Last Seen   2023-06-18 10:02:14.554000
+	Uptime      3 days, 19:17:07
+	** Switch -----
+	Name:       Sw-16 O-Rack-01  34-60-F9-EF-C6-26
+	Port:       23
+	Vlan:       1	Admin	0
+	Rest:
+
+2023-06-18 10:02:20,401 DEBUG  clients        204   clients                 Client Data   Client Info:
+	Name:       ubuntu-06    DefaultHostname
+	Mac:        02-00-00-01-05-06    172.16.23.16
+	Connect:    2    switch    unknown
+	Last Seen   2023-06-18 10:02:08.938000
+	Uptime      3 days, 19:11:39
+	** Switch -----
+	Name:       Sw-17  G-Rack-03  14-EB-B6-CE-DD-CF
+	Port:       4
+	Vlan:       1	Admin	0
+	Rest:
+
+2023-06-18 10:02:20,409 DEBUG  clients        207   clients                 Client Data   Client Info:
+	Name:       pi-04-W    pi-04-pp
+	Mac:        E4-5F-01-03-2B-7C    172.16.3.4
+	Connect:    1    ap    unknown
+	Last Seen   2023-06-18 10:02:03.596000
+	Uptime      3 days, 19:16:59
+	** Access Point -----
+	Name:       Default
+	Mac:        Default
+	SSID:       PinkPoppyMain 	Ap-12 Garage
+	Rssi:       -49
+	Rest:
+
+2023-06-18 10:02:20,465 DEBUG  connectionpool 473   urllib3.connectionpool  https://172.16.252.2:443 "GET /ad34197ceafee03ceb999a9668ed7683/api/v2/sites/6352bf36ba8c220ebd101513/clients?filters.active=true&_=1687111340414&token=e5a1078a8b5f4330812de636cc5207ac&currentPage=4&currentPageSize=10 HTTP/1.1" 200 None
+2023-06-18 10:02:20,467 DEBUG  clients        204   clients                 Client Data   Client Info:
+	Name:       Proxmox-D2    DefaultHostname
+	Mac:        B8-CA-3A-5C-1E-D2    172.16.1.102
+	Connect:    2    switch    unknown
+	Last Seen   2023-06-18 10:02:08.938000
+	Uptime      0:19:06
+	** Switch -----
+	Name:       Sw-17  G-Rack-03  14-EB-B6-CE-DD-CF
+	Port:       2
+	Vlan:       1	Admin	0
+	Rest:
+
+2023-06-18 10:02:20,475 DEBUG  clients        207   clients                 Client Data   Client Info:
+	Name:       EP10    EP10
+	Mac:        00-31-92-D9-47-68    172.16.15.32
+	Connect:    1    ap    unknown
+	Last Seen   2023-06-18 10:02:07.712000
+	Uptime      3 days, 19:17:08
+	** Access Point -----
+	Name:       Default
+	Mac:        Default
+	SSID:       PinkPoppyMain 	Ap-11 Foyer
+	Rssi:       -59
+	Rest:
+
+2023-06-18 10:02:20,481 DEBUG  clients        204   clients                 Client Data   Client Info:
+	Name:       Proxmox-D1    DefaultHostname
+	Mac:        B8-CA-3A-5C-1E-D1    172.16.1.102
+	Connect:    2    switch    unknown
+	Last Seen   2023-06-18 10:02:08.938000
+	Uptime      0:19:06
+	** Switch -----
+	Name:       Sw-17  G-Rack-03  14-EB-B6-CE-DD-CF
+	Port:       3
+	Vlan:       1	Admin	0
+	Rest:
+
+2023-06-18 10:02:20,491 DEBUG  clients        204   clients                 Client Data   Client Info:
+	Name:       pi-16-E    DefaultHostname
+	Mac:        E4-5F-01-4C-AB-E8    172.16.2.16
+	Connect:    2    switch    unknown
+	Last Seen   2023-06-18 10:02:14.554000
+	Uptime      3 days, 19:17:04
+	** Switch -----
+	Name:       Sw-16 O-Rack-01  34-60-F9-EF-C6-26
+	Port:       16
+	Vlan:       1	Admin	0
+	Rest:
+
+2023-06-18 10:02:20,498 DEBUG  clients        207   clients                 Client Data   Client Info:
+	Name:       Firestick-03    amazon-bde029c37
+	Mac:        38-F7-3D-C8-A2-E3    172.16.11.3
+	Connect:    0    ap    unknown
+	Last Seen   2023-06-18 10:01:50.255000
+	Uptime      3 days, 19:15:48
+	** Access Point -----
+	Name:       Default
+	Mac:        Default
+	SSID:       PinkPoppyGuest 	Ap-13 Lanai
+	Rssi:       -48
+	Rest:
+
+2023-06-18 10:02:20,506 DEBUG  clients        204   clients                 Client Data   Client Info:
+	Name:       deb-03    DefaultHostname
+	Mac:        02-00-00-01-09-03    172.16.23.153
+	Connect:    2    switch    unknown
+	Last Seen   2023-06-18 10:02:08.938000
+	Uptime      3 days, 19:13:24
+	** Switch -----
+	Name:       Sw-17  G-Rack-03  14-EB-B6-CE-DD-CF
+	Port:       4
+	Vlan:       1	Admin	0
+	Rest:
+
+2023-06-18 10:02:20,509 DEBUG  clients        204   clients                 Client Data   Client Info:
+	Name:       Deb-01    DefaultHostname
+	Mac:        02-00-00-01-09-01    172.16.23.151
+	Connect:    2    switch    unknown
+	Last Seen   2023-06-18 10:02:08.938000
+	Uptime      3 days, 19:12:15
+	** Switch -----
+	Name:       Sw-17  G-Rack-03  14-EB-B6-CE-DD-CF
+	Port:       4
+	Vlan:       1	Admin	0
+	Rest:
+
+2023-06-18 10:02:20,523 DEBUG  clients        204   clients                 Client Data   Client Info:
+	Name:       Camera-06    DefaultHostname
+	Mac:        EC-71-DB-EC-C6-56    172.16.8.6
+	Connect:    2    switch    unknown
+	Last Seen   2023-06-18 10:02:14.554000
+	Uptime      3 days, 19:16:49
+	** Switch -----
+	Name:       Sw-16 O-Rack-01  34-60-F9-EF-C6-26
+	Port:       6
+	Vlan:       1	Admin	0
+	Rest:
+
+2023-06-18 10:02:20,529 DEBUG  clients        204   clients                 Client Data   Client Info:
+	Name:       deb-02    DefaultHostname
+	Mac:        02-00-00-01-09-02    172.16.23.152
+	Connect:    2    switch    unknown
+	Last Seen   2023-06-18 10:02:08.938000
+	Uptime      3 days, 19:13:39
+	** Switch -----
+	Name:       Sw-17  G-Rack-03  14-EB-B6-CE-DD-CF
+	Port:       4
+	Vlan:       1	Admin	0
+	Rest:
+
+2023-06-18 10:02:20,536 DEBUG  clients        204   clients                 Client Data   Client Info:
+	Name:       Philips Hue Hub    00178868688f
+	Mac:        00-17-88-68-68-8F    172.16.13.2
+	Connect:    2    switch    unknown
+	Last Seen   2023-06-18 10:01:57.174000
+	Uptime      3 days, 19:17:43
+	** Switch -----
+	Name:       Sw-14  O-desk  34-60-F9-EE-3A-69
+	Port:       5
+	Vlan:       1	Admin	0
+	Rest:       {'ipv6List': []}
+
+2023-06-18 10:02:20,611 DEBUG  connectionpool 473   urllib3.connectionpool  https://172.16.252.2:443 "GET /ad34197ceafee03ceb999a9668ed7683/api/v2/sites/6352bf36ba8c220ebd101513/clients?filters.active=true&_=1687111340542&token=e5a1078a8b5f4330812de636cc5207ac&currentPage=5&currentPageSize=10 HTTP/1.1" 200 None
+2023-06-18 10:02:20,613 DEBUG  clients        207   clients                 Client Data   Client Info:
+	Name:       Echo-02    DefaultHostname
+	Mac:        18-74-2E-E2-84-7A    172.16.12.2
+	Connect:    1    ap    unknown
+	Last Seen   2023-06-18 10:01:50.255000
+	Uptime      3 days, 19:16:53
+	** Access Point -----
+	Name:       Default
+	Mac:        Default
+	SSID:       PinkPoppyMain 	Ap-13 Lanai
+	Rssi:       -46
+	Rest:
+
+2023-06-18 10:02:20,621 DEBUG  clients        204   clients                 Client Data   Client Info:
+	Name:       proxy-01-iRDB    DefaultHostname
+	Mac:        18-FB-7B-9A-96-6B    172.16.1.100
+	Connect:    2    switch    unknown
+	Last Seen   2023-06-18 10:02:08.938000
+	Uptime      3 days, 19:17:45
+	** Switch -----
+	Name:       Sw-17  G-Rack-03  14-EB-B6-CE-DD-CF
+	Port:       5
+	Vlan:       1	Admin	0
+	Rest:
+
+2023-06-18 10:02:20,626 DEBUG  clients        204   clients                 Client Data   Client Info:
+	Name:       pi-09-E    pi-09-pp
+	Mac:        DC-A6-32-37-33-BC    172.16.2.9
+	Connect:    2    switch    unknown
+	Last Seen   2023-06-18 10:02:08.938000
+	Uptime      3 days, 19:17:15
+	** Switch -----
+	Name:       Sw-17  G-Rack-03  14-EB-B6-CE-DD-CF
+	Port:       20
+	Vlan:       1	Admin	0
+	Rest:
+
+2023-06-18 10:02:20,634 DEBUG  clients        207   clients                 Client Data   Client Info:
+	Name:       OnePlus-9-5G    OnePlus-9-5G
+	Mac:        3A-87-59-BB-24-B5    172.16.253.3
+	Connect:    1    ap    unknown
+	Last Seen   2023-06-18 10:01:50.255000
+	Uptime      9:17:50
+	** Access Point -----
+	Name:       Default
+	Mac:        Default
+	SSID:       PinkPoppyMain 	Ap-13 Lanai
+	Rssi:       -56
+	Rest:
+
+2023-06-18 10:02:20,637 DEBUG  clients        204   clients                 Client Data   Client Info:
+	Name:       Camera-03    Camera-03
+	Mac:        EC-71-DB-9B-02-6E    172.16.8.3
+	Connect:    2    switch    unknown
+	Last Seen   2023-06-18 10:02:14.554000
+	Uptime      3 days, 19:16:52
+	** Switch -----
+	Name:       Sw-16 O-Rack-01  34-60-F9-EF-C6-26
+	Port:       3
+	Vlan:       1	Admin	0
+	Rest:
+
+2023-06-18 10:02:20,643 DEBUG  clients        204   clients                 Client Data   Client Info:
+	Name:       pi-13-E    pi-13-pp
+	Mac:        B8-27-EB-19-A3-31    172.16.2.13
+	Connect:    2    switch    unknown
+	Last Seen   2023-06-18 10:02:08.938000
+	Uptime      3 days, 19:17:18
+	** Switch -----
+	Name:       Sw-17  G-Rack-03  14-EB-B6-CE-DD-CF
+	Port:       19
+	Vlan:       1	Admin	0
+	Rest:
+
+2023-06-18 10:02:20,650 DEBUG  clients        207   clients                 Client Data   Client Info:
+	Name:       2V2FII8OLFVMB    Marcia-2023
+	Mac:        40-1A-58-15-89-1E    172.16.1.123
+	Connect:    1    ap    unknown
+	Last Seen   2023-06-18 10:02:07.712000
+	Uptime      3 days, 19:17:09
+	** Access Point -----
+	Name:       Default
+	Mac:        Default
+	SSID:       PinkPoppyMain 	Ap-11 Foyer
+	Rssi:       -69
+	Rest:
+
+2023-06-18 10:02:20,657 DEBUG  clients        207   clients                 Client Data   Client Info:
+	Name:       Firestick-01    amazon-af65e274c
+	Mac:        4C-EF-C0-85-92-FE    172.16.11.1
+	Connect:    1    ap    unknown
+	Last Seen   2023-06-18 10:02:03.596000
+	Uptime      3 days, 19:17:05
+	** Access Point -----
+	Name:       Default
+	Mac:        Default
+	SSID:       PinkPoppyMain 	Ap-12 Garage
+	Rssi:       -75
+	Rest:
+
+2023-06-18 10:02:20,663 DEBUG  clients        204   clients                 Client Data   Client Info:
+	Name:       Camera-04    Camera-04
+	Mac:        EC-71-DB-20-4D-B0    172.16.8.4
+	Connect:    2    switch    unknown
+	Last Seen   2023-06-18 10:02:14.554000
+	Uptime      3 days, 19:16:55
+	** Switch -----
+	Name:       Sw-16 O-Rack-01  34-60-F9-EF-C6-26
+	Port:       4
+	Vlan:       1	Admin	0
+	Rest:
+
+2023-06-18 10:02:20,671 DEBUG  clients        204   clients                 Client Data   Client Info:
+	Name:       Dell R720 eno4    DefaultHostname
+	Mac:        B8-CA-3A-5C-1E-D3    172.16.1.102
+	Connect:    2    switch    unknown
+	Last Seen   2023-06-18 10:02:08.938000
+	Uptime      0:19:06
+	** Switch -----
+	Name:       Sw-17  G-Rack-03  14-EB-B6-CE-DD-CF
+	Port:       1
+	Vlan:       1	Admin	0
+	Rest:
+
+2023-06-18 10:02:20,736 DEBUG  connectionpool 473   urllib3.connectionpool  https://172.16.252.2:443 "GET /ad34197ceafee03ceb999a9668ed7683/api/v2/sites/6352bf36ba8c220ebd101513/clients?filters.active=true&_=1687111340676&token=e5a1078a8b5f4330812de636cc5207ac&currentPage=6&currentPageSize=10 HTTP/1.1" 200 None
+2023-06-18 10:02:20,744 DEBUG  clients        204   clients                 Client Data   Client Info:
+	Name:       Nas-01    DefaultHostname
+	Mac:        00-11-32-7E-C4-35    172.16.1.94
+	Connect:    2    switch    unknown
+	Last Seen   2023-06-18 10:01:57.174000
+	Uptime      3 days, 19:17:43
+	** Switch -----
+	Name:       Sw-14  O-desk  34-60-F9-EE-3A-69
+	Port:       6
+	Vlan:       1	Admin	0
+	Rest:       {'ipv6List': []}
+
+2023-06-18 10:02:20,745 DEBUG  clients        207   clients                 Client Data   Client Info:
+	Name:       laptop-zbook    laptop-zbook
+	Mac:        00-28-F8-78-5B-95    172.16.1.56
+	Connect:    1    ap    unknown
+	Last Seen   2023-06-18 10:02:07.712000
+	Uptime      3 days, 19:17:05
+	** Access Point -----
+	Name:       Default
+	Mac:        Default
+	SSID:       PinkPoppyMain 	Ap-11 Foyer
+	Rssi:       -64
+	Rest:
+
+2023-06-18 10:02:20,752 DEBUG  clients        207   clients                 Client Data   Client Info:
+	Name:       Firestick-02    amazon-026826e7d
+	Mac:        88-71-E5-6B-DA-00    172.16.11.2
+	Connect:    1    ap    unknown
+	Last Seen   2023-06-18 10:01:50.255000
+	Uptime      3 days, 19:16:56
+	** Access Point -----
+	Name:       Default
+	Mac:        Default
+	SSID:       PinkPoppyMain 	Ap-13 Lanai
+	Rssi:       -70
+	Rest:
+
+2023-06-18 10:02:20,760 DEBUG  clients        207   clients                 Client Data   Client Info:
+	Name:       Marcia-s-A13    Marcia-s-A13
+	Mac:        9C-2E-7A-D8-23-D2    172.16.14.4
+	Connect:    1    ap    unknown
+	Last Seen   2023-06-18 10:01:50.255000
+	Uptime      13:31:16
+	** Access Point -----
+	Name:       Default
+	Mac:        Default
+	SSID:       PinkPoppyMain 	Ap-13 Lanai
+	Rssi:       -89
+	Rest:
+
+2023-06-18 10:02:20,769 DEBUG  clients        204   clients                 Client Data   Client Info:
+	Name:       Laptop-hp    DefaultHostname
+	Mac:        84-A9-3E-5A-0D-BF    172.16.1.59
+	Connect:    2    switch    unknown
+	Last Seen   2023-06-18 10:02:08.938000
+	Uptime      3 days, 19:16:36
+	** Switch -----
+	Name:       Sw-17  G-Rack-03  14-EB-B6-CE-DD-CF
+	Port:       17
+	Vlan:       1	Admin	0
+	Rest:
+
+2023-06-18 10:02:20,776 DEBUG  clients        204   clients                 Client Data   Client Info:
+	Name:       pi-05-E    pi-05-pp
+	Mac:        B8-27-EB-62-15-78    172.16.2.5
+	Connect:    2    switch    unknown
+	Last Seen   2023-06-18 10:02:14.554000
+	Uptime      3 days, 19:17:07
+	** Switch -----
+	Name:       Sw-16 O-Rack-01  34-60-F9-EF-C6-26
+	Port:       13
+	Vlan:       1	Admin	0
+	Rest:
+
+2023-06-18 10:02:20,783 DEBUG  clients        204   clients                 Client Data   Client Info:
+	Name:       hubv3-3011284917    hubv3-3011284917
+	Mac:        28-6D-97-A3-3A-54    172.16.253.6
+	Connect:    2    switch    usb
+	Last Seen   2023-06-18 10:02:14.554000
+	Uptime      3 days, 19:17:46
+	** Switch -----
+	Name:       Sw-16 O-Rack-01  34-60-F9-EF-C6-26
+	Port:       22
+	Vlan:       1	Admin	0
+	Rest:
+
+2023-06-18 10:02:20,790 DEBUG  clients        204   clients                 Client Data   Client Info:
+	Name:       ubuntu-serv-03    DefaultHostname
+	Mac:        76-18-50-68-9D-67    172.16.22.113
+	Connect:    2    switch    unknown
+	Last Seen   2023-06-18 10:01:57.174000
+	Uptime      1 day, 16:45:32
+	** Switch -----
+	Name:       Sw-14  O-desk  34-60-F9-EE-3A-69
+	Port:       7
+	Vlan:       1	Admin	0
+	Rest:       {'ipv6List': []}
+
+2023-06-18 10:02:20,798 DEBUG  clients        207   clients                 Client Data   Client Info:
+	Name:       pi-15-W    DefaultHostname
+	Mac:        DC-A6-32-EF-2D-D7    172.16.3.15
+	Connect:    1    ap    unknown
+	Last Seen   2023-06-18 10:02:03.596000
+	Uptime      3 days, 19:16:44
+	** Access Point -----
+	Name:       Default
+	Mac:        Default
+	SSID:       PinkPoppyMain 	Ap-12 Garage
+	Rssi:       -37
+	Rest:
+
+2023-06-18 10:02:20,806 DEBUG  clients        204   clients                 Client Data   Client Info:
+	Name:       Doorbell-01    Doorbell-01
+	Mac:        EC-71-DB-11-2B-B1    172.16.8.81
+	Connect:    2    switch    unknown
+	Last Seen   2023-06-18 10:02:08.938000
+	Uptime      3 days, 19:17:18
+	** Switch -----
+	Name:       Sw-17  G-Rack-03  14-EB-B6-CE-DD-CF
+	Port:       9
+	Vlan:       1	Admin	0
+	Rest:
+
+2023-06-18 10:02:20,871 DEBUG  connectionpool 473   urllib3.connectionpool  https://172.16.252.2:443 "GET /ad34197ceafee03ceb999a9668ed7683/api/v2/sites/6352bf36ba8c220ebd101513/clients?filters.active=true&_=1687111340812&token=e5a1078a8b5f4330812de636cc5207ac&currentPage=7&currentPageSize=10 HTTP/1.1" 200 None
+2023-06-18 10:02:20,876 DEBUG  clients        207   clients                 Client Data   Client Info:
+	Name:       laptop-dbk23    briank-HP-Laptop-15-dw0xxx
+	Mac:        30-03-C8-13-74-6B    172.16.1.62
+	Connect:    1    ap    unknown
+	Last Seen   2023-06-18 10:02:07.712000
+	Uptime      3 days, 19:17:07
+	** Access Point -----
+	Name:       Default
+	Mac:        Default
+	SSID:       PinkPoppyMain 	Ap-11 Foyer
+	Rssi:       -60
+	Rest:
+
+2023-06-18 10:02:20,877 DEBUG  clients        204   clients                 Client Data   Client Info:
+	Name:       pi-15-E    pi-15-pp
+	Mac:        DC-A6-32-EF-2D-D6    172.16.2.15
+	Connect:    2    switch    unknown
+	Last Seen   2023-06-18 10:02:08.938000
+	Uptime      3 days, 19:17:09
+	** Switch -----
+	Name:       Sw-17  G-Rack-03  14-EB-B6-CE-DD-CF
+	Port:       22
+	Vlan:       1	Admin	0
+	Rest:
+
+2023-06-18 10:02:20,887 DEBUG  clients        204   clients                 Client Data   Client Info:
+	Name:       Proxy-01 Alki    DefaultHostname
+	Mac:        E4-54-E8-D8-98-FA    172.16.1.54
+	Connect:    2    switch    unknown
+	Last Seen   2023-06-18 10:01:57.174000
+	Uptime      3 days, 19:17:43
+	** Switch -----
+	Name:       Sw-14  O-desk  34-60-F9-EE-3A-69
+	Port:       7
+	Vlan:       1	Admin	0
+	Rest:       {'ipv6List': []}
+
+2023-06-18 10:02:20,899 DEBUG  clients        204   clients                 Client Data   Client Info:
+	Name:       ubuntu-serv-01    DefaultHostname
+	Mac:        AA-45-B0-38-E3-24    172.16.22.111
+	Connect:    2    switch    unknown
+	Last Seen   2023-06-18 10:01:57.174000
+	Uptime      3 days, 19:16:52
+	** Switch -----
+	Name:       Sw-14  O-desk  34-60-F9-EE-3A-69
+	Port:       7
+	Vlan:       1	Admin	0
+	Rest:       {'ipv6List': []}
+
+2023-06-18 10:02:20,910 DEBUG  clients        207   clients                 Client Data   Client Info:
+	Name:       tv-01 LR    Samsung
+	Mac:        9C-8C-6E-14-D3-7B    172.16.9.1
+	Connect:    1    ap    unknown
+	Last Seen   2023-06-18 10:02:07.712000
+	Uptime      3 days, 11:43:21
+	** Access Point -----
+	Name:       Default
+	Mac:        Default
+	SSID:       PinkPoppyMain 	Ap-11 Foyer
+	Rssi:       -58
+	Rest:
+
+2023-06-18 10:02:20,916 DEBUG  clients        204   clients                 Client Data   Client Info:
+	Name:       OC200_0BFDF1    OC200_0BFDF1
+	Mac:        54-AF-97-0B-FD-F1    172.16.252.2
+	Connect:    2    switch    unknown
+	Last Seen   2023-06-18 10:02:08.938000
+	Uptime      3 days, 19:17:15
+	** Switch -----
+	Name:       Sw-17  G-Rack-03  14-EB-B6-CE-DD-CF
+	Port:       10
+	Vlan:       1	Admin	0
+	Rest:
+
+2023-06-18 10:02:20,934 DEBUG  clients        207   clients                 Client Data   Client Info:
+	Name:       Refrig-01    DefaultHostname
+	Mac:        80-0C-F9-CB-B6-B6    172.16.5.1
+	Connect:    1    ap    unknown
+	Last Seen   2023-06-18 10:02:07.712000
+	Uptime      3 days, 19:17:10
+	** Access Point -----
+	Name:       Default
+	Mac:        Default
+	SSID:       PinkPoppyMain 	Ap-11 Foyer
+	Rssi:       -60
+	Rest:
+
+2023-06-18 10:02:21,283 DEBUG  connectionpool 473   urllib3.connectionpool  https://172.16.252.2:443 "GET /ad34197ceafee03ceb999a9668ed7683/api/v2/sites/6352bf36ba8c220ebd101513/devices HTTP/1.1" 200 None
+2023-06-18 10:02:21,286 DEBUG  devices        267   devices
+Gateway:  	Device Info:
+	Type:       gateway    Router-03
+	Model:      ER605 v1.0
+	Version:    1.3.0
+	Mac:        10-27-F5-E7-79-67
+	IPv4:       172.16.252.1
+	UpTime:     26day(s) 19h 17m 44s
+	LastSeen:   1687096935315
+	UnKnown:
+
+	Gateway *****
+	loopbackNum 	0
+	Loop:
+	PoeSupport: 	True
+	PoeRemain: 	62.0
+	UnKnown: 	{}
+
+
+2023-06-18 10:02:21,292 DEBUG  devices        261   devices
+Switch: 	Device Info:
+	Type:       switch    Sw-17  G-Rack-03
+	Model:      TL-SG2428P v2.0
+	Version:    2.0.6
+	Mac:        14-EB-B6-CE-DD-CF
+	IPv4:       172.16.252.57
+	UpTime:     3day(s) 19h 18m 56s
+	LastSeen:   1687096928938
+	UnKnown:    {'location': {'located': False}, 'sn': '22212J8000648', 'loopbackNum': 0, 'loop': '', 'poeRemain': 223.5, 'fanStatus': 0, 'poeSupport': True}
+
+	--Switch *****
+	loopbackNum 	0
+	Loop:
+	PoeSupport: 	True
+	PoeRemain: 	223.5
+	UnKnown: 	{'location': {'located': False}}
+
+
+2023-06-18 10:02:21,300 DEBUG  devices        261   devices
+Switch: 	Device Info:
+	Type:       switch    Sw-15  Spare
+	Model:      TL-SG2008 v3.0
+	Version:    3.0.7
+	Mac:        34-60-F9-C0-EA-B7
+	IPv4:       172.16.252.55
+	UpTime:     76day(s) 2h 13m 32s
+	LastSeen:   1687096930753
+	UnKnown:    {'location': {'located': False}, 'sn': 'Y225043000196', 'loopbackNum': 0, 'loop': '', 'poeSupport': False}
+
+	--Switch *****
+	loopbackNum 	0
+	Loop:
+	PoeSupport: 	False
+	PoeRemain: 	62.0
+	UnKnown: 	{'location': {'located': False}}
+
+
+2023-06-18 10:02:21,314 DEBUG  devices        261   devices
+Switch: 	Device Info:
+	Type:       switch    Sw-11  O-Rack-01
+	Model:      TL-SG2210P v3.20
+	Version:    3.20.8
+	Mac:        60-A4-B7-CF-E3-28
+	IPv4:       172.16.252.51
+	UpTime:     76day(s) 2h 13m 36s
+	LastSeen:   1687096933465
+	UnKnown:    {'location': {'located': False}, 'sn': 'Y216007000157', 'loopbackNum': 0, 'loop': '', 'poeRemain': 61.0, 'fanStatus': 2, 'poeSupport': True}
+
+	--Switch *****
+	loopbackNum 	0
+	Loop:
+	PoeSupport: 	True
+	PoeRemain: 	61.0
+	UnKnown: 	{'location': {'located': False}}
+
+
+2023-06-18 10:02:21,322 DEBUG  devices        261   devices
+Switch: 	Device Info:
+	Type:       switch    Sw-13  Cc-entertain
+	Model:      TL-SG2008P v1.0
+	Version:    1.0.7
+	Mac:        60-A4-B7-CF-E6-85
+	IPv4:       172.16.252.53
+	UpTime:     35day(s) 17h 47m 56s
+	LastSeen:   1687096912371
+	UnKnown:    {'location': {'located': False}, 'sn': 'Y216008000018', 'loopbackNum': 0, 'loop': '', 'poeRemain': 56.200001, 'fanStatus': 2, 'poeSupport': True}
+
+	--Switch *****
+	loopbackNum 	0
+	Loop:
+	PoeSupport: 	True
+	PoeRemain: 	56.200001
+	UnKnown: 	{'location': {'located': False}}
+
+
+2023-06-18 10:02:21,328 DEBUG  devices        261   devices
+Switch: 	Device Info:
+	Type:       switch    Sw-12  G-Irrig
+	Model:      TL-SG2008P v1.0
+	Version:    1.0.7
+	Mac:        B0-A7-B9-A6-22-AA
+	IPv4:       172.16.252.52
+	UpTime:     76day(s) 2h 13m 31s
+	LastSeen:   1687096927117
+	UnKnown:    {'location': {'located': False}, 'sn': 'Y218082000531', 'loopbackNum': 0, 'loop': '', 'poeRemain': 56.299999, 'fanStatus': 2, 'poeSupport': True}
+
+	--Switch *****
+	loopbackNum 	0
+	Loop:
+	PoeSupport: 	True
+	PoeRemain: 	56.299999
+	UnKnown: 	{'location': {'located': False}}
+
+
+2023-06-18 10:02:21,334 DEBUG  devices        264   devices
+Access Point: 	Device Info:
+	Type:       ap    Ap-12 Garage
+	Model:      EAP620 HD(US) v3.0
+	Version:    1.0.1
+	Mac:        54-AF-97-C2-6D-E2
+	IPv4:       172.16.252.12
+	UpTime:     3day(s) 19h 17m 36s
+	LastSeen:   1687096933665
+	UnKnown:    {'location': {'located': False}, 'wirelessLinked': False, 'deviceMisc': {'support5g': True, 'support5g2': False, 'support6g': False, 'support11ac': True, 'supportLag': False, 'supportMesh': 1, 'customizeRegion': 841, 'minPower2G': 4, 'maxPower2G': 25, 'minPower5G': 4, 'maxPower5G': 25, 'supportChannelLimit': False, 'supportDfs': 0, 'supportRoaming': 1}, 'devCap': {'supportPa': 0, 'meshChainNum': 2, 'supportOFDMA2g': True, 'supportOFDMA5g': True, 'supportMeshPriority': False, 'supportL3Access': False}, 'wlanGroup': 'Default', 'override': '0/3', 'bssids': ['54-AF-97-C2-6D-E2', '5A-AF-97-C2-6D-E2', '5E-AF-97-C2-6D-E2', '54-AF-97-C2-6D-E3', '5A-AF-97-C2-6D-E3', '5E-AF-97-C2-6D-E3'], 'radioSetting2g': {'radioEnable': True, 'channelWidth': '4', 'channel': '0', 'txPower': 25, 'txPowerLevel': 2}, 'radioSetting5g': {'radioEnable': True, 'channelWidth': '6', 'channel': '0', 'txPower': 25, 'txPowerLevel': 2}, 'wp2g': {'actualChannel': '1   / 2412MHz', 'maxTxRate': 573, 'txPower': 25, 'region': 841, 'bandWidth': '20/40MHz', 'rdMode': 'b/g/n/ax mixed', 'txUtil': 8, 'rxUtil': 3, 'interUtil': 1}, 'wp5g': {'actualChannel': '44  / 5220MHz', 'maxTxRate': 1201, 'txPower': 25, 'region': 841, 'bandWidth': '20/40/80MHz', 'rdMode': 'a/n/ac/ax mixed', 'txUtil': 2, 'rxUtil': 0, 'interUtil': 1}, 'txRate': 2699, 'rxRate': 425, 'clientNum2g': 1, 'clientNum5g': 3, 'clientNum5g2': 0, 'clientNum6g': 0, 'userNum': 4, 'guestNum': 0, 'hop': 0, 'downlink': 0, 'anyPoeEnable': False}
+
+deviceApData(wirelessLinked=False, unknown_things={'location': {'located': False}, 'deviceMisc': {'support5g': True, 'support5g2': False, 'support6g': False, 'support11ac': True, 'supportLag': False, 'supportMesh': 1, 'customizeRegion': 841, 'minPower2G': 4, 'maxPower2G': 25, 'minPower5G': 4, 'maxPower5G': 25, 'supportChannelLimit': False, 'supportDfs': 0, 'supportRoaming': 1}, 'devCap': {'supportPa': 0, 'meshChainNum': 2, 'supportOFDMA2g': True, 'supportOFDMA5g': True, 'supportMeshPriority': False, 'supportL3Access': False}, 'wlanGroup': 'Default', 'override': '0/3', 'bssids': ['54-AF-97-C2-6D-E2', '5A-AF-97-C2-6D-E2', '5E-AF-97-C2-6D-E2', '54-AF-97-C2-6D-E3', '5A-AF-97-C2-6D-E3', '5E-AF-97-C2-6D-E3'], 'radioSetting2g': {'radioEnable': True, 'channelWidth': '4', 'channel': '0', 'txPower': 25, 'txPowerLevel': 2}, 'radioSetting5g': {'radioEnable': True, 'channelWidth': '6', 'channel': '0', 'txPower': 25, 'txPowerLevel': 2}, 'wp2g': {'actualChannel': '1   / 2412MHz', 'maxTxRate': 573, 'txPower': 25, 'region': 841, 'bandWidth': '20/40MHz', 'rdMode': 'b/g/n/ax mixed', 'txUtil': 8, 'rxUtil': 3, 'interUtil': 1}, 'wp5g': {'actualChannel': '44  / 5220MHz', 'maxTxRate': 1201, 'txPower': 25, 'region': 841, 'bandWidth': '20/40/80MHz', 'rdMode': 'a/n/ac/ax mixed', 'txUtil': 2, 'rxUtil': 0, 'interUtil': 1}, 'txRate': 2699, 'rxRate': 425, 'clientNum2g': 1, 'clientNum5g': 3, 'clientNum5g2': 0, 'clientNum6g': 0, 'userNum': 4, 'guestNum': 0, 'hop': 0, 'downlink': 0, 'anyPoeEnable': False})
+
+2023-06-18 10:02:21,342 DEBUG  devices        264   devices
+Access Point: 	Device Info:
+	Type:       ap    Ap-11 Foyer
+	Model:      EAP620 HD(US) v3.0
+	Version:    1.0.1
+	Mac:        54-AF-97-C2-59-82
+	IPv4:       172.16.252.11
+	UpTime:     15day(s) 5h 58m 55s
+	LastSeen:   1687096937765
+	UnKnown:    {'location': {'located': False}, 'wirelessLinked': False, 'deviceMisc': {'support5g': True, 'support5g2': False, 'support6g': False, 'support11ac': True, 'supportLag': False, 'supportMesh': 1, 'customizeRegion': 841, 'minPower2G': 4, 'maxPower2G': 25, 'minPower5G': 4, 'maxPower5G': 25, 'supportChannelLimit': False, 'supportDfs': 0, 'supportRoaming': 1}, 'devCap': {'supportPa': 0, 'meshChainNum': 2, 'supportOFDMA2g': True, 'supportOFDMA5g': True, 'supportMeshPriority': False, 'supportL3Access': False}, 'wlanGroup': 'Default', 'override': '0/3', 'bssids': ['54-AF-97-C2-59-82', '5A-AF-97-C2-59-82', '5E-AF-97-C2-59-82', '54-AF-97-C2-59-83', '5A-AF-97-C2-59-83', '5E-AF-97-C2-59-83'], 'radioSetting2g': {'radioEnable': True, 'channelWidth': '4', 'channel': '0', 'txPower': 25, 'txPowerLevel': 2}, 'radioSetting5g': {'radioEnable': True, 'channelWidth': '6', 'channel': '0', 'txPower': 25, 'txPowerLevel': 2}, 'wp2g': {'actualChannel': '6   / 2437MHz', 'maxTxRate': 573, 'txPower': 25, 'region': 841, 'bandWidth': '20/40MHz', 'rdMode': 'b/g/n/ax mixed', 'txUtil': 8, 'rxUtil': 5, 'interUtil': 1}, 'wp5g': {'actualChannel': '149 / 5745MHz', 'maxTxRate': 1201, 'txPower': 25, 'region': 841, 'bandWidth': '20/40/80MHz', 'rdMode': 'a/n/ac/ax mixed', 'txUtil': 2, 'rxUtil': 0, 'interUtil': 1}, 'txRate': 46213, 'rxRate': 55852, 'clientNum2g': 4, 'clientNum5g': 7, 'clientNum5g2': 0, 'clientNum6g': 0, 'userNum': 11, 'guestNum': 0, 'hop': 0, 'downlink': 0, 'anyPoeEnable': False}
+
+deviceApData(wirelessLinked=False, unknown_things={'location': {'located': False}, 'deviceMisc': {'support5g': True, 'support5g2': False, 'support6g': False, 'support11ac': True, 'supportLag': False, 'supportMesh': 1, 'customizeRegion': 841, 'minPower2G': 4, 'maxPower2G': 25, 'minPower5G': 4, 'maxPower5G': 25, 'supportChannelLimit': False, 'supportDfs': 0, 'supportRoaming': 1}, 'devCap': {'supportPa': 0, 'meshChainNum': 2, 'supportOFDMA2g': True, 'supportOFDMA5g': True, 'supportMeshPriority': False, 'supportL3Access': False}, 'wlanGroup': 'Default', 'override': '0/3', 'bssids': ['54-AF-97-C2-59-82', '5A-AF-97-C2-59-82', '5E-AF-97-C2-59-82', '54-AF-97-C2-59-83', '5A-AF-97-C2-59-83', '5E-AF-97-C2-59-83'], 'radioSetting2g': {'radioEnable': True, 'channelWidth': '4', 'channel': '0', 'txPower': 25, 'txPowerLevel': 2}, 'radioSetting5g': {'radioEnable': True, 'channelWidth': '6', 'channel': '0', 'txPower': 25, 'txPowerLevel': 2}, 'wp2g': {'actualChannel': '6   / 2437MHz', 'maxTxRate': 573, 'txPower': 25, 'region': 841, 'bandWidth': '20/40MHz', 'rdMode': 'b/g/n/ax mixed', 'txUtil': 8, 'rxUtil': 5, 'interUtil': 1}, 'wp5g': {'actualChannel': '149 / 5745MHz', 'maxTxRate': 1201, 'txPower': 25, 'region': 841, 'bandWidth': '20/40/80MHz', 'rdMode': 'a/n/ac/ax mixed', 'txUtil': 2, 'rxUtil': 0, 'interUtil': 1}, 'txRate': 46213, 'rxRate': 55852, 'clientNum2g': 4, 'clientNum5g': 7, 'clientNum5g2': 0, 'clientNum6g': 0, 'userNum': 11, 'guestNum': 0, 'hop': 0, 'downlink': 0, 'anyPoeEnable': False})
+
+2023-06-18 10:02:21,348 DEBUG  devices        261   devices
+Switch: 	Device Info:
+	Type:       switch    Sw-14  O-desk
+	Model:      TL-SG2008P v3.0
+	Version:    3.0.5
+	Mac:        34-60-F9-EE-3A-69
+	IPv4:       172.16.252.54
+	UpTime:     3day(s) 19h 18m 43s
+	LastSeen:   1687096917174
+	UnKnown:    {'ipv6List': [], 'location': {'located': False}, 'sn': 'Y225079000208', 'loopbackNum': 0, 'loop': '', 'poeRemain': 56.400002, 'fanStatus': 2, 'poeSupport': True}
+
+	--Switch *****
+	loopbackNum 	0
+	Loop:
+	PoeSupport: 	True
+	PoeRemain: 	56.400002
+	UnKnown: 	{'ipv6List': [], 'location': {'located': False}}
+
+
+2023-06-18 10:02:21,356 DEBUG  devices        264   devices
+Access Point: 	Device Info:
+	Type:       ap    Ap-13 Lanai
+	Model:      EAP620 HD(US) v3.0
+	Version:    1.0.2
+	Mac:        9C-A2-F4-76-4F-D2
+	IPv4:       172.16.252.13
+	UpTime:     3day(s) 19h 17m 29s
+	LastSeen:   1687096930342
+	UnKnown:    {'location': {'located': False}, 'wirelessLinked': False, 'deviceMisc': {'support5g': True, 'support5g2': False, 'support6g': False, 'support11ac': True, 'supportLag': False, 'supportMesh': 1, 'customizeRegion': 841, 'minPower2G': 4, 'maxPower2G': 25, 'minPower5G': 4, 'maxPower5G': 25, 'supportChannelLimit': False, 'supportDfs': 0, 'supportRoaming': 1}, 'devCap': {'supportPa': 0, 'meshChainNum': 2, 'supportOFDMA2g': True, 'supportOFDMA5g': True, 'supportMeshPriority': False, 'supportL3Access': False}, 'wlanGroup': 'Default', 'override': '0/3', 'bssids': ['9C-A2-F4-76-4F-D2', 'A2-A2-F4-76-4F-D2', 'A6-A2-F4-76-4F-D2', '9C-A2-F4-76-4F-D3', 'A2-A2-F4-76-4F-D3', 'A6-A2-F4-76-4F-D3'], 'radioSetting2g': {'radioEnable': True, 'channelWidth': '4', 'channel': '0', 'txPower': 25, 'txPowerLevel': 4}, 'radioSetting5g': {'radioEnable': True, 'channelWidth': '6', 'channel': '0', 'txPower': 25, 'txPowerLevel': 4}, 'wp2g': {'actualChannel': '11  / 2462MHz', 'maxTxRate': 573, 'txPower': 25, 'region': 841, 'bandWidth': '20/40MHz', 'rdMode': 'b/g/n/ax mixed', 'txUtil': 6, 'rxUtil': 2, 'interUtil': 1}, 'wp5g': {'actualChannel': '161 / 5805MHz', 'maxTxRate': 1201, 'txPower': 25, 'region': 841, 'bandWidth': '20/40/80MHz', 'rdMode': 'a/n/ac/ax mixed', 'txUtil': 2, 'rxUtil': 0, 'interUtil': 1}, 'txRate': 4268, 'rxRate': 514, 'clientNum2g': 3, 'clientNum5g': 5, 'clientNum5g2': 0, 'clientNum6g': 0, 'userNum': 7, 'guestNum': 1, 'hop': 0, 'downlink': 0, 'anyPoeEnable': False}
+
+deviceApData(wirelessLinked=False, unknown_things={'location': {'located': False}, 'deviceMisc': {'support5g': True, 'support5g2': False, 'support6g': False, 'support11ac': True, 'supportLag': False, 'supportMesh': 1, 'customizeRegion': 841, 'minPower2G': 4, 'maxPower2G': 25, 'minPower5G': 4, 'maxPower5G': 25, 'supportChannelLimit': False, 'supportDfs': 0, 'supportRoaming': 1}, 'devCap': {'supportPa': 0, 'meshChainNum': 2, 'supportOFDMA2g': True, 'supportOFDMA5g': True, 'supportMeshPriority': False, 'supportL3Access': False}, 'wlanGroup': 'Default', 'override': '0/3', 'bssids': ['9C-A2-F4-76-4F-D2', 'A2-A2-F4-76-4F-D2', 'A6-A2-F4-76-4F-D2', '9C-A2-F4-76-4F-D3', 'A2-A2-F4-76-4F-D3', 'A6-A2-F4-76-4F-D3'], 'radioSetting2g': {'radioEnable': True, 'channelWidth': '4', 'channel': '0', 'txPower': 25, 'txPowerLevel': 4}, 'radioSetting5g': {'radioEnable': True, 'channelWidth': '6', 'channel': '0', 'txPower': 25, 'txPowerLevel': 4}, 'wp2g': {'actualChannel': '11  / 2462MHz', 'maxTxRate': 573, 'txPower': 25, 'region': 841, 'bandWidth': '20/40MHz', 'rdMode': 'b/g/n/ax mixed', 'txUtil': 6, 'rxUtil': 2, 'interUtil': 1}, 'wp5g': {'actualChannel': '161 / 5805MHz', 'maxTxRate': 1201, 'txPower': 25, 'region': 841, 'bandWidth': '20/40/80MHz', 'rdMode': 'a/n/ac/ax mixed', 'txUtil': 2, 'rxUtil': 0, 'interUtil': 1}, 'txRate': 4268, 'rxRate': 514, 'clientNum2g': 3, 'clientNum5g': 5, 'clientNum5g2': 0, 'clientNum6g': 0, 'userNum': 7, 'guestNum': 1, 'hop': 0, 'downlink': 0, 'anyPoeEnable': False})
+
+2023-06-18 10:02:21,363 DEBUG  devices        261   devices
+Switch: 	Device Info:
+	Type:       switch    Sw-16 O-Rack-01
+	Model:      TL-SG2428P v4.0
+	Version:    4.0.5
+	Mac:        34-60-F9-EF-C6-26
+	IPv4:       172.16.253.5
+	UpTime:     3day(s) 19h 19m 4s
+	LastSeen:   1687096934554
+	UnKnown:    {'location': {'located': False}, 'sn': 'Y226014001215', 'loopbackNum': 0, 'loop': '', 'poeRemain': 209.600006, 'fanStatus': 0, 'poeSupport': True}
+
+	--Switch *****
+	loopbackNum 	0
+	Loop:
+	PoeSupport: 	True
+	PoeRemain: 	209.600006
+	UnKnown: 	{'location': {'located': False}}
+
+
+2023-06-18 10:02:21,369 DEBUG  login          203   login                   Logout:      Omada Data:
+	BaseUrl: https://172.16.252.2
+	Current User: {'id': '6352c47cba8c220ebd10153c', 'type': 0, 'roleType': 0, 'roleId': 'master_admin_id', 'roleName': 'Master Administrator', 'name': 'briank', 'email': 'd.briankimmel@gmail.com', 'omadacId': 'ad34197ceafee03ceb999a9668ed7683', 'alert': True, 'privilege': {'sites': [{'name': 'Default', 'key': '6352bf36ba8c220ebd101513'}], 'lastVisited': '6352bf36ba8c220ebd101513', 'all': True}, 'disaster': 0, 'needFeedback': False, 'defaultSite': True, 'forceModify': False, 'dbnormal': True, 'view': 0, 'root': True}
+
+2023-06-18 10:02:21,414 DEBUG  connectionpool 473   urllib3.connectionpool  https://172.16.252.2:443 "POST /ad34197ceafee03ceb999a9668ed7683/api/v2/logout?_=1687111341376&token=e5a1078a8b5f4330812de636cc5207ac HTTP/1.1" 200 None
+2023-06-18 10:02:21,415 INFO   appOmada       34    appOmada                appOmada is now finished at 10:02:21

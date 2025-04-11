@@ -1,0 +1,11 @@
+# Name:    group_vars  pi_group.yaml
+# Updated: 2024-08-24
+---
+
+install_network_interface: true
+
+docker_repo_packages:
+  - docker.io
+  - docker-compose-plugin
+
+### END DBK

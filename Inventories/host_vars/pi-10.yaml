@@ -1,0 +1,8 @@
+# Name:     host_vars  pi-10.yaml
+# Updated:  2025-02-16
+
+# system         Raspberry Pi x Model y Rev z
+# memory         0MiB System memory
+---
+
+### END DBK

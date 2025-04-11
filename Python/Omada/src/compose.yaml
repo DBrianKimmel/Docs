@@ -1,0 +1,55 @@
+# Name: compose.yaml
+# Updated: 2023-02-08
+
+---
+
+# version: '3'
+
+services:
+
+    omada:
+    # https://github.com/home-assistant/home-assistant
+        container_name: omada-app
+        hostname: omada-serv
+        image: omada-app:latest
+        restart: unless-stopped
+
+        ports:
+            - "2026:5000/tcp" # Web Interface
+
+        volumes:
+            - /srv/omada/cfg:/config
+            - /srv/omada/data:/data
+            - /srv/omada/logs:/logs
+            - /etc/localtime:/etc/localtime:ro
+
+        networks:
+            - omada_network
+
+# These volumes are shared between containers
+volumes:
+    # Volume mount to HA config data
+    # "{{ homeassistant_data_dir }}"
+    HA_Conf_Dir:
+        #driver: local
+        #external:
+            #name: "{{ homeassistant_data_dir }}"
+        #mountpoint: /srv/docker/homeassistant/
+        name: Persist
+        # destination: "{{ homeassistant_data_dir }}config/"
+        # external: true
+        #driver_opts:
+        #    type: "nfs"
+        #    o: "addr=172.16.1.94,nolock,soft,rw"
+        #    device: ":/volume1/Srv/"
+
+networks:
+    omada_network:
+#        name: prod_net
+#        ipam:
+#            driver: default
+#            config:
+#                - subnet: "{{ main_subnet_cidr_4 }}"
+#                - gateway: "{{ gateway_router_4 }}"
+
+### END DBK

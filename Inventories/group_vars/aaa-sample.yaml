@@ -1,0 +1,24 @@
+# Name:     group_vars  aaa-sample.yaml
+# Updated:  2024-11-22
+---
+
+install_network_interface: false
+
+configure_networking:
+   management: netplan # netplan, dhcpd, NetworkManager
+
+install_roles:
+  automount:
+    - Projects
+  nodered:
+
+extra_packages:
+  - lshw
+  - build-essential
+  - git
+  - curl
+
+features:
+  - waveshare_poe_hat
+
+### END DBK

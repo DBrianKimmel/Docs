@@ -1,0 +1,13 @@
+# Name:     linode-01.yaml
+# Updated:  2024-10-22
+
+---
+
+install_roles:
+  docker:
+
+wireguard_config:
+  role: secondary  # secondary, none
+  network: 10.12.14.23/24
+
+### END DBK

@@ -1,0 +1,46 @@
+# Name:     lap-2023.yaml
+# Updated:  2024-06-26
+
+# The red H-P laptop.
+---
+
+install_roles:
+  automount:
+    Adult:
+    Documents:
+    Iso:
+    Music:
+    NetBackup:
+    Pictures:
+    Projects:
+    Samba:
+    Srv:
+    Vcs:
+  desktop:
+  developer:
+    code:
+  reboot:
+    schedule: "* 2099-1-1 0:0:0"
+  snmp:
+    location: With Brian
+
+install_network_interface: false
+
+configure_networking:
+  management: netplan
+  resolver: systemd
+#   interfaces:
+#     - ethernet: eth0
+#     - wifi: wifi0
+
+extra_packages:
+  - tree
+#   - lshw
+#   - build-essential
+#   - git
+#   - curl
+
+# features:
+#   - waveshare_poe_hat
+
+### END DBK

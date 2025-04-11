@@ -1,0 +1,15 @@
+# Name:     pi-03.yaml
+# Updated:  2025-03-08
+
+---
+
+run_services:
+  - vnc
+  - ssh
+
+install_roles:
+  snmp:
+    location: House
+    community: pinkpoppy
+
+### END DBK

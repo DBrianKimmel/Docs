@@ -1,0 +1,24 @@
+# Name:     lap-gar-01.yaml
+# Updated:  2024-06-26
+---
+
+install_node_red: false
+install_network_interface: false
+
+# configure_networking:
+#   management: netplan
+#   interfaces:
+#     - ethernet: eth0
+#     - wifi: wifi0
+
+extra_packages:
+  - tree
+#   - lshw
+#   - build-essential
+#   - git
+#   - curl
+
+# features:
+#   - waveshare_poe_hat
+
+### END DBK

@@ -1,0 +1,14 @@
+# Name:     pi-17.yaml
+# Updated:  2024-08-05
+
+# ssd-07
+---
+
+extra_packages:
+  - lshw
+
+run_services:
+  - vnc
+  - ssh
+
+### END DBK

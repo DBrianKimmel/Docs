@@ -1,0 +1,11 @@
+# Name:     host_vars  pi-11.yaml
+# Updated:  2025-02-16
+
+# system         Raspberry Pi x Model y Rev z
+# memory         0MiB System memory
+
+# This computer physically broke and was thrown out 2025-02-10
+
+---
+
+### END DBK

@@ -1,0 +1,60 @@
+# Name:     pi-04.yaml
+# Updated:  2025-03-08
+
+# This computer has a custom built hat to control the Drip Irrigation system.
+# It is mounted along with some associated equipment on the wall in the garage.
+
+# product: Raspberry Pi 4 Model B Rev 1.4
+# serial: 1000000046902638
+# width: 64 bits
+# capabilities: smp cp15_barrier setend swp tagged_addr_disabled
+#
+# 5 cores
+#
+#   Memory
+#       description: System memory
+#       size: 1846MiB
+
+# *-disk
+#     description: SCSI Disk
+#     product: Tech
+#     vendor: JMicron
+#     logical name: /dev/sda
+#     version: 0504
+#     serial: DD56419883A9F
+#     size: 238GiB (256GB)
+#   *-volume:0
+#         description: Linux filesystem partition
+#         logical name: /dev/sda1
+#         capacity: 512MiB
+#   *-volume:1
+#         description: EXT4 volume
+#         logical name: /dev/sda2
+#         serial: 6ac0c57a-309a-4005-a4f8-5686725accc4
+#         size: 32GiB
+#         capacity: 32GiB
+#   *-volume:2
+#         description: Linux filesystem partition
+#         logical name: /dev/sda3
+#         capacity: 205GiB
+
+# ssd-03 - 256G
+---
+
+extra_packages:
+  - lshw
+
+run_services:
+  - vnc
+  - ssh
+
+wireguard_config:
+  role: secondary  # secondary, none
+  network: 10.12.14.22/24
+
+install_roles:
+  snmp:
+    location: Garage, Irrigation Panel
+    community: pinkpoppy
+
+### END DBK

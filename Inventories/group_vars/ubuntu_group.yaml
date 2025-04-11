@@ -1,0 +1,10 @@
+# Name:    group_vars  ubuntu_group.yaml
+# Updated: 2024-08-24
+---
+
+docker_repo_packages:
+  - docker.io
+  - docker-compose
+  - docker-compose-v2
+
+### END DBK

@@ -1,0 +1,12 @@
+# Name: Kconfig.projbuild
+# Updated:  2025-03-02
+
+mainmenu "MqttZigbee-2"
+
+orsource "Kconfig.bluetooth"
+orsource "Kconfig.mqtt"
+orsource "Kconfig.webserver"
+orsource "Kconfig.wifi"
+orsource "Kconfig.zigbee"
+
+### END DBK

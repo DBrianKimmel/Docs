@@ -1,0 +1,13 @@
+{
+    "python.analysis.extraPaths": [
+        "./src/omada_app2/usr/local/lib/python3.10/dist-packages"
+    ],
+    "cSpell.words": [
+        "connexion",
+        "fastapi",
+        "omada",
+        "pydantic",
+        "stackpath"
+    ],
+    "ansible.python.interpreterPath": "/bin/python3"
+}

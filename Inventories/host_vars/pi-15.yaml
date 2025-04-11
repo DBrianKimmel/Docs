@@ -1,0 +1,20 @@
+# Name:     pi-15.yaml
+# Updated:  2024-04-04
+
+# description: Computer
+# product: Raspberry Pi 4 Model B Rev 1.4
+# serial: 10000000a0ef398c
+# width: 32 bits
+# capabilities: smp cp15_barrier setend swp tagged_addr_disabled
+#  *-memory
+#       description: System memory
+#       physical id: 6
+#       size: 7812MiB
+
+---
+
+run_services:
+  - vnc
+  - ssh
+
+### END DBK

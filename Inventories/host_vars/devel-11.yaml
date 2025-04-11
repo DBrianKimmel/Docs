@@ -1,0 +1,44 @@
+# Name:     devel-11.yaml
+# Updated:  2025-03-28
+
+# Type          VM Virtual Machine
+# System        Running on Proxy-01
+# Cores         2
+# Memory        8 Gb
+# Disk          100 Gb
+---
+
+configure_networking:
+  management: netplan #  netplan, dhcpd, NetworkManager
+  resolver: systemd #  systemd, resolvconf, tailscale, file
+
+install_roles:
+  automount:
+    NetBackup:
+    Projects:
+    - Vcs
+  developer:
+    ansible:
+    code:
+    espressif:
+      idf:
+      toolchain:
+  snmp:
+    location: VM in proxy-01
+    community: pinkpoppy
+  tailscale:
+    - keys_expire: false
+    - ssh: true
+    - subnet_router: true
+    - tags: server
+
+extra_packages:
+  - ansible
+  - sshpass
+  - tree
+
+wireguard_config:
+  role: primary  # secondary, none
+  network: 10.12.14.12/24
+
+### END DBK

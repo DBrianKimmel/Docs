@@ -1,0 +1,238 @@
+EESchema Schematic File Version 4
+EELAYER 30 0
+EELAYER END
+$Descr A4 11693 8268
+encoding utf-8
+Sheet 1 1
+Title ""
+Date ""
+Rev ""
+Comp ""
+Comment1 ""
+Comment2 ""
+Comment3 ""
+Comment4 ""
+$EndDescr
+$Comp
+L Device:Battery_Cell BT1
+U 1 1 5F38438B
+P 4550 6800
+F 0 "BT1" H 4668 6896 50  0000 L CNN
+F 1 "18650" H 4668 6805 50  0000 L CNN
+F 2 "Battery:BatteryHolder_MPD_BH-18650-PC2" V 4550 6860 50  0001 C CNN
+F 3 "~" V 4550 6860 50  0001 C CNN
+	1    4550 6800
+	1    0    0    -1
+$EndComp
+$Comp
+L RF_Module:ESP32-WROOM-32 U1
+U 1 1 5F387E00
+P 1950 2400
+F 0 "U1" H 1950 3981 50  0000 L TNN
+F 1 "ESP32-WROOM-32" H 1950 3890 50  0000 R BNN
+F 2 "RF_Module:ESP32-WROOM-32" H 1950 900 50  0001 C CNN
+F 3 "https://www.espressif.com/sites/default/files/documentation/esp32-wroom-32_datasheet_en.pdf" H 1650 2450 50  0001 C CNN
+	1    1950 2400
+	1    0    0    -1
+$EndComp
+$Comp
+L power:GND #PWR02
+U 1 1 5F38A47A
+P 1950 3800
+F 0 "#PWR02" H 1950 3550 50  0001 C CNN
+F 1 "GND" H 1955 3627 50  0000 C CNN
+F 2 "" H 1950 3800 50  0001 C CNN
+F 3 "" H 1950 3800 50  0001 C CNN
+	1    1950 3800
+	1    0    0    -1
+$EndComp
+$Comp
+L power:+3.3V #PWR01
+U 1 1 5F38DC96
+P 1950 1000
+F 0 "#PWR01" H 1950 850 50  0001 C CNN
+F 1 "+3.3V" H 1965 1173 50  0000 C CNN
+F 2 "" H 1950 1000 50  0001 C CNN
+F 3 "" H 1950 1000 50  0001 C CNN
+	1    1950 1000
+	1    0    0    -1
+$EndComp
+$Comp
+L Connector:RJ45_Abracon_ARJP11A-MASA-B-A-EMU2 J1
+U 1 1 5F391E1E
+P 2350 5800
+F 0 "J1" H 2350 7317 50  0000 C CNN
+F 1 "RJ45_Abracon_ARJP11A-MASA-B-A-EMU2" H 2350 7226 50  0000 C CNN
+F 2 "Connector_RJ:RJ45_Abracon_ARJP11A-MA_Horizontal" H 2350 7200 50  0001 C CNN
+F 3 "https://abracon.com/Magnetics/lan/ARJP11A.PDF" H 2200 4950 50  0001 C CNN
+	1    2350 5800
+	1    0    0    -1
+$EndComp
+$Comp
+L Sensor_Optical:APDS-9301 U3
+U 1 1 5F3DCCC0
+P 4650 1500
+F 0 "U3" H 4650 2081 50  0000 L TNN
+F 1 "APDS-9301" H 4650 1990 50  0000 R BNN
+F 2 "OptoDevice:Broadcom_APDS-9301" H 4650 1950 50  0001 C CNN
+F 3 "https://docs.broadcom.com/Docs/AV02-2315EN" H 4350 1850 50  0001 C CNN
+	1    4650 1500
+	1    0    0    -1
+$EndComp
+$Comp
+L Sensor:BME280 U4
+U 1 1 5F3E0817
+P 4750 3200
+F 0 "U4" H 4321 3246 50  0000 R CNN
+F 1 "BME280" H 4321 3155 50  0000 R CNN
+F 2 "Package_LGA:Bosch_LGA-8_2.5x2.5mm_P0.65mm_ClockwisePinNumbering" H 6250 2750 50  0001 C CNN
+F 3 "https://ae-bst.resource.bosch.com/media/_tech/media/datasheets/BST-BME280-DS002.pdf" H 4750 3000 50  0001 C CNN
+	1    4750 3200
+	1    0    0    -1
+$EndComp
+Text GLabel 1350 2800 0    50   Input ~ 0
+SC
+Text GLabel 1350 2900 0    50   Input ~ 0
+SD
+Text GLabel 5350 3100 2    50   Input ~ 0
+SC
+Text GLabel 4200 5350 0    50   Input ~ 0
+SC
+Text GLabel 4200 5450 0    50   Input ~ 0
+SD
+Text GLabel 5350 3300 2    50   Input ~ 0
+SD
+$Comp
+L power:GND #PWR08
+U 1 1 5F431639
+P 4650 3800
+F 0 "#PWR08" H 4650 3550 50  0001 C CNN
+F 1 "GND" H 4655 3627 50  0000 C CNN
+F 2 "" H 4650 3800 50  0001 C CNN
+F 3 "" H 4650 3800 50  0001 C CNN
+	1    4650 3800
+	1    0    0    -1
+$EndComp
+$Comp
+L power:GND #PWR010
+U 1 1 5F43332D
+P 4850 3800
+F 0 "#PWR010" H 4850 3550 50  0001 C CNN
+F 1 "GND" H 4855 3627 50  0000 C CNN
+F 2 "" H 4850 3800 50  0001 C CNN
+F 3 "" H 4850 3800 50  0001 C CNN
+	1    4850 3800
+	1    0    0    -1
+$EndComp
+$Comp
+L power:GND #PWR05
+U 1 1 5F4372F0
+P 4600 5750
+F 0 "#PWR05" H 4600 5500 50  0001 C CNN
+F 1 "GND" H 4605 5577 50  0000 C CNN
+F 2 "" H 4600 5750 50  0001 C CNN
+F 3 "" H 4600 5750 50  0001 C CNN
+	1    4600 5750
+	1    0    0    -1
+$EndComp
+$Comp
+L power:GND #PWR03
+U 1 1 5F439F39
+P 1950 3800
+F 0 "#PWR03" H 1950 3550 50  0001 C CNN
+F 1 "GND" H 1955 3627 50  0000 C CNN
+F 2 "" H 1950 3800 50  0001 C CNN
+F 3 "" H 1950 3800 50  0001 C CNN
+	1    1950 3800
+	1    0    0    -1
+$EndComp
+Connection ~ 1950 3800
+$Comp
+L power:GND #PWR07
+U 1 1 5F43A1A8
+P 4650 1900
+F 0 "#PWR07" H 4650 1650 50  0001 C CNN
+F 1 "GND" H 4655 1727 50  0000 C CNN
+F 2 "" H 4650 1900 50  0001 C CNN
+F 3 "" H 4650 1900 50  0001 C CNN
+	1    4650 1900
+	1    0    0    -1
+$EndComp
+$Comp
+L power:+3.3V #PWR06
+U 1 1 5F43AC05
+P 4650 1150
+F 0 "#PWR06" H 4650 1000 50  0001 C CNN
+F 1 "+3.3V" H 4665 1323 50  0000 C CNN
+F 2 "" H 4650 1150 50  0001 C CNN
+F 3 "" H 4650 1150 50  0001 C CNN
+	1    4650 1150
+	1    0    0    -1
+$EndComp
+$Comp
+L power:+3.3V #PWR09
+U 1 1 5F43BA8B
+P 4850 2650
+F 0 "#PWR09" H 4850 2500 50  0001 C CNN
+F 1 "+3.3V" H 4865 2823 50  0000 C CNN
+F 2 "" H 4850 2650 50  0001 C CNN
+F 3 "" H 4850 2650 50  0001 C CNN
+	1    4850 2650
+	1    0    0    -1
+$EndComp
+$Comp
+L power:+3.3V #PWR04
+U 1 1 5F43CD8C
+P 4600 5150
+F 0 "#PWR04" H 4600 5000 50  0001 C CNN
+F 1 "+3.3V" H 4615 5323 50  0000 C CNN
+F 2 "" H 4600 5150 50  0001 C CNN
+F 3 "" H 4600 5150 50  0001 C CNN
+	1    4600 5150
+	1    0    0    -1
+$EndComp
+$Comp
+L Device:D_Bridge_+-AA D1
+U 1 1 5F4059CC
+P 7500 1850
+F 0 "D1" H 7844 1896 50  0000 L CNN
+F 1 "D_Bridge_+-AA" H 7844 1805 50  0000 L CNN
+F 2 "Diode_SMD:Diode_Bridge_Vishay_DFS" H 7500 1850 50  0001 C CNN
+F 3 "~" H 7500 1850 50  0001 C CNN
+	1    7500 1850
+	1    0    0    -1
+$EndComp
+$Comp
+L Device:D_Bridge_+-AA D2
+U 1 1 5F40828F
+P 7550 2700
+F 0 "D2" H 7894 2746 50  0000 L CNN
+F 1 "D_Bridge_+-AA" H 7894 2655 50  0000 L CNN
+F 2 "Diode_SMD:Diode_Bridge_Vishay_DFS" H 7550 2700 50  0001 C CNN
+F 3 "~" H 7550 2700 50  0001 C CNN
+	1    7550 2700
+	1    0    0    -1
+$EndComp
+$Comp
+L Sensor:BME280 U?
+U 1 1 5F41851E
+P 5300 5450
+F 0 "U?" H 4871 5496 50  0000 R CNN
+F 1 "BME280" H 4871 5405 50  0000 R CNN
+F 2 "Package_LGA:Bosch_LGA-8_2.5x2.5mm_P0.65mm_ClockwisePinNumbering" H 6800 5000 50  0001 C CNN
+F 3 "https://ae-bst.resource.bosch.com/media/_tech/media/datasheets/BST-BME280-DS002.pdf" H 5300 5250 50  0001 C CNN
+	1    5300 5450
+	1    0    0    -1
+$EndComp
+$Comp
+L Sensor_Optical:LTR-303ALS-01 U?
+U 1 1 5F41D762
+P 7450 4400
+F 0 "U?" H 7894 4446 50  0000 L CNN
+F 1 "LTR-303ALS-01" H 7894 4355 50  0000 L CNN
+F 2 "OptoDevice:Lite-On_LTR-303ALS-01" H 7450 4850 50  0001 C CNN
+F 3 "http://optoelectronics.liteon.com/upload/download/DS86-2013-0004/LTR-303ALS-01_DS_V1.pdf" H 7150 4750 50  0001 C CNN
+	1    7450 4400
+	1    0    0    -1
+$EndComp
+$EndSCHEMATC

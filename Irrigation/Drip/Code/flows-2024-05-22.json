@@ -1,0 +1,2700 @@
+[
+    {
+        "id": "40562d7b.1a86a4",
+        "type": "tab",
+        "label": "Documentation",
+        "disabled": false,
+        "info": ""
+    },
+    {
+        "id": "3eec06af.97feaa",
+        "type": "tab",
+        "label": "Front Drip",
+        "disabled": false,
+        "info": ""
+    },
+    {
+        "id": "215f6eda.2d3da2",
+        "type": "tab",
+        "label": "Lanai Drip",
+        "disabled": false,
+        "info": ""
+    },
+    {
+        "id": "4f25a80b.af698",
+        "type": "tab",
+        "label": "Citrus Drip",
+        "disabled": false,
+        "info": ""
+    },
+    {
+        "id": "352365d4.3efb42",
+        "type": "tab",
+        "label": "Pool Fill",
+        "disabled": false,
+        "info": ""
+    },
+    {
+        "id": "e06fcddf.ea3ac8",
+        "type": "tab",
+        "label": "House Info",
+        "disabled": false,
+        "info": ""
+    },
+    {
+        "id": "ada68719a41809b8",
+        "type": "mqtt-broker",
+        "name": "",
+        "broker": "10.87.1.62",
+        "port": "1883",
+        "clientid": "",
+        "autoConnect": true,
+        "usetls": false,
+        "protocolVersion": "5",
+        "keepalive": "60",
+        "cleansession": true,
+        "birthTopic": "",
+        "birthQos": "0",
+        "birthPayload": "",
+        "birthMsg": {},
+        "closeTopic": "",
+        "closeQos": "0",
+        "closePayload": "",
+        "closeMsg": {},
+        "willTopic": "",
+        "willQos": "0",
+        "willPayload": "",
+        "willMsg": {},
+        "sessionExpiry": ""
+    },
+    {
+        "id": "422cd955.92168",
+        "type": "position-config",
+        "name": "",
+        "isValide": "true",
+        "longitude": "0",
+        "latitude": "0",
+        "angleType": "deg",
+        "timeZoneOffset": 99,
+        "timeZoneDST": 0,
+        "stateTimeFormat": "3",
+        "stateDateFormat": "12"
+    },
+    {
+        "id": "9a021252.f36278",
+        "type": "ui_tab",
+        "name": "Irrigation",
+        "icon": "dashboard",
+        "disabled": false,
+        "hidden": false
+    },
+    {
+        "id": "43fdf84d.152e5",
+        "type": "ui_group",
+        "name": "Start Time",
+        "tab": "9a021252.f36278",
+        "order": 2,
+        "disp": true,
+        "width": "6",
+        "collapse": false
+    },
+    {
+        "id": "8bdb849c.fa4468",
+        "type": "ui_group",
+        "name": "End Hour",
+        "tab": "9a021252.f36278",
+        "order": 3,
+        "disp": true,
+        "width": "6",
+        "collapse": false
+    },
+    {
+        "id": "c3fe2dec.0789",
+        "type": "ui_group",
+        "name": "Run Time",
+        "tab": "9a021252.f36278",
+        "order": 4,
+        "disp": true,
+        "width": "6",
+        "collapse": false
+    },
+    {
+        "id": "7976c231.5dc8ec",
+        "type": "ui_group",
+        "name": "Interval",
+        "tab": "9a021252.f36278",
+        "order": 5,
+        "disp": true,
+        "width": "6",
+        "collapse": false
+    },
+    {
+        "id": "f7af3810.a7bd98",
+        "type": "ui_group",
+        "name": "Override",
+        "tab": "9a021252.f36278",
+        "order": 6,
+        "disp": true,
+        "width": "6",
+        "collapse": false
+    },
+    {
+        "id": "ee624696.7dfc5",
+        "type": "ui_group",
+        "name": "Chart",
+        "tab": "9a021252.f36278",
+        "order": 1,
+        "disp": false,
+        "width": "24",
+        "collapse": false
+    },
+    {
+        "id": "7775a903.ac66c",
+        "type": "ui_base",
+        "theme": {
+            "name": "theme-light",
+            "lightTheme": {
+                "default": "#0094CE",
+                "baseColor": "#0094CE",
+                "baseFont": "-apple-system,BlinkMacSystemFont,Segoe UI,Roboto,Oxygen-Sans,Ubuntu,Cantarell,Helvetica Neue,sans-serif",
+                "edited": true,
+                "reset": false
+            },
+            "darkTheme": {
+                "default": "#097479",
+                "baseColor": "#097479",
+                "baseFont": "-apple-system,BlinkMacSystemFont,Segoe UI,Roboto,Oxygen-Sans,Ubuntu,Cantarell,Helvetica Neue,sans-serif",
+                "edited": false
+            },
+            "customTheme": {
+                "name": "Untitled Theme 1",
+                "default": "#4B7930",
+                "baseColor": "#4B7930",
+                "baseFont": "-apple-system,BlinkMacSystemFont,Segoe UI,Roboto,Oxygen-Sans,Ubuntu,Cantarell,Helvetica Neue,sans-serif"
+            },
+            "themeState": {
+                "base-color": {
+                    "default": "#0094CE",
+                    "value": "#0094CE",
+                    "edited": false
+                },
+                "page-titlebar-backgroundColor": {
+                    "value": "#0094CE",
+                    "edited": false
+                },
+                "page-backgroundColor": {
+                    "value": "#fafafa",
+                    "edited": false
+                },
+                "page-sidebar-backgroundColor": {
+                    "value": "#ffffff",
+                    "edited": false
+                },
+                "group-textColor": {
+                    "value": "#1bbfff",
+                    "edited": false
+                },
+                "group-borderColor": {
+                    "value": "#ffffff",
+                    "edited": false
+                },
+                "group-backgroundColor": {
+                    "value": "#ffffff",
+                    "edited": false
+                },
+                "widget-textColor": {
+                    "value": "#111111",
+                    "edited": false
+                },
+                "widget-backgroundColor": {
+                    "value": "#0094ce",
+                    "edited": false
+                },
+                "widget-borderColor": {
+                    "value": "#ffffff",
+                    "edited": false
+                },
+                "base-font": {
+                    "value": "-apple-system,BlinkMacSystemFont,Segoe UI,Roboto,Oxygen-Sans,Ubuntu,Cantarell,Helvetica Neue,sans-serif"
+                }
+            },
+            "angularTheme": {
+                "primary": "indigo",
+                "accents": "blue",
+                "warn": "red",
+                "background": "grey",
+                "palette": "light"
+            }
+        },
+        "site": {
+            "name": "Node-RED Dashboard",
+            "hideToolbar": "false",
+            "allowSwipe": "false",
+            "lockMenu": "false",
+            "allowTempTheme": "true",
+            "dateFormat": "DD/MM/YYYY",
+            "sizes": {
+                "sx": 48,
+                "sy": 48,
+                "gx": 6,
+                "gy": 6,
+                "cx": 6,
+                "cy": 6,
+                "px": 0,
+                "py": 0
+            }
+        }
+    },
+    {
+        "id": "16c3dff8.b8cde8",
+        "type": "comment",
+        "z": "40562d7b.1a86a4",
+        "name": "Extra Palette items",
+        "info": "- node-red-dashboard\n- node-red-contrib-config\n- node-red-contrib-cron-plus\n- node-red-contrib-sun-position",
+        "x": 110,
+        "y": 100,
+        "wires": []
+    },
+    {
+        "id": "52641cb9.5fb914",
+        "type": "function",
+        "z": "40562d7b.1a86a4",
+        "name": "Standard Names",
+        "func": "//\nvar START_HOUR = 'StartHour';\nvar END_HOUR = 'EndHour';\nvar RUN_TIME = 'RunTime';\nvar INTERVAL_HOURS = 'Interval';\nvar SWITCH_STATUS = 'Switch';\nvar RELAY_STATUS = 'Relay';\n",
+        "outputs": 1,
+        "noerr": 0,
+        "initialize": "",
+        "finalize": "",
+        "libs": [],
+        "x": 130,
+        "y": 200,
+        "wires": [
+            []
+        ]
+    },
+    {
+        "id": "6114180.bc7b6e8",
+        "type": "comment",
+        "z": "40562d7b.1a86a4",
+        "name": "Settings.js",
+        "info": "We are using localdisk context saving.\n\nBe sure to enable it is '~/.node-red/settings.js'.\n\n",
+        "x": 100,
+        "y": 60,
+        "wires": []
+    },
+    {
+        "id": "f1091fe4f3649c50",
+        "type": "comment",
+        "z": "40562d7b.1a86a4",
+        "name": "GPIO",
+        "info": "Note.\n\nBe sure that the user running node-red (briank) has been\nadded to the groups gpio.\n\nAlso, as a precaution, add briank to spi and i2c.",
+        "x": 90,
+        "y": 140,
+        "wires": []
+    },
+    {
+        "id": "1d4e0a48.76ebae",
+        "type": "function",
+        "z": "3eec06af.97feaa",
+        "name": "Display Dash F",
+        "func": "// Runs at initialization time\n// Puts the file stored values on the dashboard\n\nvar NAME   = 'Front Drip';\nvar ZONE   = 'Front';\nvar SYSTEM = 'Drip';\n\nvar START_HOUR = 'StartHour';\nvar END_HOUR = 'EndHour';\nvar RUN_TIME = 'RunTime';\nvar INTERVAL_HOURS = 'Interval';\nvar SWITCH_STATUS = 'Switch';\nvar RELAY_STATUS = 'Relay';\nvar SCHEDULE = 'Schedule';\n\n// Be sure the 'flow' variable exists and is initially set to the default.\nfunction get_set_flow(p_name, p_default) {\n    var l_val = flow.get(p_name, 'file');\n    if (l_val === undefined) l_val = p_default;\n    flow.set(p_name, l_val);\n    flow.set(p_name, l_val, 'file');\n    var l_ret = {};\n    l_ret.topic = p_name;\n    l_ret.payload = l_val;\n    return l_ret;\n}\n\nflow.set(\"FlowId\", NAME, 'file');\nvar msg_1 = get_set_flow(START_HOUR, 5);\nvar msg_2 = get_set_flow(END_HOUR, 23);\nvar msg_3 = get_set_flow(RUN_TIME, 15);\nvar msg_4 = get_set_flow(INTERVAL_HOURS, 4);\nvar msg_5 = get_set_flow(SWITCH_STATUS, false);\nvar msg_6 = get_set_flow(SCHEDULE, 1);\n\nnode.send([msg_1, msg_2, msg_3, msg_4, msg_5, msg_6]);\n\n// ### END DBK",
+        "outputs": 6,
+        "noerr": 0,
+        "initialize": "",
+        "finalize": "",
+        "libs": [],
+        "x": 120,
+        "y": 280,
+        "wires": [
+            [
+                "ddbc767c.b4afe8"
+            ],
+            [
+                "c93976ba.062c38"
+            ],
+            [
+                "aa54b40c.f29a6"
+            ],
+            [
+                "51b7c1e9.afe6c"
+            ],
+            [
+                "7397e9af.13b87"
+            ],
+            [
+                "96ae2f32.d7f738"
+            ]
+        ],
+        "inputLabels": [
+            "Initialize"
+        ],
+        "outputLabels": [
+            "Start Hour dashboard entry",
+            "End Hour dashboard entry",
+            "Run Time dashboard entry",
+            "Interval dashboard entry",
+            "Switch, Manual Override dashboard entry",
+            "Schedule Calculation"
+        ]
+    },
+    {
+        "id": "c489d937.7dca7",
+        "type": "debug",
+        "z": "3eec06af.97feaa",
+        "name": "Front Drip Debug",
+        "active": false,
+        "tosidebar": true,
+        "console": false,
+        "tostatus": true,
+        "complete": "true",
+        "targetType": "full",
+        "statusVal": "payload",
+        "statusType": "auto",
+        "x": 1150,
+        "y": 480,
+        "wires": []
+    },
+    {
+        "id": "53c97300.b7d984",
+        "type": "inject",
+        "z": "3eec06af.97feaa",
+        "name": "timestamp",
+        "props": [
+            {
+                "p": "payload"
+            },
+            {
+                "p": "topic",
+                "vt": "str"
+            }
+        ],
+        "repeat": "86400",
+        "crontab": "",
+        "once": true,
+        "onceDelay": "1.1",
+        "topic": "Initialize",
+        "payload": "",
+        "payloadType": "date",
+        "x": 130,
+        "y": 60,
+        "wires": [
+            [
+                "1d4e0a48.76ebae"
+            ]
+        ]
+    },
+    {
+        "id": "f30192f8.ec0a7",
+        "type": "config",
+        "z": "3eec06af.97feaa",
+        "name": "",
+        "properties": [
+            {
+                "p": "Relay",
+                "pt": "flow",
+                "to": "false",
+                "tot": "bool"
+            },
+            {
+                "p": "Switch",
+                "pt": "flow",
+                "to": "false",
+                "tot": "bool"
+            }
+        ],
+        "active": true,
+        "x": 410,
+        "y": 100,
+        "wires": []
+    },
+    {
+        "id": "96ae2f32.d7f738",
+        "type": "function",
+        "z": "3eec06af.97feaa",
+        "name": "Calc Schedules",
+        "func": "// Calc a start and stop pair of schedule entries\n\nvar NAME   = 'Front Drip';\nvar ZONE   = 'Front';\nvar SYSTEM = 'Drip';\nvar START_MINUTE = 0;\n\nvar START_HOUR = 'StartHour';\nvar END_HOUR = 'EndHour';\nvar RUN_TIME = 'RunTime';\nvar INTERVAL_HOURS = 'Interval';\nvar SWITCH_STATUS = 'Switch';\nvar RELAY_STATUS = 'Relay';\n\nfunction build_cron(p_on_off, p_seq, p_hour, p_minute) {\n    l_minute = p_minute % 60;\n    l_hour = p_hour + Math.floor(p_minute / 60)\n    l_cron = '0 ' + l_minute + ' ' + l_hour + ' * * *';\n    var msg = {};\n    msg.topic = 'Schedule';\n    msg.payload = {};\n    msg.payload.hr  = l_hour;\n    msg.payload.min = l_minute;\n    msg.payload.sec = 0;\n    msg.payload.command = 'add';\n    msg.payload.name = ZONE + '-' + p_seq;\n    msg.payload.topic = 'Schedule';\n    msg.payload.expression = l_cron;\n    msg.payload.expressionType = 'cron';\n    msg.payload.payloadType = 'default';\n    msg.payload.limit = 1;\n    // this is what gets sent when the task triggers.\n    msg.payload.payload = {};\n    msg.payload.payload.topic = 'Schedule';\n    msg.payload.payload.zone = ZONE;\n    msg.payload.payload.command = p_on_off;\n    msg.payload.payload.trace = 'DBK Trace';\n    return msg;\n}\n\nvar l_rt   = flow.get(RUN_TIME, 'file');\nvar l_st   = flow.get(START_HOUR, 'file') || 7;\nvar l_et   = flow.get(END_HOUR, 'file') || 23;\nvar l_int  = flow.get(INTERVAL_HOURS, 'file') || 0;\nvar l_cron = '* * * * * *';\n\nvar l_count = 0;\n\n// erase all existing schedule\nmsg.payload = {};\nmsg.payload.command = 'delete-all-dynamic';\nnode.send(msg);\n\nif (l_int !== 0) {\n    l_count = parseInt(24 / l_int);\n}\n\nnode.status({fill:'red', shape:'dot', text:'Count: ' + l_count});\n\n// calc on then off schedules\n// Double the stop so we do not leave water on if a missed signal occurs.\nvar l_hour = l_st;\nvar l_start = START_MINUTE;\nfor (l_ix = 0; l_ix < l_et; l_ix++) {\n    if (l_hour > l_et) break;\n    msg_out = build_cron('on',  l_ix*3 + 1, l_hour, l_start);\n    node.send(msg_out);\n    msg_out = build_cron('off', l_ix*3 + 2, l_hour, l_start + l_rt);\n    node.send(msg_out);\n    msg_out = build_cron('off', l_ix*3 + 3, l_hour, l_start + l_rt + 1);\n    node.send(msg_out);\n    l_hour = l_hour + l_int;\n    l_x = l_ix;\n    // node.warn('Loop Ix: ' + l_ix + '; Hour: ' + l_hour);\n}\n\n// start all existing (dynamic) schedule\nmsg.payload = {};\nmsg.payload.command = 'start-all-dynamic';\nnode.send(msg);\n\nnode.status({fill:'red', shape:'dot', text:'Count: ' + l_count + ' ' + l_x});\nnode.done();\n\n// END DBK\n\n",
+        "outputs": 1,
+        "noerr": 0,
+        "initialize": "",
+        "finalize": "",
+        "libs": [],
+        "x": 420,
+        "y": 620,
+        "wires": [
+            [
+                "296f9ccc.d02d34"
+            ]
+        ]
+    },
+    {
+        "id": "22ee9acb.5d8f06",
+        "type": "function",
+        "z": "3eec06af.97feaa",
+        "name": "Relay F",
+        "func": "// Control the relay that turns on the front drip relay.\n\nvar NAME   = 'Front Drip';\nvar ZONE   = 'Front';\nvar SYSTEM = 'Drip';\nvar CHART_ON  = 0.95;\nvar CHART_OFF = 0.08;\n\nvar START_HOUR = 'StartHour';\nvar END_HOUR = 'EndHour';\nvar RUN_TIME = 'RunTime';\nvar INTERVAL_HOURS = 'Interval';\nvar SWITCH_STATUS = 'Switch';\nvar RELAY_STATUS = 'Relay';\nvar RELAY_ON  = 1;\nvar RELAY_OFF = 0;\n\nvar l_date   = new Date();\nvar l_hour   = l_date.getHours();\nvar l_minute = l_date.getMinutes();\n\n// For information in debug and mqtt messages\nvar l_house  = global.get('HouseName');\nvar l_node   = global.get('NodeName');\nvar l_ip     = global.get('PublicIpV4');\n\n// Get the times.\nvar l_st = flow.get(START_HOUR);\nvar l_rt = flow.get(RUN_TIME);\nvar l_in = flow.get(INTERVAL_HOURS);\n\nvar l_switch = flow.get(SWITCH_STATUS);\nvar l_relay  = flow.get(RELAY_STATUS);\n\nvar PREFIX   = 'pyhouse/' + l_house;\nvar M_TOPIC  = '/house/irrigation/status';\n\nvar mqtt_msg,\n    chart_msg,\n    debug_msg;\n\nfunction build_and_send_control_message(p_msg) {\n    var msg = {};\n    msg.topic = 'Control Message';\n    msg.payload = p_msg;\n    node.send([msg, null, null, null]);\n}\nfunction build_and_send_mqtt_message(p_msg) {\n    var msg = {};\n    msg.topic = PREFIX + M_TOPIC;\n    msg.payload = {};\n    msg.payload.Status = p_msg;\n    msg.payload.Sender = l_node;\n    msg.payload.Location = NAME;\n    msg.payload.System   = 'Drip';\n    msg.payload.Time     = l_date;\n    msg.payload.Zone     = ZONE;\n    node.send([null, msg, null, null]);\n}\nfunction build_and_send_chart_message(p_msg) {\n    var msg = {};\n    msg.topic  = NAME;\n    msg.series = NAME;\n    msg.label  = NAME;\n    msg.payload = p_msg;\n    node.send([null, null, msg, null]);\n}\nfunction build_and_send_debug_message(p_msg) {\n    var msg = {};\n    msg.topic = 'Debug Message';\n    msg.payload = p_msg;\n    msg.status = NAME + ' relay: ' + l_relay;\n    node.send([null, null, null, msg]);\n}\n\n// Turn drip on\nfunction turnRelayOn(pType) {\n    if (l_relay !== true) {\n        build_and_send_chart_message(CHART_OFF); \n        build_and_send_chart_message(CHART_ON);\n        //build_and_send_debug_message('Turned ' + NAME + ' ON ' + pType);\n    } else {\n        //build_and_send_debug_message('Kept ' + NAME +' ON ' + pType);\n    }\n    build_and_send_control_message(RELAY_ON);\n    build_and_send_mqtt_message('On');\n    flow.set(RELAY_STATUS, true);\n    node.status({fill:\"green\", shape:\"dot\", text: NAME + \" - ON.\"});\n}\n// Turn drip off\nfunction turnRelayOff(pType) {\n    if (l_relay === true) {  // Turning drip system off.\n        build_and_send_chart_message(CHART_ON);\n        build_and_send_chart_message(CHART_OFF);\n        //build_and_send_debug_message('Turned ' + NAME + ' OFF ' + pType);\n    } else {\n        //build_and_send_debug_message('Kept ' + NAME +' OFF ' + pType);\n    }\n    build_and_send_control_message(RELAY_OFF);\n    build_and_send_mqtt_message('Off');\n    flow.set(RELAY_STATUS, false);\n    node.status({fill:\"red\", shape:\"ring\", text: NAME + \" - OFF.\"});\n}\n\n// Main \n\n// node.warn('Topic: ' + msg.topic );\nswitch (msg.topic) {\n\n    case 'Timer':\n        if (msg.payload === 'on') {\n            turnRelayOn('BackupTimer');\n        } else {\n            turnRelayOff('BackupTimer');\n        }\n        break;\n\n    case 'Schedule':\n        if (msg.payload.config.payload.command === 'on') {\n            turnRelayOn(\"Schedule\");\n        } else {\n            turnRelayOff(\"Schedule\");\n        }\n        break;\n\n    case 'Switch':\n        if (msg.payload === true) {\n            turnRelayOn(\"Manual\");\n        } else {\n            turnRelayOff(\"Manual\");\n        }\n        break;\n\n    case 'Mqtt':\n        if (msg.payload === 'On') {\n            turnRelayOn(\"Mqtt\");\n        } else {\n            turnRelayOff(\"Mqtt\");\n        }\n        break;\n\n    case 'ChartTimer':\n        if (l_relay) {\n            build_and_send_chart_message(CHART_ON)\n        } else {\n            build_and_send_chart_message(CHART_OFF);\n        }\n        break;\n\n    default:\n        var l_msg = 'Topic: ' + msg.topic + '\\n'\n        + 'Payload: ' + msg.payload + '\\n'\n        ;\n        build_and_send_debug_message('Unknown message:\\nTopic: ' + msg.topic + '\\n'\n        + 'Payload: ' + JSON.stringify(msg.payload) + '\\n');\n        break;\n}\n\n// ### END DBK",
+        "outputs": 4,
+        "noerr": 0,
+        "initialize": "",
+        "finalize": "",
+        "libs": [],
+        "x": 900,
+        "y": 400,
+        "wires": [
+            [
+                "4fcd75b5.b8229c"
+            ],
+            [
+                "b93cc2da.94b7c8"
+            ],
+            [
+                "746a888e.334b8"
+            ],
+            [
+                "c489d937.7dca7"
+            ]
+        ],
+        "outputLabels": [
+            "GPIO Output",
+            "MQTT",
+            "Chart plotting",
+            "Debug"
+        ]
+    },
+    {
+        "id": "4fcd75b5.b8229c",
+        "type": "rpi-gpio out",
+        "z": "3eec06af.97feaa",
+        "name": "",
+        "pin": "19",
+        "set": true,
+        "level": "0",
+        "freq": "",
+        "out": "out",
+        "bcm": true,
+        "x": 1120,
+        "y": 60,
+        "wires": [],
+        "info": "Front Drip Zone\n\nGPIO #13\n\nPin 35"
+    },
+    {
+        "id": "b93cc2da.94b7c8",
+        "type": "mqtt out",
+        "z": "3eec06af.97feaa",
+        "name": "",
+        "topic": "",
+        "qos": "",
+        "retain": "",
+        "respTopic": "",
+        "contentType": "",
+        "userProps": "",
+        "correl": "",
+        "expiry": "",
+        "broker": "ada68719a41809b8",
+        "x": 1110,
+        "y": 320,
+        "wires": []
+    },
+    {
+        "id": "c341a83b.ad93c",
+        "type": "mqtt in",
+        "z": "3eec06af.97feaa",
+        "name": "",
+        "topic": "pyhouse/*",
+        "qos": "2",
+        "datatype": "auto",
+        "broker": "ada68719a41809b8",
+        "nl": false,
+        "rap": true,
+        "rh": 0,
+        "inputs": 0,
+        "x": 120,
+        "y": 480,
+        "wires": [
+            [
+                "9fb1c630.ac4178"
+            ]
+        ]
+    },
+    {
+        "id": "9fb1c630.ac4178",
+        "type": "function",
+        "z": "3eec06af.97feaa",
+        "name": "Mqtt Filter F",
+        "func": "// Filter out Mqtt messages that we don't want to see.\n\nvar NAME   = 'Front Drip';\nvar ZONE   = 'Front';\nvar SYSTEM = 'Drip';\n\nvar START_HOUR = 'StartHour';\nvar END_HOUR = 'EndHour';\nvar RUN_TIME = 'RunTime';\nvar INTERVAL_HOURS = 'Interval';\nvar SWITCH_STATUS = 'Switch';\nvar RELAY_STATUS = 'Relay';\nvar SCHEDULE = 'Schedule';\n\nvar M_TOPIC   = '/irrigation/citrusdrip/';\nvar l_house  = global.get('HouseName');\nvar PREFIX   = 'pyhouse/' + l_house + M_TOPIC;\nvar mqtt_msg,\n    debug_msg;\n\nnode.warn('Mqtt Msg rxed - Topic: ' + msg.topic );\n\nif (msg.topic === PREFIX + 'control') {\n    mqtt.topic   = msg.topic;\n    mqtt.payload = msg.payload;\n    node.send([mqtt_msg, null]);\n} else {\n    debug_msg = {};\n    debug_msg.topic       = 'Citrus Drip Filter Mqtt message';\n    debug_msg.old_topic   = msg.topic;\n    debug_msg.old_payload = msg.payload;\n    debug_msg.my_prefix   = PREFIX + 'control';\n    node.send([null, debug_msg]);\n}\n\nnode.done();\nreturn msg;\n\n// ### END DBK",
+        "outputs": 2,
+        "noerr": 0,
+        "initialize": "",
+        "finalize": "",
+        "libs": [],
+        "x": 630,
+        "y": 480,
+        "wires": [
+            [
+                "22ee9acb.5d8f06"
+            ],
+            [
+                "c489d937.7dca7"
+            ]
+        ]
+    },
+    {
+        "id": "2567306f.184368",
+        "type": "link in",
+        "z": "3eec06af.97feaa",
+        "name": "Chart In F",
+        "links": [
+            "99c37e7d.f9a0d"
+        ],
+        "x": 855,
+        "y": 220,
+        "wires": [
+            [
+                "22ee9acb.5d8f06"
+            ]
+        ]
+    },
+    {
+        "id": "e25c7759.b9bdb",
+        "type": "function",
+        "z": "3eec06af.97feaa",
+        "name": "Save Vals F",
+        "func": "// Store the new value\n\nvar NAME = msg.topic;\nvar l_val = msg.payload;\n\nflow.set(NAME, l_val);\nflow.set(NAME, l_val, 'file');\n\nreturn msg;\n\n// END DBK",
+        "outputs": 1,
+        "noerr": 0,
+        "initialize": "",
+        "finalize": "",
+        "libs": [],
+        "x": 630,
+        "y": 320,
+        "wires": [
+            [
+                "96ae2f32.d7f738"
+            ]
+        ]
+    },
+    {
+        "id": "746a888e.334b8",
+        "type": "link out",
+        "z": "3eec06af.97feaa",
+        "name": "Chart F",
+        "links": [
+            "96f6beb5.555a4"
+        ],
+        "x": 1075,
+        "y": 380,
+        "wires": []
+    },
+    {
+        "id": "1c8fd387.ed7acc",
+        "type": "debug",
+        "z": "3eec06af.97feaa",
+        "name": "Front DEBUG 1",
+        "active": false,
+        "tosidebar": true,
+        "console": false,
+        "tostatus": false,
+        "complete": "true",
+        "targetType": "full",
+        "statusVal": "",
+        "statusType": "auto",
+        "x": 920,
+        "y": 560,
+        "wires": []
+    },
+    {
+        "id": "272bbc85.31714c",
+        "type": "debug",
+        "z": "3eec06af.97feaa",
+        "name": "front DEBUG 2",
+        "active": false,
+        "tosidebar": true,
+        "console": false,
+        "tostatus": false,
+        "complete": "true",
+        "targetType": "full",
+        "statusVal": "",
+        "statusType": "auto",
+        "x": 920,
+        "y": 620,
+        "wires": []
+    },
+    {
+        "id": "296f9ccc.d02d34",
+        "type": "cronplus",
+        "z": "3eec06af.97feaa",
+        "name": "",
+        "outputField": "payload",
+        "timeZone": "",
+        "persistDynamic": true,
+        "commandResponseMsgOutput": "output2",
+        "outputs": 2,
+        "options": [],
+        "x": 620,
+        "y": 620,
+        "wires": [
+            [
+                "22ee9acb.5d8f06",
+                "1c8fd387.ed7acc"
+            ],
+            [
+                "272bbc85.31714c"
+            ]
+        ]
+    },
+    {
+        "id": "7397e9af.13b87",
+        "type": "ui_switch",
+        "z": "3eec06af.97feaa",
+        "name": "Switch F",
+        "label": "Front",
+        "tooltip": "",
+        "group": "f7af3810.a7bd98",
+        "order": 1,
+        "width": 0,
+        "height": 0,
+        "passthru": true,
+        "decouple": "false",
+        "topic": "Switch",
+        "topicType": "str",
+        "style": "",
+        "onvalue": "true",
+        "onvalueType": "bool",
+        "onicon": "",
+        "oncolor": "",
+        "offvalue": "false",
+        "offvalueType": "bool",
+        "officon": "",
+        "offcolor": "",
+        "animate": false,
+        "className": "",
+        "x": 400,
+        "y": 400,
+        "wires": [
+            [
+                "e25c7759.b9bdb",
+                "22ee9acb.5d8f06"
+            ]
+        ]
+    },
+    {
+        "id": "ddbc767c.b4afe8",
+        "type": "ui_slider",
+        "z": "3eec06af.97feaa",
+        "name": "Start Hour F",
+        "label": "Front",
+        "tooltip": "",
+        "group": "43fdf84d.152e5",
+        "order": 1,
+        "width": 0,
+        "height": 0,
+        "passthru": true,
+        "outs": "end",
+        "topic": "StartHour",
+        "topicType": "str",
+        "min": 0,
+        "max": "23",
+        "step": 1,
+        "className": "",
+        "x": 410,
+        "y": 160,
+        "wires": [
+            [
+                "e25c7759.b9bdb"
+            ]
+        ]
+    },
+    {
+        "id": "c93976ba.062c38",
+        "type": "ui_slider",
+        "z": "3eec06af.97feaa",
+        "name": "End Hour F",
+        "label": "Front",
+        "tooltip": "",
+        "group": "8bdb849c.fa4468",
+        "order": 1,
+        "width": 0,
+        "height": 0,
+        "passthru": true,
+        "outs": "end",
+        "topic": "EndHour",
+        "topicType": "str",
+        "min": 0,
+        "max": "23",
+        "step": 1,
+        "className": "",
+        "x": 410,
+        "y": 220,
+        "wires": [
+            [
+                "e25c7759.b9bdb"
+            ]
+        ]
+    },
+    {
+        "id": "aa54b40c.f29a6",
+        "type": "ui_slider",
+        "z": "3eec06af.97feaa",
+        "name": "Run Time F",
+        "label": "Front",
+        "tooltip": "",
+        "group": "c3fe2dec.0789",
+        "order": 1,
+        "width": 0,
+        "height": 0,
+        "passthru": true,
+        "outs": "end",
+        "topic": "RunTime",
+        "topicType": "str",
+        "min": 0,
+        "max": "59",
+        "step": 1,
+        "className": "",
+        "x": 410,
+        "y": 280,
+        "wires": [
+            [
+                "e25c7759.b9bdb"
+            ]
+        ]
+    },
+    {
+        "id": "51b7c1e9.afe6c",
+        "type": "ui_slider",
+        "z": "3eec06af.97feaa",
+        "name": "Interval F",
+        "label": "Front",
+        "tooltip": "",
+        "group": "7976c231.5dc8ec",
+        "order": 1,
+        "width": 0,
+        "height": 0,
+        "passthru": true,
+        "outs": "end",
+        "topic": "Interval",
+        "topicType": "str",
+        "min": 0,
+        "max": "23",
+        "step": 1,
+        "className": "",
+        "x": 400,
+        "y": 340,
+        "wires": [
+            [
+                "e25c7759.b9bdb"
+            ]
+        ]
+    },
+    {
+        "id": "86d75657.81efd",
+        "type": "function",
+        "z": "215f6eda.2d3da2",
+        "name": "Display Dash L",
+        "func": "// Runs at initialization time\n// Puts the file stored values on the dashboard\n\nvar NAME = 'Lanai Drip';\n\nvar START_HOUR = 'StartHour';\nvar END_HOUR = 'EndHour';\nvar RUN_TIME = 'RunTime';\nvar INTERVAL_HOURS = 'Interval';\nvar SWITCH_STATUS = 'Switch';\nvar RELAY_STATUS = 'Relay';\nvar SCHEDULE = 'Schedule';\n\n// Be sure the 'flow' variable exists and is initially set to the default.\nfunction get_set_flow(p_name, p_default) {\n    var l_val = flow.get(p_name, 'file');\n    if (l_val === undefined) l_val = p_default;\n    flow.set(p_name, l_val);\n    flow.set(p_name, l_val, 'file');\n    var l_ret = {};\n    l_ret.topic = p_name;\n    l_ret.payload = l_val;\n    return l_ret;\n}\n\nflow.set(\"FlowId\", NAME, 'file');\nvar msg_1 = get_set_flow(START_HOUR, 5);\nvar msg_2 = get_set_flow(END_HOUR, 23);\nvar msg_3 = get_set_flow(RUN_TIME, 15);\nvar msg_4 = get_set_flow(INTERVAL_HOURS, 4);\nvar msg_5 = get_set_flow(SWITCH_STATUS, false);\nvar msg_6 = get_set_flow(SCHEDULE, 1);\n\nnode.send([msg_1, msg_2, msg_3, msg_4, msg_5, msg_6]);\n\n// ### END DBK",
+        "outputs": 6,
+        "noerr": 0,
+        "initialize": "",
+        "finalize": "",
+        "libs": [],
+        "x": 140,
+        "y": 280,
+        "wires": [
+            [
+                "3e4d95c1.b2ae52"
+            ],
+            [
+                "55e61913.ac05d8"
+            ],
+            [
+                "f8e2908a.93b68"
+            ],
+            [
+                "254db736.1c7b98"
+            ],
+            [
+                "3f23e652.9873da"
+            ],
+            [
+                "72f2846e.052b74"
+            ]
+        ]
+    },
+    {
+        "id": "eac31a27.07748",
+        "type": "debug",
+        "z": "215f6eda.2d3da2",
+        "name": "Lanai Drip Debug",
+        "active": false,
+        "tosidebar": true,
+        "console": false,
+        "tostatus": true,
+        "complete": "true",
+        "targetType": "full",
+        "statusVal": "payload",
+        "statusType": "auto",
+        "x": 1210,
+        "y": 480,
+        "wires": []
+    },
+    {
+        "id": "72f2846e.052b74",
+        "type": "function",
+        "z": "215f6eda.2d3da2",
+        "name": "Calc Schedules",
+        "func": "// Calc a start and stop pair of schedule entries\n\n// Calc a start and stop pair of schedule entries\n\nvar ZONE = 'LanaiDrip';\nvar START_MINUTE = 0;\n\nvar START_HOUR = 'StartHour';\nvar END_HOUR = 'EndHour';\nvar RUN_TIME = 'RunTime';\nvar INTERVAL_HOURS = 'Interval';\nvar SWITCH_STATUS = 'Switch';\nvar RELAY_STATUS = 'Relay';\n\nfunction build_cron(p_on_off, p_seq, p_hour, p_minute) {\n    l_minute = p_minute % 60;\n    l_hour = p_hour + Math.floor(p_minute / 60)\n    l_cron = '0 ' + l_minute + ' ' + l_hour + ' * * *';\n    var msg = {};\n    msg.topic = 'Schedule';\n    msg.payload = {};\n    msg.payload.hr  = l_hour;\n    msg.payload.min = l_minute;\n    msg.payload.sec = 0;\n    msg.payload.command = 'add';\n    msg.payload.name = ZONE + '-' + p_seq;\n    msg.payload.topic = 'Schedule';\n    msg.payload.expression = l_cron;\n    msg.payload.expressionType = 'cron';\n    msg.payload.payloadType = 'default';\n    msg.payload.limit = 1;\n    // this is what gets sent when the task triggers.\n    msg.payload.payload = {};\n    msg.payload.payload.topic = 'Schedule';\n    msg.payload.payload.zone = ZONE;\n    msg.payload.payload.command = p_on_off;\n    msg.payload.payload.trace = 'Lanai Calc schedules cron ';\n    return msg;\n}\n\nvar l_rt   = flow.get(RUN_TIME, 'file');\nvar l_st   = flow.get(START_HOUR, 'file') || 7;\nvar l_et   = flow.get(END_HOUR, 'file') || 23;\nvar l_int  = flow.get(INTERVAL_HOURS, 'file') || 0;\nvar l_cron = '* * * * * *';\n\nvar l_count = 0;\nif (l_int !== 0) {\n    l_count = parseInt(24 / l_int);\n}\n\n// erase all existing schedule\nmsg.payload = {};\nmsg.payload.command = 'delete-all-dynamic';\nnode.send(msg);\n\n\n// calc on then off schedules\n// Double the stop so we do not leave water on if a missed signal occurs.\nvar l_hour = l_st;\nvar l_start = 0;\nfor (l_ix = 0; l_ix < l_et; l_ix++) {\n    if (l_hour > l_et) break;\n    msg_out = build_cron('on',  l_ix*3 + 1, l_hour, l_start);\n    node.send(msg_out);\n    msg_out = build_cron('off', l_ix*3 + 2, l_hour, l_start + l_rt);\n    node.send(msg_out);\n    msg_out = build_cron('off', l_ix*3 + 3, l_hour, l_start + l_rt + 1);\n    node.send(msg_out);\n    l_hour = l_hour + l_int;\n    l_x = l_ix;\n    // node.warn('Loop Ix: ' + l_ix + '; Hour: ' + l_hour);\n}\n\n// start all existing (dynamic) schedule\nmsg.payload = {};\nmsg.payload.command = 'start-all-dynamic';\nnode.send(msg);\n\nnode.status({fill:'red', shape:'dot', text:'Count: ' + l_count});\nnode.done();\n\n// END DBK\n\n",
+        "outputs": 1,
+        "noerr": 0,
+        "initialize": "",
+        "finalize": "",
+        "libs": [],
+        "x": 420,
+        "y": 620,
+        "wires": [
+            [
+                "68d47c77.98d874"
+            ]
+        ]
+    },
+    {
+        "id": "beeabcd6.d98828",
+        "type": "function",
+        "z": "215f6eda.2d3da2",
+        "name": "Relay L",
+        "func": "// Control the relay that turns on the front drip relay.\n\n// Input A = \"Schedule\"\n// Input B = \"FontDripSwitch\"\n// Input C = A MQTT message to turn on/off drip relay\n// Input D = Chart timer (every xx minutes)\n// Input = DaylightOnlySw\n\n// Output 1 = GPIO relay control pin.\n// Output 2 = To MQTT.\n// Output 3 = Chart\n// Output 4 = Debug\n\nvar RELAY_ON  = 1;\nvar RELAY_OFF = 0;\nvar CHART_ON  = 0.90;\nvar CHART_OFF = 0.06;\nvar NAME = \"Lanai Drip\";\nvar START_HOUR = 'StartHour';\nvar END_HOUR = 'EndHour';\nvar RUN_TIME = 'RunTime';\nvar INTERVAL_HOURS = 'Interval';\nvar SWITCH_STATUS = 'Switch';\nvar RELAY_STATUS = 'Relay';\n\nvar l_date   = new Date();\nvar l_hour   = l_date.getHours();\nvar l_minute = l_date.getMinutes();\n\n// When we wake up, grab all data and create schedules for the day.\n// Allow up to 24 each of on, off times.\n\n\n\n// For information in debug and mqtt messages\nvar l_house  = global.get('HouseName');\nvar l_node   = global.get('NodeName');\nvar l_ip     = global.get('PublicIpV4');\n\n// Get the times.\nvar l_st = flow.get(START_HOUR);\nvar l_rt = flow.get(RUN_TIME);\nvar l_in = flow.get(INTERVAL_HOURS);\n\nvar l_switch = flow.get(SWITCH_STATUS);\nvar l_relay  = flow.get(RELAY_STATUS);\n\nvar PREFIX   = 'pyhouse/' + l_house;\nvar M_TOPIC  = '/house/irrigation/status';\n\nvar mqtt_msg,\n    chart_msg,\n    debug_msg;\n\nfunction build_and_send_control_message(p_msg) {\n    var msg = {};\n    msg.topic = 'Control Message';\n    msg.payload = p_msg;\n    node.send([msg, null, null, null]);\n}\nfunction build_and_send_mqtt_message(p_msg) {\n    var msg = {};\n    msg.topic = PREFIX + M_TOPIC;\n    msg.payload = {};\n    msg.payload.Status = p_msg;\n    msg.payload.Sender = l_node;\n    msg.payload.Location = NAME;\n    msg.payload.System   = 'Drip';\n    msg.payload.Time     = l_date;\n    msg.payload.Zone     = 'Front';\n    node.send([null, msg, null, null]);\n}\nfunction build_and_send_chart_message(p_msg) {\n    var msg = {};\n    msg.topic  = NAME;\n    msg.series = NAME;\n    msg.label  = NAME;\n    msg.payload = p_msg;\n    node.send([null, null, msg, null]);\nreturn msg;\n}\nfunction build_and_send_debug_message(p_msg) {\n    var msg = {};\n    msg.topic = 'Debug Message';\n    msg.payload = p_msg;\n    msg.status = NAME + ' relay: ' + l_relay;\n    node.send([null, null, null, msg]);\n}\n\n// Turn drip on\nfunction turnRelayOn(pType) {\n    if (l_relay !== true) {\n        build_and_send_chart_message(CHART_OFF); \n        build_and_send_chart_message(CHART_ON);\n        build_and_send_debug_message('Turned ' + NAME + ' ON ' + pType);\n    } else {\n        build_and_send_debug_message('Kept ' + NAME +' ON ' + pType);\n    }\n    build_and_send_control_message(RELAY_ON);\n    build_and_send_mqtt_message('On');\n    flow.set(RELAY_STATUS, true);\n    node.status({fill:\"green\", shape:\"dot\", text: NAME + \" - ON.\"});\n}\n// Turn drip off\nfunction turnRelayOff(pType) {\n    if (l_relay === true) {  // Turning drip system off.\n        build_and_send_chart_message(CHART_ON);\n        build_and_send_chart_message(CHART_OFF);\n        build_and_send_debug_message('Turned ' + NAME + ' OFF ' + pType);\n    } else {\n        build_and_send_debug_message('Kept ' + NAME +' OFF ' + pType);\n    }\n    build_and_send_control_message(RELAY_OFF);\n    build_and_send_mqtt_message('Off');\n    flow.set(RELAY_STATUS, false);\n    node.status({fill:\"red\", shape:\"ring\", text: NAME + \" - OFF.\"});\n}\n\n// Main \n\n// node.warn('Topic: ' + msg.topic );\nswitch (msg.topic) {\n    case 'Timer':\n        if (msg.payload === 'on') {\n            turnRelayOn('BackupTimer');\n        } else {\n            turnRelayOff('BackupTimer');\n        }\n        break;\n\n    case 'Schedule':\n        if (msg.payload.config.payload.command === 'on') {\n            turnRelayOn(\"Schedule\");\n        } else {\n            turnRelayOff(\"Schedule\");\n        }\n        break;\n\n    case 'Switch':\n        if (msg.payload === true) {\n            turnRelayOn(\"Manual\");\n        } else {\n            turnRelayOff(\"Manual\");\n        }\n        break;\n\n    case PREFIX + 'control':\n        if (msg.payload === 'On') {\n            turnRelayOn(\"Mqtt\");\n        } else {\n            turnRelayOff(\"Mqtt\");\n        }\n        break;\n\n    case 'ChartTimer':\n        if (l_relay) {\n            build_and_send_chart_message(CHART_ON)\n        } else {\n            build_and_send_chart_message(CHART_OFF);\n        }\n        break;\n\n    default:\n        build_and_send_debug_message('Unknown message:\\nTopic: ' + msg.topic + '\\n'\n        + 'Payload: ' + JSON.stringify(msg.payload) + '\\n');\n        //debug_msg.old_topic = msg.topic;\n        //debug_msg.old_payload = msg.payload;\n        //debug_msg.prefix = PREFIX + 'control';\n        break;\n}\n\n// ### END DBK",
+        "outputs": 4,
+        "noerr": 0,
+        "initialize": "",
+        "finalize": "",
+        "libs": [],
+        "x": 900,
+        "y": 380,
+        "wires": [
+            [
+                "978e9375.1360c"
+            ],
+            [
+                "93f2279d.3fb4c8"
+            ],
+            [
+                "dcf1bd66.741508"
+            ],
+            [
+                "eac31a27.07748"
+            ]
+        ]
+    },
+    {
+        "id": "978e9375.1360c",
+        "type": "rpi-gpio out",
+        "z": "215f6eda.2d3da2",
+        "name": "",
+        "pin": "13",
+        "set": true,
+        "level": "0",
+        "freq": "",
+        "out": "out",
+        "bcm": true,
+        "x": 1120,
+        "y": 60,
+        "wires": [],
+        "info": "# Lanai Drip Zone\n\n* GPIO #13\n\n* Pin 33"
+    },
+    {
+        "id": "dade517f.69d0a8",
+        "type": "mqtt in",
+        "z": "215f6eda.2d3da2",
+        "name": "",
+        "topic": "pyhouse/*",
+        "qos": "2",
+        "datatype": "auto",
+        "broker": "ada68719a41809b8",
+        "nl": false,
+        "rap": true,
+        "rh": 0,
+        "inputs": 0,
+        "x": 120,
+        "y": 480,
+        "wires": [
+            [
+                "2d67c052.fa46c8"
+            ]
+        ]
+    },
+    {
+        "id": "2d67c052.fa46c8",
+        "type": "function",
+        "z": "215f6eda.2d3da2",
+        "name": "Mqtt Filter L",
+        "func": "// Filter out Mqtt messages that we don't want to see.\n\nvar M_TOPIC   = '/irrigation/citrusdrip/';\nvar l_house  = global.get('HouseName');\nvar PREFIX   = 'pyhouse/' + l_house + M_TOPIC;\nvar mqtt_msg,\n    debug_msg;\n\nnode.warn('Mqtt Msg rxed - Topic: ' + msg.topic );\n\nif (msg.topic === PREFIX + 'control') {\n    mqtt.topic   = msg.topic;\n    mqtt.payload = msg.payload;\n    node.send([mqtt_msg, null]);\n} else {\n    debug_msg = {};\n    debug_msg.topic       = 'Citrus Drip Filter Mqtt message';\n    debug_msg.old_topic   = msg.topic;\n    debug_msg.old_payload = msg.payload;\n    debug_msg.my_prefix   = PREFIX + 'control';\n    node.send([null, debug_msg]);\n}\n\nmode.done();\nreturn msg;\n\n// ### END DBK\n",
+        "outputs": 2,
+        "noerr": 0,
+        "initialize": "",
+        "finalize": "",
+        "libs": [],
+        "x": 630,
+        "y": 480,
+        "wires": [
+            [
+                "beeabcd6.d98828"
+            ],
+            [
+                "eac31a27.07748"
+            ]
+        ]
+    },
+    {
+        "id": "5f8c40b3.930a28",
+        "type": "link in",
+        "z": "215f6eda.2d3da2",
+        "name": "Chart In F",
+        "links": [
+            "99c37e7d.f9a0d"
+        ],
+        "x": 855,
+        "y": 220,
+        "wires": [
+            [
+                "beeabcd6.d98828"
+            ]
+        ]
+    },
+    {
+        "id": "49fa5ad3.79042c",
+        "type": "function",
+        "z": "215f6eda.2d3da2",
+        "name": "Save Vals L",
+        "func": "// Store the new value\n\nvar NAME = msg.topic;\nvar l_val = msg.payload;\n\nflow.set(NAME, l_val);\nflow.set(NAME, l_val, 'file');\n\nreturn msg;\n\n// END DBK",
+        "outputs": 1,
+        "noerr": 0,
+        "initialize": "",
+        "finalize": "",
+        "libs": [],
+        "x": 630,
+        "y": 320,
+        "wires": [
+            [
+                "72f2846e.052b74"
+            ]
+        ]
+    },
+    {
+        "id": "a8d447df.67c2a",
+        "type": "inject",
+        "z": "215f6eda.2d3da2",
+        "name": "",
+        "props": [
+            {
+                "p": "payload"
+            },
+            {
+                "p": "topic",
+                "vt": "str"
+            }
+        ],
+        "repeat": "86400",
+        "crontab": "",
+        "once": true,
+        "onceDelay": "2.1",
+        "topic": "",
+        "payload": "",
+        "payloadType": "date",
+        "x": 130,
+        "y": 60,
+        "wires": [
+            [
+                "86d75657.81efd"
+            ]
+        ]
+    },
+    {
+        "id": "a7bbf512.5b66b",
+        "type": "config",
+        "z": "215f6eda.2d3da2",
+        "name": "",
+        "properties": [
+            {
+                "p": "Relay",
+                "pt": "flow",
+                "to": "false",
+                "tot": "bool"
+            },
+            {
+                "p": "Switch",
+                "pt": "flow",
+                "to": "false",
+                "tot": "bool"
+            }
+        ],
+        "active": true,
+        "x": 410,
+        "y": 100,
+        "wires": []
+    },
+    {
+        "id": "dcf1bd66.741508",
+        "type": "link out",
+        "z": "215f6eda.2d3da2",
+        "name": "",
+        "links": [
+            "96f6beb5.555a4"
+        ],
+        "x": 1145,
+        "y": 380,
+        "wires": []
+    },
+    {
+        "id": "93f2279d.3fb4c8",
+        "type": "mqtt out",
+        "z": "215f6eda.2d3da2",
+        "name": "",
+        "topic": "",
+        "qos": "",
+        "retain": "",
+        "respTopic": "",
+        "contentType": "",
+        "userProps": "",
+        "correl": "",
+        "expiry": "",
+        "broker": "ada68719a41809b8",
+        "x": 1200,
+        "y": 300,
+        "wires": []
+    },
+    {
+        "id": "213daa4.fb425d6",
+        "type": "debug",
+        "z": "215f6eda.2d3da2",
+        "name": "Lanai DEBUG 1",
+        "active": false,
+        "tosidebar": true,
+        "console": false,
+        "tostatus": false,
+        "complete": "true",
+        "targetType": "full",
+        "statusVal": "",
+        "statusType": "auto",
+        "x": 920,
+        "y": 560,
+        "wires": []
+    },
+    {
+        "id": "5e4b1c13.e313bc",
+        "type": "debug",
+        "z": "215f6eda.2d3da2",
+        "name": "Lanai DEBUG 2",
+        "active": false,
+        "tosidebar": true,
+        "console": false,
+        "tostatus": false,
+        "complete": "true",
+        "targetType": "full",
+        "statusVal": "",
+        "statusType": "auto",
+        "x": 920,
+        "y": 620,
+        "wires": []
+    },
+    {
+        "id": "68d47c77.98d874",
+        "type": "cronplus",
+        "z": "215f6eda.2d3da2",
+        "name": "",
+        "outputField": "payload",
+        "timeZone": "",
+        "persistDynamic": true,
+        "commandResponseMsgOutput": "output2",
+        "outputs": 2,
+        "options": [],
+        "x": 620,
+        "y": 620,
+        "wires": [
+            [
+                "beeabcd6.d98828",
+                "213daa4.fb425d6"
+            ],
+            [
+                "5e4b1c13.e313bc"
+            ]
+        ]
+    },
+    {
+        "id": "3f23e652.9873da",
+        "type": "ui_switch",
+        "z": "215f6eda.2d3da2",
+        "name": "Switch L",
+        "label": "Lanai",
+        "tooltip": "",
+        "group": "f7af3810.a7bd98",
+        "order": 2,
+        "width": 0,
+        "height": 0,
+        "passthru": true,
+        "decouple": "false",
+        "topic": "Switch",
+        "topicType": "str",
+        "style": "",
+        "onvalue": "true",
+        "onvalueType": "bool",
+        "onicon": "",
+        "oncolor": "",
+        "offvalue": "false",
+        "offvalueType": "bool",
+        "officon": "",
+        "offcolor": "",
+        "animate": false,
+        "className": "",
+        "x": 400,
+        "y": 400,
+        "wires": [
+            [
+                "49fa5ad3.79042c",
+                "beeabcd6.d98828"
+            ]
+        ]
+    },
+    {
+        "id": "3e4d95c1.b2ae52",
+        "type": "ui_slider",
+        "z": "215f6eda.2d3da2",
+        "name": "Start Hour L",
+        "label": "Lanai",
+        "tooltip": "",
+        "group": "43fdf84d.152e5",
+        "order": 2,
+        "width": 0,
+        "height": 0,
+        "passthru": true,
+        "outs": "end",
+        "topic": "StartHour",
+        "topicType": "str",
+        "min": 0,
+        "max": "23",
+        "step": 1,
+        "className": "",
+        "x": 410,
+        "y": 160,
+        "wires": [
+            [
+                "49fa5ad3.79042c"
+            ]
+        ]
+    },
+    {
+        "id": "55e61913.ac05d8",
+        "type": "ui_slider",
+        "z": "215f6eda.2d3da2",
+        "name": "End Hour L",
+        "label": "Lanai",
+        "tooltip": "",
+        "group": "8bdb849c.fa4468",
+        "order": 2,
+        "width": 0,
+        "height": 0,
+        "passthru": true,
+        "outs": "end",
+        "topic": "EndHour",
+        "topicType": "str",
+        "min": 0,
+        "max": "23",
+        "step": 1,
+        "className": "",
+        "x": 410,
+        "y": 220,
+        "wires": [
+            [
+                "49fa5ad3.79042c"
+            ]
+        ]
+    },
+    {
+        "id": "f8e2908a.93b68",
+        "type": "ui_slider",
+        "z": "215f6eda.2d3da2",
+        "name": "Run Time L",
+        "label": "Lanai",
+        "tooltip": "",
+        "group": "c3fe2dec.0789",
+        "order": 2,
+        "width": 0,
+        "height": 0,
+        "passthru": true,
+        "outs": "end",
+        "topic": "RunTime",
+        "topicType": "str",
+        "min": 0,
+        "max": "59",
+        "step": 1,
+        "className": "",
+        "x": 410,
+        "y": 280,
+        "wires": [
+            [
+                "49fa5ad3.79042c"
+            ]
+        ]
+    },
+    {
+        "id": "254db736.1c7b98",
+        "type": "ui_slider",
+        "z": "215f6eda.2d3da2",
+        "name": "Interval L",
+        "label": "Lanai",
+        "tooltip": "",
+        "group": "7976c231.5dc8ec",
+        "order": 2,
+        "width": 0,
+        "height": 0,
+        "passthru": true,
+        "outs": "end",
+        "topic": "Interval",
+        "topicType": "str",
+        "min": 0,
+        "max": "23",
+        "step": 1,
+        "className": "",
+        "x": 400,
+        "y": 340,
+        "wires": [
+            [
+                "49fa5ad3.79042c"
+            ]
+        ]
+    },
+    {
+        "id": "ed902f29.1dfb88",
+        "type": "function",
+        "z": "4f25a80b.af698",
+        "name": "Display Dash C",
+        "func": "// Runs at initialization time\n// Puts the file stored values on the dashboard\n\nvar NAME = 'Citrus Drip';\n\nvar START_HOUR = 'StartHour';\nvar END_HOUR = 'EndHour';\nvar RUN_TIME = 'RunTime';\nvar INTERVAL_HOURS = 'Interval';\nvar SWITCH_STATUS = 'Switch';\nvar RELAY_STATUS = 'Relay';\nvar SCHEDULE = 'Schedule';\n\n// Be sure the 'flow' variable exists and is initially set to the default.\nfunction get_set_flow(p_name, p_default) {\n    var l_val = flow.get(p_name, 'file');\n    if (l_val === undefined) l_val = p_default;\n    flow.set(p_name, l_val);\n    flow.set(p_name, l_val, 'file');\n    var l_ret = {};\n    l_ret.topic = p_name;\n    l_ret.payload = l_val;\n    return l_ret;\n}\n\nflow.set(\"FlowId\", NAME, 'file');\nvar msg_1 = get_set_flow(START_HOUR, 5);\nvar msg_2 = get_set_flow(END_HOUR, 23);\nvar msg_3 = get_set_flow(RUN_TIME, 15);\nvar msg_4 = get_set_flow(INTERVAL_HOURS, 4);\nvar msg_5 = get_set_flow(SWITCH_STATUS, false);\nvar msg_6 = get_set_flow(SCHEDULE, 1);\n\nnode.send([msg_1, msg_2, msg_3, msg_4, msg_5, msg_6]);\n\n// ### END DBK",
+        "outputs": 6,
+        "noerr": 0,
+        "initialize": "",
+        "finalize": "",
+        "libs": [],
+        "x": 140,
+        "y": 280,
+        "wires": [
+            [
+                "fe29df1f.546da8"
+            ],
+            [
+                "2740824d.14d1ae"
+            ],
+            [
+                "39dc06ad.958d12"
+            ],
+            [
+                "5c2e0da6.a2e5ec"
+            ],
+            [
+                "d92d9e07.be70a8"
+            ],
+            [
+                "f8ec4976.ddcd4"
+            ]
+        ]
+    },
+    {
+        "id": "1e550791.e98f98",
+        "type": "debug",
+        "z": "4f25a80b.af698",
+        "name": "Citrus Drip Debug",
+        "active": false,
+        "tosidebar": true,
+        "console": false,
+        "tostatus": true,
+        "complete": "true",
+        "targetType": "full",
+        "statusVal": "payload",
+        "statusType": "auto",
+        "x": 1210,
+        "y": 500,
+        "wires": []
+    },
+    {
+        "id": "f8ec4976.ddcd4",
+        "type": "function",
+        "z": "4f25a80b.af698",
+        "name": "Calc Schedules",
+        "func": "// Calc a start and stop pair of schedule entries\n\nvar NAME    = 'CitrusDrip';\nvar SYSTEM  = 'Drip';\nvar ZONE    = 'Citrus';\nvar START_MINUTE = 20;\n\nvar START_HOUR = 'StartHour';\nvar END_HOUR = 'EndHour';\nvar RUN_TIME = 'RunTime';\nvar INTERVAL_HOURS = 'Interval';\nvar SWITCH_STATUS = 'Switch';\nvar RELAY_STATUS = 'Relay';\n\nfunction build_cron(p_on_off, p_seq, p_hour, p_minute) {\n    l_minute = p_minute % 60;\n    l_hour = p_hour + Math.floor(p_minute / 60)\n    l_cron = '0 ' + l_minute + ' ' + l_hour + ' * * *';\n    var msg = {};\n    msg.topic = 'Schedule';\n    msg.payload = {};\n    msg.payload.hr  = l_hour;\n    msg.payload.min = l_minute;\n    msg.payload.sec = 0;\n    msg.payload.command = 'add';\n    msg.payload.name = ZONE + '-' + p_seq;\n    msg.payload.topic = 'Schedule';\n    msg.payload.expression = l_cron;\n    msg.payload.expressionType = 'cron';\n    msg.payload.payloadType = 'default';\n    msg.payload.limit = 1;\n    // this is what gets sent when the task triggers.\n    msg.payload.payload = {};\n    msg.payload.payload.topic = 'Schedule';\n    msg.payload.payload.zone = ZONE;\n    msg.payload.payload.command = p_on_off;\n    msg.payload.payload.trace = 'DBK Trace';\n    return msg;\n}\n\nvar l_rt   = flow.get(RUN_TIME, 'file');\nvar l_st   = flow.get(START_HOUR, 'file') || 7;\nvar l_et   = flow.get(END_HOUR, 'file') || 23;\nvar l_int  = flow.get(INTERVAL_HOURS, 'file') || 0;\nvar l_cron = '* * * * * *';\n\nvar l_count = 0;\n\n// erase all existing schedule\nmsg.payload = {};\nmsg.payload.command = 'delete-all-dynamic';\nnode.send(msg);\n\nif (l_int !== 0) {\n    l_count = parseInt(24 / l_int);\n}\n\nnode.status({fill:'red', shape:'dot', text:'Count: ' + l_count});\n\n// calc on then off schedules\n// Double the stop so we do not leave water on if a missed signal occurs.\nvar l_hour = l_st;\nvar l_start = 0;\nfor (l_ix = 0; l_ix < l_et; l_ix++) {\n    if (l_hour > l_et) break;\n    msg_out = build_cron('on',  l_ix*3 + 1, l_hour, l_start);\n    node.send(msg_out);\n    msg_out = build_cron('off', l_ix*3 + 2, l_hour, l_start + l_rt);\n    node.send(msg_out);\n    msg_out = build_cron('off', l_ix*3 + 3, l_hour, l_start + l_rt + 1);\n    node.send(msg_out);\n    l_hour = l_hour + l_int;\n    l_x = l_ix;\n    // node.warn('Loop Ix: ' + l_ix + '; Hour: ' + l_hour);\n}\n\nnode.status({fill:'red', shape:'dot', text:'Count: ' + l_count + ' ' + l_x});\nnode.done();\n\n// END DBK\n",
+        "outputs": 1,
+        "noerr": 0,
+        "initialize": "",
+        "finalize": "",
+        "libs": [],
+        "x": 420,
+        "y": 620,
+        "wires": [
+            [
+                "b8c68cec.0e785"
+            ]
+        ]
+    },
+    {
+        "id": "84d1f6a9.432d88",
+        "type": "function",
+        "z": "4f25a80b.af698",
+        "name": "Relay C",
+        "func": "// Control the relay that turns on the front drip relay.\n\n// Input A = \"Schedule\"\n// Input B = \"FontDripSwitch\"\n// Input C = A MQTT message to turn on/off drip relay\n// Input D = Chart timer (every xx minutes)\n// Input = DaylightOnlySw\n\n// Output 1 = GPIO relay control pin.\n// Output 2 = To MQTT.\n// Output 3 = Chart\n// Output 4 = Debug\n\nvar RELAY_ON  = 1;\nvar RELAY_OFF = 0;\nvar CHART_ON  = 0.85;\nvar CHART_OFF = 0.04;\nvar NAME = \"Citrus Drip\";\n\nvar START_HOUR = 'StartHour';\nvar END_HOUR = 'EndHour';\nvar RUN_TIME = 'RunTime';\nvar INTERVAL_HOURS = 'Interval';\nvar SWITCH_STATUS = 'Switch';\nvar RELAY_STATUS = 'Relay';\n\nvar l_date   = new Date();\nvar l_hour   = l_date.getHours();\nvar l_minute = l_date.getMinutes();\n\n// When we wake up, grab all data and create schedules for the day.\n// Allow up to 24 each of on, off times.\n\n\n\n// For information in debug and mqtt messages\nvar l_house  = global.get('HouseName');\nvar l_node   = global.get('NodeName');\nvar l_ip     = global.get('PublicIpV4');\n\n// Get the times.\nvar l_st = flow.get(START_HOUR);\nvar l_rt = flow.get(RUN_TIME);\nvar l_in = flow.get(INTERVAL_HOURS);\n\nvar l_switch = flow.get(SWITCH_STATUS);\nvar l_relay  = flow.get(RELAY_STATUS);\n\nvar PREFIX   = 'pyhouse/' + l_house;\nvar M_TOPIC  = '/house/irrigation/status';\n\nvar mqtt_msg,\n    chart_msg,\n    debug_msg;\n\nfunction build_and_send_control_message(p_msg) {\n    var msg = {};\n    msg.topic = 'Control Message';\n    msg.payload = p_msg;\n    node.send([msg, null, null, null]);\n}\nfunction build_and_send_mqtt_message(p_msg) {\n    var msg = {};\n    msg.topic = PREFIX + M_TOPIC;\n    msg.payload = {};\n    msg.payload.Status = p_msg;\n    msg.payload.Sender = l_node;\n    msg.payload.Location = NAME;\n    msg.payload.System   = 'Drip';\n    msg.payload.Time     = l_date;\n    msg.payload.Zone     = 'Front';\n    node.send([null, msg, null, null]);\n}\nfunction build_and_send_chart_message(p_msg) {\n    var msg = {};\n    msg.topic  = NAME;\n    msg.series = NAME;\n    msg.label  = NAME;\n    msg.payload = p_msg;\n    node.send([null, null, msg, null]);\nreturn msg;\n}\nfunction build_and_send_debug_message(p_msg) {\n    var msg = {};\n    msg.topic = 'Debug Message';\n    msg.payload = p_msg;\n    msg.status = NAME + ' relay: ' + l_relay;\n    node.send([null, null, null, msg]);\n}\n\n// Turn drip on\nfunction turnRelayOn(pType) {\n    if (l_relay !== true) {\n        build_and_send_chart_message(CHART_OFF); \n        build_and_send_chart_message(CHART_ON);\n        build_and_send_debug_message('Turned ' + NAME + ' ON ' + pType);\n    } else {\n        build_and_send_debug_message('Kept ' + NAME +' ON ' + pType);\n    }\n    build_and_send_control_message(RELAY_ON);\n    build_and_send_mqtt_message('On');\n    flow.set(RELAY_STATUS, true);\n    node.status({fill:\"green\", shape:\"dot\", text: NAME + \" - ON.\"});\n}\n// Turn drip off\nfunction turnRelayOff(pType) {\n    if (l_relay === true) {  // Turning drip system off.\n        build_and_send_chart_message(CHART_ON);\n        build_and_send_chart_message(CHART_OFF);\n        build_and_send_debug_message('Turned ' + NAME + ' OFF ' + pType);\n    } else {\n        build_and_send_debug_message('Kept ' + NAME +' OFF ' + pType);\n    }\n    build_and_send_control_message(RELAY_OFF);\n    build_and_send_mqtt_message('Off');\n    flow.set(RELAY_STATUS, false);\n    node.status({fill:\"red\", shape:\"ring\", text: NAME + \" - OFF.\"});\n}\n\n// Main \n\n// node.warn('Topic: ' + msg.topic );\nswitch (msg.topic) {\n\n    case 'Timer':\n        if (msg.payload === 'on') {\n            turnRelayOn('BackupTimer');\n        } else {\n            turnRelayOff('BackupTimer');\n        }\n        break;\n\n    case 'Schedule':\n        if (msg.payload.config.payload.command === 'on') {\n            turnRelayOn(\"Schedule\");\n        } else {\n            turnRelayOff(\"Schedule\");\n        }\n        break;\n\n    case 'Switch':\n        if (msg.payload === true) {\n            turnRelayOn(\"Manual\");\n        } else {\n            turnRelayOff(\"Manual\");\n        }\n        break;\n\n    case 'Mqtt':\n        if (msg.payload === 'On') {\n            turnRelayOn(\"Mqtt\");\n        } else {\n            turnRelayOff(\"Mqtt\");\n        }\n        break;\n\n    case 'ChartTimer':\n        if (l_relay) {\n            build_and_send_chart_message(CHART_ON)\n        } else {\n            build_and_send_chart_message(CHART_OFF);\n        }\n        break;\n\n    default:\n        build_and_send_debug_message('Unknown message:\\nTopic: ' + msg.topic + '\\n'\n        + 'Payload: ' + JSON.stringify(msg.payload) + '\\n');\n        //debug_msg.old_topic = msg.topic;\n        //debug_msg.old_payload = msg.payload;\n        //debug_msg.prefix = PREFIX + 'control';\n        break;\n}\n\n// ### END DBK",
+        "outputs": 4,
+        "noerr": 0,
+        "initialize": "",
+        "finalize": "",
+        "libs": [],
+        "x": 900,
+        "y": 380,
+        "wires": [
+            [
+                "5621afec.bce59"
+            ],
+            [
+                "81fae753.c59c6"
+            ],
+            [
+                "710c3dab.c33f74"
+            ],
+            [
+                "1e550791.e98f98"
+            ]
+        ]
+    },
+    {
+        "id": "5621afec.bce59",
+        "type": "rpi-gpio out",
+        "z": "4f25a80b.af698",
+        "name": "",
+        "pin": "6",
+        "set": true,
+        "level": "0",
+        "freq": "",
+        "out": "out",
+        "bcm": true,
+        "x": 1120,
+        "y": 60,
+        "wires": [],
+        "info": "Citrus Drip System\n\nGPIO #06\n\nPin  31"
+    },
+    {
+        "id": "24255363.033d5c",
+        "type": "mqtt in",
+        "z": "4f25a80b.af698",
+        "name": "",
+        "topic": "pyhouse/*",
+        "qos": "2",
+        "datatype": "auto",
+        "broker": "ada68719a41809b8",
+        "nl": false,
+        "rap": true,
+        "rh": 0,
+        "inputs": 0,
+        "x": 120,
+        "y": 480,
+        "wires": [
+            [
+                "236169a2.6e4956"
+            ]
+        ]
+    },
+    {
+        "id": "236169a2.6e4956",
+        "type": "function",
+        "z": "4f25a80b.af698",
+        "name": "Mqtt Filter C",
+        "func": "// Filter out Mqtt messages that we don't want to see.\n\nvar M_TOPIC   = '/irrigation/citrusdrip/';\nvar l_house  = global.get('HouseName');\nvar PREFIX   = 'pyhouse/' + l_house + M_TOPIC;\nvar mqtt_msg,\n    debug_msg;\n\nnode.warn('Mqtt Msg rxed - Topic: ' + msg.topic );\n\nif (msg.topic === PREFIX + 'control') {\n    mqtt.topic   = msg.topic;\n    mqtt.payload = msg.payload;\n    node.send([mqtt_msg, null]);\n} else {\n    debug_msg = {};\n    debug_msg.topic       = 'Citrus Drip Filter Mqtt message';\n    debug_msg.old_topic   = msg.topic;\n    debug_msg.old_payload = msg.payload;\n    debug_msg.my_prefix   = PREFIX + 'control';\n    node.send([null, debug_msg]);\n}\n\nnode.done();\nreturn msg;\n\n// ### END DBK\n",
+        "outputs": 2,
+        "noerr": 0,
+        "initialize": "",
+        "finalize": "",
+        "libs": [],
+        "x": 630,
+        "y": 480,
+        "wires": [
+            [
+                "84d1f6a9.432d88"
+            ],
+            [
+                "1e550791.e98f98"
+            ]
+        ]
+    },
+    {
+        "id": "90f54453.aea08",
+        "type": "link in",
+        "z": "4f25a80b.af698",
+        "name": "Chart In F",
+        "links": [
+            "99c37e7d.f9a0d"
+        ],
+        "x": 855,
+        "y": 220,
+        "wires": [
+            [
+                "84d1f6a9.432d88"
+            ]
+        ]
+    },
+    {
+        "id": "bb1769b1.a4c6d8",
+        "type": "function",
+        "z": "4f25a80b.af698",
+        "name": "Save Vals C",
+        "func": "// Store the new value\n\nvar NAME = msg.topic;\nvar l_val = msg.payload;\n\nflow.set(NAME, l_val);\nflow.set(NAME, l_val, 'file');\n\nreturn msg;\n\n// END DBK",
+        "outputs": 1,
+        "noerr": 0,
+        "initialize": "",
+        "finalize": "",
+        "libs": [],
+        "x": 630,
+        "y": 320,
+        "wires": [
+            [
+                "f8ec4976.ddcd4"
+            ]
+        ]
+    },
+    {
+        "id": "82138c58.5d4e6",
+        "type": "inject",
+        "z": "4f25a80b.af698",
+        "name": "",
+        "props": [
+            {
+                "p": "payload"
+            },
+            {
+                "p": "topic",
+                "vt": "str"
+            }
+        ],
+        "repeat": "86400",
+        "crontab": "",
+        "once": true,
+        "onceDelay": "3.1",
+        "topic": "",
+        "payload": "",
+        "payloadType": "date",
+        "x": 130,
+        "y": 60,
+        "wires": [
+            [
+                "ed902f29.1dfb88"
+            ]
+        ]
+    },
+    {
+        "id": "e0a51a17.b96f58",
+        "type": "config",
+        "z": "4f25a80b.af698",
+        "name": "",
+        "properties": [
+            {
+                "p": "Relay",
+                "pt": "flow",
+                "to": "false",
+                "tot": "bool"
+            },
+            {
+                "p": "Switch",
+                "pt": "flow",
+                "to": "false",
+                "tot": "bool"
+            }
+        ],
+        "active": true,
+        "x": 410,
+        "y": 100,
+        "wires": []
+    },
+    {
+        "id": "710c3dab.c33f74",
+        "type": "link out",
+        "z": "4f25a80b.af698",
+        "name": "",
+        "links": [
+            "96f6beb5.555a4"
+        ],
+        "x": 1145,
+        "y": 380,
+        "wires": []
+    },
+    {
+        "id": "81fae753.c59c6",
+        "type": "mqtt out",
+        "z": "4f25a80b.af698",
+        "name": "",
+        "topic": "",
+        "qos": "",
+        "retain": "",
+        "respTopic": "",
+        "contentType": "",
+        "userProps": "",
+        "correl": "",
+        "expiry": "",
+        "broker": "ada68719a41809b8",
+        "x": 1190,
+        "y": 300,
+        "wires": []
+    },
+    {
+        "id": "b8c68cec.0e785",
+        "type": "cronplus",
+        "z": "4f25a80b.af698",
+        "name": "",
+        "outputField": "payload",
+        "timeZone": "",
+        "persistDynamic": false,
+        "commandResponseMsgOutput": "output1",
+        "outputs": 1,
+        "options": [],
+        "x": 620,
+        "y": 620,
+        "wires": [
+            [
+                "84d1f6a9.432d88"
+            ]
+        ]
+    },
+    {
+        "id": "d92d9e07.be70a8",
+        "type": "ui_switch",
+        "z": "4f25a80b.af698",
+        "name": "Switch C",
+        "label": "Citrus",
+        "tooltip": "",
+        "group": "f7af3810.a7bd98",
+        "order": 3,
+        "width": 0,
+        "height": 0,
+        "passthru": true,
+        "decouple": "false",
+        "topic": "Switch",
+        "topicType": "str",
+        "style": "",
+        "onvalue": "true",
+        "onvalueType": "bool",
+        "onicon": "",
+        "oncolor": "",
+        "offvalue": "false",
+        "offvalueType": "bool",
+        "officon": "",
+        "offcolor": "",
+        "animate": false,
+        "className": "",
+        "x": 400,
+        "y": 400,
+        "wires": [
+            [
+                "bb1769b1.a4c6d8",
+                "84d1f6a9.432d88"
+            ]
+        ]
+    },
+    {
+        "id": "fe29df1f.546da8",
+        "type": "ui_slider",
+        "z": "4f25a80b.af698",
+        "name": "Start Hour C",
+        "label": "Citrus",
+        "tooltip": "",
+        "group": "43fdf84d.152e5",
+        "order": 3,
+        "width": 0,
+        "height": 0,
+        "passthru": true,
+        "outs": "end",
+        "topic": "StartHour",
+        "topicType": "str",
+        "min": 0,
+        "max": "23",
+        "step": 1,
+        "className": "",
+        "x": 410,
+        "y": 160,
+        "wires": [
+            [
+                "bb1769b1.a4c6d8"
+            ]
+        ]
+    },
+    {
+        "id": "2740824d.14d1ae",
+        "type": "ui_slider",
+        "z": "4f25a80b.af698",
+        "name": "End Hour C",
+        "label": "Citrus",
+        "tooltip": "",
+        "group": "8bdb849c.fa4468",
+        "order": 3,
+        "width": 0,
+        "height": 0,
+        "passthru": true,
+        "outs": "end",
+        "topic": "EndHour",
+        "topicType": "str",
+        "min": 0,
+        "max": "23",
+        "step": 1,
+        "className": "",
+        "x": 410,
+        "y": 220,
+        "wires": [
+            [
+                "bb1769b1.a4c6d8"
+            ]
+        ]
+    },
+    {
+        "id": "39dc06ad.958d12",
+        "type": "ui_slider",
+        "z": "4f25a80b.af698",
+        "name": "Run Time C",
+        "label": "Citrus",
+        "tooltip": "",
+        "group": "c3fe2dec.0789",
+        "order": 3,
+        "width": 0,
+        "height": 0,
+        "passthru": true,
+        "outs": "end",
+        "topic": "RunTime",
+        "topicType": "str",
+        "min": 0,
+        "max": "59",
+        "step": 1,
+        "className": "",
+        "x": 410,
+        "y": 280,
+        "wires": [
+            [
+                "bb1769b1.a4c6d8"
+            ]
+        ]
+    },
+    {
+        "id": "5c2e0da6.a2e5ec",
+        "type": "ui_slider",
+        "z": "4f25a80b.af698",
+        "name": "Interval C",
+        "label": "Citrus",
+        "tooltip": "",
+        "group": "7976c231.5dc8ec",
+        "order": 3,
+        "width": 0,
+        "height": 0,
+        "passthru": true,
+        "outs": "end",
+        "topic": "Interval",
+        "topicType": "str",
+        "min": 0,
+        "max": "23",
+        "step": 1,
+        "className": "",
+        "x": 400,
+        "y": 340,
+        "wires": [
+            [
+                "bb1769b1.a4c6d8"
+            ]
+        ]
+    },
+    {
+        "id": "314f54ee.49173c",
+        "type": "function",
+        "z": "352365d4.3efb42",
+        "name": "Display Dash P",
+        "func": "// Runs at initialization time\n// Puts the file stored values on the dashboard\n\nvar NAME = 'Pool Fill';\n\nvar START_HOUR = 'StartHour';\nvar END_HOUR = 'EndHour';\nvar RUN_TIME = 'RunTime';\nvar INTERVAL_HOURS = 'Interval';\nvar SWITCH_STATUS = 'Switch';\nvar RELAY_STATUS = 'Relay';\nvar SCHEDULE = 'Schedule';\n\n// Be sure the 'flow' variable exists and is initially set to the default.\nfunction get_set_flow(p_name, p_default) {\n    var l_val = flow.get(p_name, 'file');\n    if (l_val === undefined) l_val = p_default;\n    flow.set(p_name, l_val);\n    flow.set(p_name, l_val, 'file');\n    var l_ret = {};\n    l_ret.topic = p_name;\n    l_ret.payload = l_val;\n    return l_ret;\n}\n\nflow.set(\"FlowId\", NAME, 'file');\nvar msg_1 = get_set_flow(START_HOUR, 5);\nvar msg_2 = get_set_flow(END_HOUR, 23);\nvar msg_3 = get_set_flow(RUN_TIME, 15);\nvar msg_4 = get_set_flow(INTERVAL_HOURS, 4);\nvar msg_5 = get_set_flow(SWITCH_STATUS, false);\nvar msg_6 = get_set_flow(SCHEDULE, 1);\n\nnode.send([msg_1, msg_2, msg_3, msg_4, msg_5, msg_6]);\n\n// ### END DBK",
+        "outputs": 6,
+        "noerr": 0,
+        "initialize": "",
+        "finalize": "",
+        "libs": [],
+        "x": 160,
+        "y": 280,
+        "wires": [
+            [
+                "361f2a51.0e3e46"
+            ],
+            [
+                "da488fc1.9f6fc8"
+            ],
+            [
+                "6adec202.bda294"
+            ],
+            [
+                "6fa8664c.50b8f8"
+            ],
+            [
+                "5469dff3.e584f8"
+            ],
+            [
+                "3b59174.ecfa7e8"
+            ]
+        ],
+        "inputLabels": [
+            "Initialize"
+        ],
+        "outputLabels": [
+            "Start Hour dashboard entry",
+            "End Hour dashboard entry",
+            "Run Time dashboard entry",
+            "Interval dashboard entry",
+            "Switch, Manual Override dashboard entry",
+            "Schedule Calculation"
+        ]
+    },
+    {
+        "id": "571ea014.966ff8",
+        "type": "debug",
+        "z": "352365d4.3efb42",
+        "name": "Pool Fill Debug",
+        "active": true,
+        "tosidebar": true,
+        "console": false,
+        "tostatus": true,
+        "complete": "true",
+        "targetType": "full",
+        "statusVal": "payload",
+        "statusType": "auto",
+        "x": 1300,
+        "y": 480,
+        "wires": []
+    },
+    {
+        "id": "c078278b.baf52",
+        "type": "inject",
+        "z": "352365d4.3efb42",
+        "name": "Initialize P",
+        "props": [
+            {
+                "p": "payload"
+            },
+            {
+                "p": "topic",
+                "vt": "str"
+            }
+        ],
+        "repeat": "86400",
+        "crontab": "",
+        "once": true,
+        "onceDelay": "4.1",
+        "topic": "Initialize",
+        "payload": "",
+        "payloadType": "date",
+        "x": 150,
+        "y": 80,
+        "wires": [
+            [
+                "314f54ee.49173c"
+            ]
+        ]
+    },
+    {
+        "id": "5edcf680.cd5a8",
+        "type": "config",
+        "z": "352365d4.3efb42",
+        "name": "Config P",
+        "properties": [
+            {
+                "p": "Relay",
+                "pt": "flow",
+                "to": "false",
+                "tot": "bool"
+            },
+            {
+                "p": "Switch",
+                "pt": "flow",
+                "to": "false",
+                "tot": "bool"
+            },
+            {
+                "p": "PoolLevel",
+                "pt": "flow",
+                "to": "true",
+                "tot": "bool"
+            },
+            {
+                "p": "Sensor",
+                "pt": "flow",
+                "to": "true",
+                "tot": "bool"
+            },
+            {
+                "p": "MaxOnMinutes",
+                "pt": "flow",
+                "to": "20",
+                "tot": "num"
+            }
+        ],
+        "active": true,
+        "x": 420,
+        "y": 100,
+        "wires": []
+    },
+    {
+        "id": "3b59174.ecfa7e8",
+        "type": "function",
+        "z": "352365d4.3efb42",
+        "name": "Calc Schedules P",
+        "func": "// Calc a start and stop pair of schedule entries\n\nvar ZONE = 'PoolFill';\nvar START_MINUTE = 40;\n\nvar START_HOUR = 'StartHour';\nvar END_HOUR = 'EndHour';\nvar RUN_TIME = 'RunTime';\nvar INTERVAL_HOURS = 'Interval';\nvar SWITCH_STATUS = 'Switch';\nvar RELAY_STATUS = 'Relay';\n\nfunction build_cron(p_on_off, p_seq, p_hour, p_minute) {\n    l_minute = p_minute % 60;\n    l_hour = p_hour + Math.floor(p_minute / 60)\n    l_cron = '0 ' + l_minute + ' ' + l_hour + ' * * *';\n    var msg = {};\n    msg.topic = 'Schedule';\n    msg.payload = {};\n    msg.payload.hr  = l_hour;\n    msg.payload.min = l_minute;\n    msg.payload.sec = 0;\n    msg.payload.command = 'add';\n    msg.payload.name = ZONE + '-' + p_seq;\n    msg.payload.topic = 'Schedule';  // DBK\n    msg.payload.expression = l_cron;\n    msg.payload.expressionType = 'cron';\n    msg.payload.payloadType = 'default';\n    msg.payload.limit = 1;\n    // this is what gets sent when the task triggers.\n    msg.payload.payload = {};\n    msg.payload.payload.topic = 'Schedule';\n    msg.payload.payload.zone = ZONE;\n    msg.payload.payload.command = p_on_off;\n    msg.payload.payload.trace = 'DBK Trace';\n    return msg;\n}\n\nvar l_rt   = flow.get(RUN_TIME, 'file');\nvar l_st   = flow.get(START_HOUR, 'file') || 7;\nvar l_et   = flow.get(END_HOUR, 'file') || 23;\nvar l_int  = flow.get(INTERVAL_HOURS, 'file') || 0;\nvar l_cron = '* * * * * *';\n\nvar l_count = 0;\n\n// erase all existing schedule\nmsg.payload = {};\nmsg.payload.command = 'delete-all-dynamic';\nnode.send(msg);\n\nif (l_int !== 0) {\n    l_count = parseInt(24 / l_int);\n}\n\nnode.status({fill:'red', shape:'dot', text:'Count: ' + l_count});\n\n// calc on then off schedules\n// Double the stop so we do not leave water on if a missed signal occurs.\nvar l_hour = l_st;\nvar l_start = 15;\nfor (l_ix = 0; l_ix < l_et; l_ix++) {\n    if (l_hour > l_et) break;\n    msg_out = build_cron('on',  l_ix*3 + 1, l_hour, l_start);\n    node.send(msg_out);\n    msg_out = build_cron('off', l_ix*3 + 2, l_hour, l_start + l_rt);\n    node.send(msg_out);\n    msg_out = build_cron('off', l_ix*3 + 3, l_hour, l_start + l_rt + 1);\n    node.send(msg_out);\n    l_hour = l_hour + l_int;\n    l_x = l_ix;\n    // node.warn('Loop Ix: ' + l_ix + '; Hour: ' + l_hour);\n}\n\nnode.status({fill:'red', shape:'dot', text:'Count: ' + l_count + ' ' + l_ix});\nnode.done();\n\n// END DBK\n\n",
+        "outputs": 1,
+        "noerr": 0,
+        "initialize": "",
+        "finalize": "",
+        "libs": [],
+        "x": 430,
+        "y": 540,
+        "wires": [
+            [
+                "7820ee0a.b853b8"
+            ]
+        ]
+    },
+    {
+        "id": "eb8a6c45.2b155",
+        "type": "function",
+        "z": "352365d4.3efb42",
+        "name": "Relay P",
+        "func": "// Control the relay that turns on the front drip relay.\n\nvar NAME = \"Pool Fill\";\nvar CHART_ON  = 0.80;\nvar CHART_OFF = 0.02;\n\nvar START_HOUR = 'StartHour';\nvar END_HOUR = 'EndHour';\nvar RUN_TIME = 'RunTime';\nvar INTERVAL_HOURS = 'Interval';\nvar SWITCH_STATUS = 'Switch';\nvar RELAY_STATUS = 'Relay';\nvar POOL_LEVEL = 'PoolLevel';  // Bool\nvar RELAY_ON  = 1;\nvar RELAY_OFF = 0;\nvar IGNORE_POOL_LEVEL = true;\n\nvar l_date   = new Date();\nvar l_hour   = l_date.getHours();\nvar l_minute = l_date.getMinutes();\n\n// For information in debug and mqtt messages\nvar l_house  = global.get('HouseName');\nvar l_node   = global.get('NodeName');\nvar l_ip     = global.get('PublicIpV4');\n\n// Get the times.\nvar l_st = flow.get(START_HOUR);\nvar l_rt = flow.get(RUN_TIME);\nvar l_in = flow.get(INTERVAL_HOURS);\n\nvar l_switch = flow.get(SWITCH_STATUS);\nvar l_relay  = flow.get(RELAY_STATUS);\n\nvar l_level = flow.get(POOL_LEVEL);\n\nvar PREFIX   = 'pyhouse/' + l_house;\nvar M_TOPIC  = '/house/irrigation/status';\n\nvar mqtt_msg,\n    chart_msg,\n    debug_msg;\n\nfunction build_and_send_control_message(p_msg) {\n    var msg = {};\n    msg.topic = 'Control Message';\n    msg.payload = p_msg;\n    node.send([msg, null, null, null]);\n}\nfunction build_and_send_mqtt_message(p_msg) {\n    var msg = {};\n    msg.topic = PREFIX + M_TOPIC;\n    msg.payload = {};\n    msg.payload.Status = p_msg;\n    msg.payload.Sender = l_node;\n    msg.payload.Location = NAME;\n    msg.payload.System   = 'Drip';\n    msg.payload.Time     = l_date;\n    msg.payload.Zone     = 'Pool';\n    node.send([null, msg, null, null]);\n}\nfunction build_and_send_chart_message(p_msg) {\n    var msg = {};\n    msg.topic  = NAME;\n    msg.series = NAME;\n    msg.label  = NAME;\n    msg.payload = p_msg;\n    node.send([null, null, msg, null]);\n}\nfunction build_and_send_debug_message(p_msg) {\n    var msg = {};\n    msg.topic = 'Debug Message';\n    msg.source = 'Relay P';\n    msg.level = flow.get(POOL_LEVEL);\n    msg.switch = flow.get(SWITCH_STATUS);\n    msg.relay = flow.get(RELAY_STATUS);\n    msg.payload = p_msg;\n    msg.status = NAME + ' Relay: ' + l_relay;\n    node.send([null, null, null, msg]);\n}\n\n// Turn drip on\nfunction turnRelayOn(pType) {\n    if (l_relay !== true) {\n        build_and_send_chart_message(CHART_OFF); \n        build_and_send_chart_message(CHART_ON);\n    }\n    build_and_send_control_message(RELAY_ON);\n    build_and_send_mqtt_message('On');\n    l_relay = true;\n    flow.set(RELAY_STATUS, l_relay);\n    build_and_send_debug_message('On ')\n    node.status({fill:\"green\", shape:\"dot\", text: NAME + \" - ON.\"});\n}\n// Turn drip off\nfunction turnRelayOff(pType) {\n    if (l_relay === true) {  // Turning drip system off.\n        build_and_send_chart_message(CHART_ON);\n        build_and_send_chart_message(CHART_OFF);\n    }\n    build_and_send_control_message(RELAY_OFF);\n    build_and_send_mqtt_message('Off');\n    l_relay = false;\n    flow.set(RELAY_STATUS, l_relay);\n    build_and_send_debug_message('Off ')\n    node.status({fill:\"red\", shape:\"ring\", text: NAME + \" - OFF.\"});\n}\n\n// node.warn('Topic: ' + msg.topic );\n\n// Main \n//\n// These are the various connections to the input of this node.\n// We need to sort them out and act appropriatly\n//\nswitch (msg.topic) {\n\n// 2022-03-12\n//  - we have a stable pool level reading at this point.\n// now there is no need to turn on the fill relay if the pool is already full.\n// so add new logic ti turn on only if pol-level is low\n    case 'Schedule':\n        if (msg.payload.config.payload.command === 'on') {\n            if (l_level !== true) {\n                turnRelayOn(\"Schedule/Was Low\")\n            } else {\n                if (IGNORE_POOL_LEVEL) {\n                    turnRelayOn(\"Schedule/Ignore Level\")\n                } else {\n                    turnRelayOff(\"Schedule/Don't Ignore Level\");\n                }\n                turnRelayOff(\"Schedule/Already Full\")\n            }\n        } else {\n            turnRelayOff(\"Schedule\");\n        }\n        break;\n\n// This is the manual override switch.\n    case 'Switch':\n        if (msg.payload === true) {\n            turnRelayOn(\"Manual\");\n        } else {\n            turnRelayOff(\"Manual\");\n        }\n        break;\n\n// Allow a MQTT message to control the filling (not used yet)\n    case 'Mqtt':\n        if (msg.payload === 'On') {\n            turnRelayOn(\"Mqtt\");\n        } else {\n            turnRelayOff(\"Mqtt\");\n        }\n        break;\n\n// Does NOT control filling function.\n// Used to update the dashboard chart of the pool level status.\n    case 'ChartTimer':\n        if (l_relay) {\n            build_and_send_chart_message(CHART_ON)\n        } else {\n            build_and_send_chart_message(CHART_OFF);\n        }\n        break;\n\n    default:\n        build_and_send_debug_message('Unknown message:\\nTopic: ' + msg.topic + '\\n'\n        + 'Payload: ' + JSON.stringify(msg.payload) + '\\n');\n        break;\n\n// Add a failsafe that turns off the filler after 20 minutes or so.\n}\n\n// ### END DBK",
+        "outputs": 4,
+        "timeout": "",
+        "noerr": 0,
+        "initialize": "",
+        "finalize": "",
+        "libs": [],
+        "x": 900,
+        "y": 380,
+        "wires": [
+            [
+                "78e06742.15d808"
+            ],
+            [
+                "a1eeb4e09fca9129"
+            ],
+            [
+                "9320c4ae.5c8ef"
+            ],
+            [
+                "571ea014.966ff8"
+            ]
+        ],
+        "outputLabels": [
+            "GPIO Output (Relay control)",
+            "MQTT",
+            "Chart plotting",
+            "Debug"
+        ],
+        "info": "# Pool Filling\n\nThis routine controlls the pool fill function.\n\nThe scheduling section allows for filling several times a day but in practice only one schedule is needed.\n\nThe fill algorithm allows for a fill event to be created except when the pool is already full, then the filling is skipped.\n\nOutputting a 'RELAY_ON' will cause the water to flow.\nThe value of this RELAY_ON is set as a constant early on in the routine.\nFor the hat that I built, a 1 is required to allow the water to flow.\n"
+    },
+    {
+        "id": "78e06742.15d808",
+        "type": "rpi-gpio out",
+        "z": "352365d4.3efb42",
+        "name": "",
+        "pin": "5",
+        "set": true,
+        "level": "0",
+        "freq": "",
+        "out": "out",
+        "bcm": true,
+        "x": 1120,
+        "y": 60,
+        "wires": [],
+        "info": "This node controls the relay which in turn controlls a\nsolinoid in the drip irrigation system.\nThis solinoid controls the valve that allows water to flow into the pool.\n\nSetting the pin High will turn on the solinoid which allows the pool filling water to flow.\nNote that the rear outside hose bib needs to be set to allow water to flow into the drp system.\n\nGPIO 05\nPin 31"
+    },
+    {
+        "id": "6b2cd7d6.f06d4",
+        "type": "mqtt in",
+        "z": "352365d4.3efb42",
+        "name": "",
+        "topic": "pyhouse/*",
+        "qos": "2",
+        "datatype": "auto",
+        "broker": "ada68719a41809b8",
+        "nl": false,
+        "rap": true,
+        "rh": 0,
+        "inputs": 0,
+        "x": 140,
+        "y": 480,
+        "wires": [
+            [
+                "2ce9a5da.25cfc2"
+            ]
+        ],
+        "info": "This receives mqtt messages from the broker.\nIt listens only to messages that start with 'pyhouse/'."
+    },
+    {
+        "id": "2ce9a5da.25cfc2",
+        "type": "function",
+        "z": "352365d4.3efb42",
+        "name": "Mqtt Filter P",
+        "func": "// Filter out Mqtt messages that we don't want to see.\n\nvar M_TOPIC   = '/irrigation/poolfill/';\nvar l_house  = global.get('HouseName');\nvar PREFIX   = 'pyhouse/' + l_house + M_TOPIC;\nvar mqtt_msg,\n    debug_msg;\n\nnode.warn('Mqtt Msg rxed - Topic: ' + msg.topic );\nnode.status({fill:'blue', shape:'dot', text:'Topic: '+msg.topic});\n\nif (msg.topic === PREFIX + 'control') {\n    mqtt_msg.topic   = 'Mqtt';\n    \n    mqtt_msg.payload = msg.payload;\n    node.send([mqtt_msg, null]);\n} else {\n    debug_msg = {};\n    debug_msg.topic       = 'Pool Fill Filter Mqtt message';\n    debug_msg.source = 'Mqtt Filter P';\n    debug_msg.old_topic   = msg.topic;\n    debug_msg.old_payload = msg.payload;\n    debug_msg.my_prefix   = PREFIX + 'control';\n    node.send([null, debug_msg]);\n}\n\nnode.done();\nreturn msg;\n\n// ### END DBK\n",
+        "outputs": 2,
+        "noerr": 0,
+        "initialize": "",
+        "finalize": "",
+        "libs": [],
+        "x": 630,
+        "y": 480,
+        "wires": [
+            [
+                "eb8a6c45.2b155"
+            ],
+            [
+                "571ea014.966ff8"
+            ]
+        ]
+    },
+    {
+        "id": "ade81c6b.c34d3",
+        "type": "link in",
+        "z": "352365d4.3efb42",
+        "name": "Chart In F",
+        "links": [
+            "99c37e7d.f9a0d"
+        ],
+        "x": 675,
+        "y": 600,
+        "wires": [
+            [
+                "eb8a6c45.2b155",
+                "14314a0b.1c4a36"
+            ]
+        ]
+    },
+    {
+        "id": "6cdd3bee.fed6dc",
+        "type": "function",
+        "z": "352365d4.3efb42",
+        "name": "Save Values P",
+        "func": "// Store the new value\n\nvar NAME = msg.topic;\nvar l_val = msg.payload;\n\nflow.set(NAME, l_val);\nflow.set(NAME, l_val, 'file');\n\nreturn msg;\n\n// END DBK",
+        "outputs": 1,
+        "noerr": 0,
+        "initialize": "",
+        "finalize": "",
+        "libs": [],
+        "x": 640,
+        "y": 320,
+        "wires": [
+            [
+                "3b59174.ecfa7e8",
+                "fd33cebd.56819"
+            ]
+        ]
+    },
+    {
+        "id": "9320c4ae.5c8ef",
+        "type": "link out",
+        "z": "352365d4.3efb42",
+        "name": "Chart F",
+        "links": [
+            "96f6beb5.555a4"
+        ],
+        "x": 1195,
+        "y": 420,
+        "wires": []
+    },
+    {
+        "id": "efed0f5c.9685c8",
+        "type": "rpi-gpio in",
+        "z": "352365d4.3efb42",
+        "name": "Pool Sensor",
+        "pin": "21",
+        "intype": "up",
+        "debounce": "1000",
+        "read": true,
+        "bcm": true,
+        "x": 150,
+        "y": 780,
+        "wires": [
+            [
+                "69570313.7c7ccc",
+                "4ddfcfe6.cd098"
+            ]
+        ],
+        "outputLabels": [
+            "Debounced level"
+        ],
+        "info": "# Pool Sensor\n\nThe float switch is hooked to strip pin 2 of the irrigation hat that I built.\n\nThe switch shorts the GPIO pin 40 to ground when the pool is up to the \"full\" point.\n\nOutput is either '0' for full or '1' for low or not full.\nThis indicates the pool is full if the signal is not porpigated.\n\nThe output is debounced for 1.0 seconds.\n\nWave action in the pool may cause the float switch to change every second of time\nso the output of this node needs to be stabilized so it does not change too much.\n\nmsg.topic: \"pi/40\"\nmsg.payload: 0\nmsg._msgid: \"dc1c0f575fe03b50\""
+    },
+    {
+        "id": "e2cadf47.e3f1e8",
+        "type": "comment",
+        "z": "352365d4.3efb42",
+        "name": "Chart",
+        "info": "",
+        "x": 1290,
+        "y": 420,
+        "wires": []
+    },
+    {
+        "id": "c73c97e6.5eca98",
+        "type": "trigger",
+        "z": "352365d4.3efb42",
+        "name": "wait 30 sec",
+        "op1": "",
+        "op2": "",
+        "op1type": "nul",
+        "op2type": "payl",
+        "duration": "30",
+        "extend": true,
+        "overrideDelay": false,
+        "units": "s",
+        "reset": "",
+        "bytopic": "all",
+        "topic": "topic",
+        "outputs": 2,
+        "x": 470,
+        "y": 640,
+        "wires": [
+            [
+                "1de85a22.cce34e"
+            ],
+            [
+                "4ddfcfe6.cd098",
+                "14314a0b.1c4a36"
+            ]
+        ],
+        "inputLabels": [
+            "Get Raw"
+        ],
+        "info": "Every time the pool level sensor changes, it sends a message to this node.\nThis will extend the delay if it is pending.\n\nIf nothing arrives for the delay set, we are stable, i.e. the pool level is not changing.\n\nThe blue dot status mark says the timer is still running.\nThe dot dissapears after the timer has timed out.\n\nOutput 1:\n\nOutput 2:\n    Waits 30 seconds then sends the input message on.\n    This deley is reset if another msg comes in so any output means that the input\n    has not changed in 30 seconds.\n    We consider this to mean that the pool level is stable\n    Note that if the pool level is solidly full or low, the output from this node\n    may not change for a long time (Days perhaps in rainy weather).\n"
+    },
+    {
+        "id": "69570313.7c7ccc",
+        "type": "function",
+        "z": "352365d4.3efb42",
+        "name": "Get Raw P",
+        "func": "// Capture the level sensor pin\n\n// Variable\nvar l_topic = msg.topic;\nvar l_raw   = msg.payload;\n\n// Fixed - do not change any vars below here.\nvar SENSOR_FULL = 1;  // Bool; Define the sensor input when the pool level is full\nvar RAW_SENSOR = 'Sensor';  // Bool\n\nif (l_raw === SENSOR_FULL) {\n    l_sensor = true;\n    node.status({fill:'green', shape:'dot', text:'Pool is Full (Raw).'});\n} else {\n    l_sensor = false;\n    node.status({fill:'red', shape:'ring', text:'Pool is Low (Raw).'});\n}\nflow.set(RAW_SENSOR, l_sensor);\nmsg.topic = 'Sensor';\nmsg.source = 'Get Raw P';\nmsg.payload = l_sensor;\nmsg.is_full = l_sensor;\n// msg.sensor = l_sensor;\nreturn msg;\n\n// END DBK ",
+        "outputs": 1,
+        "noerr": 0,
+        "initialize": "",
+        "finalize": "",
+        "libs": [],
+        "x": 210,
+        "y": 700,
+        "wires": [
+            [
+                "c73c97e6.5eca98"
+            ]
+        ],
+        "outputLabels": [
+            "\"Sensor\" message"
+        ],
+        "info": "# Get Raw\n\nThis node converts the gpio pin signal to a state that we can handle throught the flow.\n\nIt stores the debounced level in the flow variable 'Sensor'.\nThis is not saved on disk - only im memory!\n\nThe 'PoolLevel' variable is the stabilized float setting that is set up next.\n\nTrue = sensor says pool is full.\n\nmsg.topic   = \"Sensor\"\nmsg.payload = T/F\nmsg.is_full = T/F "
+    },
+    {
+        "id": "14314a0b.1c4a36",
+        "type": "function",
+        "z": "352365d4.3efb42",
+        "name": "Send Stable P",
+        "func": "// Draw the pool level line in the dashboard chart.\n// When the flow gets here, the pool level sensor has had NO change in the last 30 seconds.\n// We interpret this to mean that the pool level is stable - not bouncing around because of waves in the pool.\n// \n\nvar NAME = \"Pool Level\";\nvar CHART_FULL = 0.75;\nvar CHART_LOW  = 0.10;\n\nvar RAW_SENSOR = 'Sensor';  // Bool\nvar POOL_LEVEL = 'PoolLevel';  // Bool\n\n// Send message to output 1\n// This will go to the \"Schedule P\" node\nfunction build_and_send_control_message(p_msg, p_is_full) {\n    var msg = {};\n    msg.topic = 'Level';\n    msg.payload = p_msg;\n    msg.is_full = p_is_full;\n    node.send([msg, null]);\n}\nfunction build_and_send_chart_message(p_msg) {\n    var msg = {};\n    msg.topic  = NAME;\n    msg.series = NAME;\n    msg.label  = NAME;\n    msg.payload = p_msg;\n    \n    node.send([null, msg]);\n}\n\n\nvar l_raw = flow.get(RAW_SENSOR);  // Level now\nvar l_level = flow.get(POOL_LEVEL);  // Level at the last chart plot\n\n\nif (l_raw) {\n    node.status({fill:'green', shape:'dot', text:'Pool is Full.'});\n} else {\n    node.status({fill:'red', shape:'ring', text:'Pool is Low.'});\n}\n\n// Main\n// we were stable for xx seconds so save the raw value as the true pool level.\nnode.status({fill:'blue', shape:'dot', text: msg.topic});\n\nswitch (msg.topic) {\n\n    // There was no change, so send the same level again to keep the chart up to date.\n    case 'ChartTimer':\n        if (l_level) {\n            build_and_send_chart_message(CHART_FULL);\n        } else {\n            build_and_send_chart_message(CHART_LOW);\n        }\n        break;\n\n    // The level has changed.\n    case 'Sensor':\n        // if (msg.payload !== 'Stable') break;\n        // we get a 'Sensor', 'Stable' when the delay times out\n        // if the raw != level, the state has changes and we need to do more things\n        \n        if (l_raw) {\n            node.status({fill:'green', shape:'dot', text: 'Full'});\n            \n        } else {\n            node.status({fill:'red', shape:'dot', text: 'Low'});\n        }\n\n        if (l_raw === l_level) break;  // no change - quit\n        if (l_raw) {\n            build_and_send_control_message(true, 'Full');\n            build_and_send_chart_message(CHART_LOW);\n            build_and_send_chart_message(CHART_FULL)\n        } else {\n            build_and_send_control_message(false, 'Low');\n            build_and_send_chart_message(CHART_FULL)\n            build_and_send_chart_message(CHART_LOW);\n        }\n        break\n\n    default:\n        var l_msg = 'Unknown message: Topic: ' + msg.topic + 'Payload: ' + JSON.stringify(msg.payload);\n        node.warn('Unknown message:\\nTopic: ' + msg.topic + '\\n' + 'Payload: ' + JSON.stringify(msg.payload) + '\\n');\n        node.status({fill:'Blue', shape:'ring', text: l_msg});\n        break;\n}\n\nflow.set(POOL_LEVEL, l_raw);\nflow.set(POOL_LEVEL, l_raw, 'file');\n\n// END DBK\n",
+        "outputs": 2,
+        "noerr": 0,
+        "initialize": "",
+        "finalize": "",
+        "libs": [],
+        "x": 740,
+        "y": 760,
+        "wires": [
+            [
+                "aab9473d.7f0e38",
+                "1de85a22.cce34e"
+            ],
+            [
+                "9320c4ae.5c8ef",
+                "4cc6165b.639618"
+            ]
+        ],
+        "inputLabels": [
+            "stable signal, chart timer"
+        ],
+        "outputLabels": [
+            "Control to relay",
+            "Chart Drawing"
+        ],
+        "info": "This node gets the stabilized value of the pool level float switch.\nWave action in the pool may cause the float switch to change every second of time.\n\nThis node gets a message when that float signal has remained the same value for a longer period of time.\nThe 'trigger node' that precedes this node sets the amount of time that must pass before the switch output is considered Stable.\n\nIf we get a status message, the pool level sensor has been stable for a number of (currently 30) seconds.\n\nWe can use the last raw sensor saved in the flow as a stable state since we get here if it has not changet in the timeout period.\n\nA message is emitted only if a stable state has been reached and it is different from the last message emitted.\n\nThere are 2 outputs from this node.\n  The first is used to control the pool fill relay.\n  The second output is plotted on the irrigation chart as the 'Pool Level'."
+    },
+    {
+        "id": "289dff87.5f8fd8",
+        "type": "comment",
+        "z": "352365d4.3efb42",
+        "name": "Flow Variables",
+        "info": "var NAME            = 'Pool Fill';\n\n// The starting hour for the cron like scheduling.  Set by thhe dashboard.\nvar START_HOUR      = 'StartHour';\n\n// The ending hour for the cron like scheduling.  Set by thhe dashboard.\nvar END_HOUR        = 'EndHour';\n\n// The length of time for the zone to irrigate something.  Set by thhe dashboard.\nvar RUN_TIME        = 'RunTime';\n\n// The time between the starts for a cron type schedule.  Set by thhe dashboard.\nvar INTERVAL_HOURS  = 'Interval';\n\n// The dashoart switch to turn on the zone manually.\nvar SWITCH_STATUS   = 'Switch';\n\n// The status of the relay that controls the water flow valve for the zone.\nvar RELAY_STATUS    = 'Relay';\n\n// The cron tyoe schedule\nvar SCHEDULE        = 'Schedule';\n",
+        "x": 800,
+        "y": 40,
+        "wires": []
+    },
+    {
+        "id": "4cc6165b.639618",
+        "type": "debug",
+        "z": "352365d4.3efb42",
+        "name": "Pool DEBUG 2",
+        "active": false,
+        "tosidebar": true,
+        "console": false,
+        "tostatus": false,
+        "complete": "true",
+        "targetType": "full",
+        "statusVal": "",
+        "statusType": "auto",
+        "x": 1300,
+        "y": 660,
+        "wires": []
+    },
+    {
+        "id": "aab9473d.7f0e38",
+        "type": "function",
+        "z": "352365d4.3efb42",
+        "name": "Schedule P",
+        "func": "// Main \n//\n// These are the various connections to the input of this node.\n// We need to sort them out and act appropriatly\n// One input is \"Timer\"\n// Another input is \"Level\"\n//\nvar POOL_LEVEL = 'PoolLevel';  // Bool\n\nnode.status({fill:'blue', shape:'dot', text:'Topic: ' + msg.topic});\n\nswitch (msg.topic) {\n\n    case 'Timer':\n        break;\n        \n    default:\n        break;\n}\n\nreturn msg;\n\n// ### END DBK",
+        "outputs": 1,
+        "noerr": 0,
+        "initialize": "",
+        "finalize": "",
+        "libs": [],
+        "x": 930,
+        "y": 540,
+        "wires": [
+            [
+                "eb8a6c45.2b155"
+            ]
+        ],
+        "info": "This node will take as input a cron like schedule --and--\na pool level sensor using the level of the pool and use the result to control the pool filling relay.\n\nThis node takes several different inputs.\n"
+    },
+    {
+        "id": "1de85a22.cce34e",
+        "type": "debug",
+        "z": "352365d4.3efb42",
+        "name": "Pool DEBUG 1",
+        "active": false,
+        "tosidebar": true,
+        "console": false,
+        "tostatus": false,
+        "complete": "true",
+        "targetType": "full",
+        "statusVal": "",
+        "statusType": "auto",
+        "x": 1300,
+        "y": 600,
+        "wires": []
+    },
+    {
+        "id": "4ddfcfe6.cd098",
+        "type": "debug",
+        "z": "352365d4.3efb42",
+        "name": "Pool DEBUG 3",
+        "active": true,
+        "tosidebar": true,
+        "console": false,
+        "tostatus": false,
+        "complete": "true",
+        "targetType": "full",
+        "statusVal": "",
+        "statusType": "auto",
+        "x": 1300,
+        "y": 740,
+        "wires": []
+    },
+    {
+        "id": "fd33cebd.56819",
+        "type": "debug",
+        "z": "352365d4.3efb42",
+        "name": "P DEBUG SW",
+        "active": false,
+        "tosidebar": true,
+        "console": false,
+        "tostatus": false,
+        "complete": "true",
+        "targetType": "full",
+        "statusVal": "",
+        "statusType": "auto",
+        "x": 840,
+        "y": 160,
+        "wires": []
+    },
+    {
+        "id": "a1eeb4e09fca9129",
+        "type": "mqtt out",
+        "z": "352365d4.3efb42",
+        "name": "",
+        "topic": "",
+        "qos": "",
+        "retain": "",
+        "respTopic": "",
+        "contentType": "",
+        "userProps": "",
+        "correl": "",
+        "expiry": "",
+        "broker": "ada68719a41809b8",
+        "x": 1310,
+        "y": 280,
+        "wires": []
+    },
+    {
+        "id": "7820ee0a.b853b8",
+        "type": "cronplus",
+        "z": "352365d4.3efb42",
+        "name": "",
+        "outputField": "payload",
+        "timeZone": "",
+        "persistDynamic": true,
+        "commandResponseMsgOutput": "output2",
+        "outputs": 2,
+        "options": [],
+        "x": 640,
+        "y": 540,
+        "wires": [
+            [
+                "aab9473d.7f0e38"
+            ],
+            []
+        ],
+        "info": "This node holds the (all dynamic) schedules used to turn on and off the four different drip irrigation zones.\n\nEach zone is controlled by a 24vac valve which in turn is controlled by a relay.\nThe relay is controlled by a circuit on a custom hat that I designed and built.\nA GPIO pin is used to control the relay via the custom hat.\n\nAll schedules are calculated whenever a switch or slider is altered on the node-red dashboaed.\nThey are also rebuilt when node red is loaded or deployed.\n\nEach dynamic schedule is intended to run every day as a crontab type schedule."
+    },
+    {
+        "id": "125672b127f757d8",
+        "type": "rpi-gpio in",
+        "z": "352365d4.3efb42",
+        "name": "Alt level sense ",
+        "pin": "20",
+        "intype": "up",
+        "debounce": "1000",
+        "read": true,
+        "bcm": true,
+        "x": 150,
+        "y": 620,
+        "wires": [
+            [
+                "69570313.7c7ccc",
+                "14314a0b.1c4a36"
+            ]
+        ]
+    },
+    {
+        "id": "5469dff3.e584f8",
+        "type": "ui_switch",
+        "z": "352365d4.3efb42",
+        "name": "Switch P",
+        "label": "Pool",
+        "tooltip": "",
+        "group": "f7af3810.a7bd98",
+        "order": 4,
+        "width": 0,
+        "height": 0,
+        "passthru": true,
+        "decouple": "false",
+        "topic": "Switch",
+        "topicType": "str",
+        "style": "",
+        "onvalue": "true",
+        "onvalueType": "bool",
+        "onicon": "",
+        "oncolor": "",
+        "offvalue": "false",
+        "offvalueType": "bool",
+        "officon": "",
+        "offcolor": "",
+        "animate": false,
+        "className": "",
+        "x": 400,
+        "y": 400,
+        "wires": [
+            [
+                "6cdd3bee.fed6dc",
+                "eb8a6c45.2b155"
+            ]
+        ]
+    },
+    {
+        "id": "361f2a51.0e3e46",
+        "type": "ui_slider",
+        "z": "352365d4.3efb42",
+        "name": "Start Hour P",
+        "label": "Pool",
+        "tooltip": "",
+        "group": "43fdf84d.152e5",
+        "order": 4,
+        "width": 0,
+        "height": 0,
+        "passthru": true,
+        "outs": "end",
+        "topic": "StartHour",
+        "topicType": "str",
+        "min": 0,
+        "max": "23",
+        "step": 1,
+        "className": "",
+        "x": 410,
+        "y": 160,
+        "wires": [
+            [
+                "6cdd3bee.fed6dc"
+            ]
+        ]
+    },
+    {
+        "id": "da488fc1.9f6fc8",
+        "type": "ui_slider",
+        "z": "352365d4.3efb42",
+        "name": "End Hour P",
+        "label": "Pool",
+        "tooltip": "",
+        "group": "8bdb849c.fa4468",
+        "order": 4,
+        "width": 0,
+        "height": 0,
+        "passthru": true,
+        "outs": "end",
+        "topic": "EndHour",
+        "topicType": "str",
+        "min": 0,
+        "max": "23",
+        "step": 1,
+        "className": "",
+        "x": 410,
+        "y": 220,
+        "wires": [
+            [
+                "6cdd3bee.fed6dc"
+            ]
+        ]
+    },
+    {
+        "id": "6adec202.bda294",
+        "type": "ui_slider",
+        "z": "352365d4.3efb42",
+        "name": "Run Time P",
+        "label": "Pool",
+        "tooltip": "",
+        "group": "c3fe2dec.0789",
+        "order": 4,
+        "width": 0,
+        "height": 0,
+        "passthru": true,
+        "outs": "end",
+        "topic": "RunTime",
+        "topicType": "str",
+        "min": 0,
+        "max": "59",
+        "step": 1,
+        "className": "",
+        "x": 410,
+        "y": 280,
+        "wires": [
+            [
+                "6cdd3bee.fed6dc"
+            ]
+        ]
+    },
+    {
+        "id": "6fa8664c.50b8f8",
+        "type": "ui_slider",
+        "z": "352365d4.3efb42",
+        "name": "Interval P",
+        "label": "Pool",
+        "tooltip": "",
+        "group": "7976c231.5dc8ec",
+        "order": 4,
+        "width": 0,
+        "height": 0,
+        "passthru": true,
+        "outs": "end",
+        "topic": "Interval",
+        "topicType": "str",
+        "min": 0,
+        "max": "23",
+        "step": 1,
+        "className": "",
+        "x": 400,
+        "y": 340,
+        "wires": [
+            [
+                "6cdd3bee.fed6dc"
+            ]
+        ]
+    },
+    {
+        "id": "1b9bd849.ad6ac",
+        "type": "sun-position",
+        "z": "e06fcddf.ea3ac8",
+        "name": "Pine Ridge",
+        "positionConfig": "422cd955.92168",
+        "rules": [],
+        "onlyOnChange": "true",
+        "topic": "",
+        "outputs": 1,
+        "start": "",
+        "startType": "none",
+        "startOffset": 0,
+        "startOffsetType": "none",
+        "startOffsetMultiplier": 60000,
+        "end": "",
+        "endType": "none",
+        "endOffset": 0,
+        "endOffsetType": "none",
+        "endOffsetMultiplier": 60000,
+        "x": 250,
+        "y": 160,
+        "wires": [
+            []
+        ]
+    },
+    {
+        "id": "55ba955a.894a34",
+        "type": "inject",
+        "z": "e06fcddf.ea3ac8",
+        "name": "Chart Timer",
+        "props": [
+            {
+                "p": "payload"
+            },
+            {
+                "p": "topic",
+                "vt": "str"
+            }
+        ],
+        "repeat": "1800",
+        "crontab": "",
+        "once": false,
+        "onceDelay": 0.1,
+        "topic": "ChartTimer",
+        "payload": "",
+        "payloadType": "date",
+        "x": 270,
+        "y": 280,
+        "wires": [
+            [
+                "99c37e7d.f9a0d"
+            ]
+        ]
+    },
+    {
+        "id": "99c37e7d.f9a0d",
+        "type": "link out",
+        "z": "e06fcddf.ea3ac8",
+        "name": "Chart Timer Out",
+        "links": [
+            "2567306f.184368",
+            "5f8c40b3.930a28",
+            "90f54453.aea08",
+            "ade81c6b.c34d3",
+            "c182acc7.b709b8"
+        ],
+        "x": 455,
+        "y": 280,
+        "wires": []
+    },
+    {
+        "id": "96f6beb5.555a4",
+        "type": "link in",
+        "z": "e06fcddf.ea3ac8",
+        "name": "Chart Plot In",
+        "links": [
+            "746a888e.334b8",
+            "dcf1bd66.741508",
+            "710c3dab.c33f74",
+            "9320c4ae.5c8ef",
+            "912b3cc9.5bbf48"
+        ],
+        "x": 215,
+        "y": 340,
+        "wires": [
+            [
+                "df7eed88.ee2e38"
+            ]
+        ]
+    },
+    {
+        "id": "490fccec.db2a8c",
+        "type": "function",
+        "z": "e06fcddf.ea3ac8",
+        "name": "",
+        "func": "context.global.myDate = function(x) {\n  var hour = x.getHours();\n  hour = (hour < 10 ? \"0\" : \"\") + hour;\n \n  var min  = x.getMinutes();\n  min = (min < 10 ? \"0\" : \"\") + min;\n \n  var sec  = x.getSeconds();\n  sec = (sec < 10 ? \"0\" : \"\") + sec;\n \n  var year = x.getFullYear();\n \n  var month = x.getMonth() + 1;\n  month = (month < 10 ? \"0\" : \"\") + month;\n \n  var day  = x.getDate();\n  day = (day < 10 ? \"0\" : \"\") + day;\n \n  var weekday = new Array(7);\n  weekday[0] =  \"Sunday\";\n  weekday[1] = \"Monday\";\n  weekday[2] = \"Tuesday\";\n  weekday[3] = \"Wednesday\";\n  weekday[4] = \"Thursday\";\n  weekday[5] = \"Friday\";\n  weekday[6] = \"Saturday\";\n \n  return(\"handyDate\",\" at \" + hour + \":\" + min + \":\" + sec + \" on \" + year + \"/\" + month + \"/\" + day);\n}",
+        "outputs": 1,
+        "noerr": 0,
+        "initialize": "",
+        "finalize": "",
+        "libs": [],
+        "x": 500,
+        "y": 220,
+        "wires": [
+            []
+        ]
+    },
+    {
+        "id": "ba8b80f6.8df978",
+        "type": "inject",
+        "z": "e06fcddf.ea3ac8",
+        "name": "",
+        "props": [
+            {
+                "p": "payload"
+            },
+            {
+                "p": "topic",
+                "vt": "str"
+            }
+        ],
+        "repeat": "",
+        "crontab": "",
+        "once": true,
+        "onceDelay": 0.1,
+        "topic": "",
+        "payload": "",
+        "payloadType": "date",
+        "x": 270,
+        "y": 220,
+        "wires": [
+            [
+                "490fccec.db2a8c"
+            ]
+        ]
+    },
+    {
+        "id": "da27bfd0.b87db",
+        "type": "inject",
+        "z": "e06fcddf.ea3ac8",
+        "name": "",
+        "props": [
+            {
+                "p": "payload"
+            },
+            {
+                "p": "topic",
+                "vt": "str"
+            }
+        ],
+        "repeat": "",
+        "crontab": "",
+        "once": false,
+        "onceDelay": 0.1,
+        "topic": "",
+        "payload": "",
+        "payloadType": "date",
+        "x": 260,
+        "y": 440,
+        "wires": [
+            [
+                "fa0ba1f6.3ea0f"
+            ]
+        ]
+    },
+    {
+        "id": "fa0ba1f6.3ea0f",
+        "type": "function",
+        "z": "e06fcddf.ea3ac8",
+        "name": "Define globals",
+        "func": "var l_housename = global.get('HouseName');\n\nif (l_housename == undefined ) {\n    l_housename = \"PinkPoppy\";\n    global.set('HouseName', l_housename);\n}\nmsg.housename = l_housename;\nreturn msg;",
+        "outputs": 1,
+        "noerr": 0,
+        "initialize": "",
+        "finalize": "",
+        "libs": [],
+        "x": 520,
+        "y": 440,
+        "wires": [
+            [
+                "233e1d9a.0e878a"
+            ]
+        ]
+    },
+    {
+        "id": "233e1d9a.0e878a",
+        "type": "debug",
+        "z": "e06fcddf.ea3ac8",
+        "name": "Debug Setup",
+        "active": true,
+        "tosidebar": true,
+        "console": false,
+        "tostatus": false,
+        "complete": "true",
+        "targetType": "full",
+        "statusVal": "",
+        "statusType": "auto",
+        "x": 740,
+        "y": 440,
+        "wires": []
+    },
+    {
+        "id": "48801aedb67576a6",
+        "type": "mqtt in",
+        "z": "e06fcddf.ea3ac8",
+        "name": "Ubuntu-02",
+        "topic": "#",
+        "qos": "0",
+        "datatype": "auto",
+        "broker": "ada68719a41809b8",
+        "nl": false,
+        "rap": true,
+        "rh": 0,
+        "inputs": 0,
+        "x": 240,
+        "y": 100,
+        "wires": [
+            [
+                "d040b3a970fe8e3d"
+            ]
+        ]
+    },
+    {
+        "id": "d040b3a970fe8e3d",
+        "type": "debug",
+        "z": "e06fcddf.ea3ac8",
+        "name": "Mqtt Debug",
+        "active": true,
+        "tosidebar": true,
+        "console": false,
+        "tostatus": false,
+        "complete": "true",
+        "targetType": "full",
+        "statusVal": "",
+        "statusType": "auto",
+        "x": 490,
+        "y": 100,
+        "wires": []
+    },
+    {
+        "id": "df7eed88.ee2e38",
+        "type": "ui_chart",
+        "z": "e06fcddf.ea3ac8",
+        "name": "Irrigation Chart",
+        "group": "ee624696.7dfc5",
+        "order": 1,
+        "width": 0,
+        "height": 0,
+        "label": "Irrigation Chart",
+        "chartType": "line",
+        "legend": "true",
+        "xformat": "HH:mm:ss",
+        "interpolate": "linear",
+        "nodata": "",
+        "dot": false,
+        "ymin": "0",
+        "ymax": "1",
+        "removeOlder": "2",
+        "removeOlderPoints": "",
+        "removeOlderUnit": "86400",
+        "cutout": 0,
+        "useOneColor": false,
+        "useUTC": false,
+        "colors": [
+            "#5896ff",
+            "#27af02",
+            "#ff960e",
+            "#7900ff",
+            "#fb1805",
+            "#d62728",
+            "#ff9896",
+            "#ddcdeb",
+            "#c5b0d5"
+        ],
+        "outputs": 1,
+        "useDifferentColor": false,
+        "className": "",
+        "x": 520,
+        "y": 340,
+        "wires": [
+            []
+        ]
+    }
+]

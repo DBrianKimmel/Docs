@@ -1,0 +1,32 @@
+# Name: requirements.txt
+# Updated: 2023-06-01
+#
+# requires:  sudo apt install python3-dev libpq-dev
+# cd src
+# pip install -r requirements.txt
+
+### General
+dataclasses-json>=0.5.7     # https://lidatong.github.io/dataclasses-json/
+pyyaml>=6.0
+requests>=2.31.0
+
+### AsyncIo
+
+### AsyncWeb
+aiohttp>=3.8.4
+aiohttp_jinja2>=1.5.1
+
+### PostgreSQL
+asyncpg>=0.27.0
+
+### No longer used
+# Quart>=0.18.4
+# Flask>=2.0.1
+# Jinja2>=3.0.3
+# waitress>=1.2.1
+# connexion[swagger-ui]>=2.14.1
+# flask-marshmallow[sqlalchemy]>=0.14.0
+# psycopg2>=2.9.0  # No longer used - uninstalled
+# dataclasses>=0.6
+#
+### END DBK

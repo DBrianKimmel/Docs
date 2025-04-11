@@ -1,0 +1,9 @@
+menu "MZ-2 Web-Server Configuration"
+
+    config WEB_PORT
+        string "Web Port"
+        default "80"
+        help
+            Web server port - unused
+
+endmenu

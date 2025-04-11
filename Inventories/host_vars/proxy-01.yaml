@@ -1,0 +1,20 @@
+# Name:     proxy-01.yaml
+# Updated:  2024-11-10
+---
+
+install_roles:
+  automount:
+    - Adult
+    - Documents
+    - Music
+    - NetBackup
+    - Projects
+  desktop:
+  developer:
+    code:
+  reboot:
+    schedule: "* 2099-1-1 0:0:0"
+
+install_network_interface: false
+
+### END DBK

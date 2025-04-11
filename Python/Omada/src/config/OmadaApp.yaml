@@ -1,0 +1,28 @@
+# Name:  OmadaApp.yaml
+# Updated: 2023-06-19
+---
+
+postgres:
+    database: pink_poppy
+    user: netuser
+    password: admin
+    host: 172.16.23.11
+    port: 5432
+    minsize: 1
+    maxsize: 5
+
+omada:
+    host: 172.16.252.2
+    baseurl: https://172.16.252.2
+    site: Default
+    username: briank
+    password: "{{ login_password }}"
+    verify: False
+    debug: False
+    warnings: False
+    verbose: False
+
+web:
+    host: localhost
+
+### END DBK

@@ -1,0 +1,30 @@
+# Name:     proxy-02.yaml
+# Updated:  2024-07-21
+
+# description: Rack Mount Chassis
+# product: PowerEdge R720 (SKU=NotProvided;ModelName=PowerEdge R720)
+# vendor: Dell Inc.
+# serial: GB1SQ22
+# width: 64 bits
+# capabilities: smbios-2.7 dmi-2.7 smp vsyscall32
+# configuration: boot=normal chassis=rackmount sku=SKU=NotProvided;ModelName=PowerEdge R720 uuid=4c4c4544-0042-3110-8053-c7c04f513232
+
+# Bus 002 Device 002: ID 8087:0024 Intel Corp. Integrated Rate Matching Hub
+# Bus 002 Device 001: ID 1d6b:0002 Linux Foundation 2.0 root hub
+# Bus 001 Device 062: ID 1cf1:0030 Dresden Elektronik ZigBee gateway [ConBee II]
+# Bus 001 Device 010: ID 0658:0200 Sigma Designs, Inc. Aeotec Z-Stick Gen5 (ZW090) - UZB
+# Bus 001 Device 009: ID 1a86:55d4 QinHeng Electronics SONOFF Zigbee 3.0 USB Dongle Plus V2
+# Bus 001 Device 008: ID 0525:a4a7 Netchip Technology, Inc. Linux-USB Serial Gadget (CDC ACM mode)
+# Bus 001 Device 007: ID 0624:0249 Avocent Corp. Virtual Keyboard/Mouse
+# Bus 001 Device 005: ID 05e3:0610 Genesys Logic, Inc. Hub
+# Bus 001 Device 004: ID 413c:a001 Dell Computer Corp. Hub
+# Bus 001 Device 003: ID 05e3:0610 Genesys Logic, Inc. Hub
+# Bus 001 Device 002: ID 8087:0024 Intel Corp. Integrated Rate Matching Hub
+# Bus 001 Device 001: ID 1d6b:0002 Linux Foundation 2.0 root hub
+
+---
+install_roles:
+  reboot:
+    schedule: "* 2099-1-1 0:0:0"
+
+### END DBK

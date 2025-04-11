@@ -1,0 +1,9 @@
+# Name:     pi-13.yaml
+# Updated:  2024-08-13
+---
+
+run_services:
+  - vnc
+  - ssh
+
+### END DBK

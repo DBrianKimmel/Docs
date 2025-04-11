@@ -1,0 +1,15 @@
+# Name:     host_vars  dock-m.yaml
+# Updated:  2024-11-22
+---
+
+install_roles:
+  automount:
+    - NetBackup
+    - Projects
+  nodered:
+
+wireguard_config:
+  role: secondary  # secondary, none
+  network: 10.12.14.21/24
+
+### END DBK

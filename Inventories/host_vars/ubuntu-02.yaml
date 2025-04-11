@@ -1,0 +1,20 @@
+# Name:     ubuntu-02.yaml
+# Updated:  2025-02-13
+
+# Type          VM
+# System        Running on Proxy-02
+# Memory        16 GiB System memory
+# Cores         4
+---
+
+configure_networking:
+  # management: netplan #  netplan, dhcpd, NetworkManager
+  resolver: systemd
+
+install_roles:
+  docker:
+    - run-homeassistant.sh
+    - run-mqtt.sh
+    - run-traefik.sh
+
+### END DBK

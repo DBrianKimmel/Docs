@@ -1,0 +1,19 @@
+# Name:     ubuntu-01.yaml
+# Updated:  2024-04-04
+---
+
+test_ubuntu01: super
+
+install_roles:
+  automount:
+    - Documents
+    - NetBackup
+    - Projects
+    - Vcs
+  docker:
+    - run-postgres.sh
+    - run-certificates.sh
+  snmp:
+    community: pinkpoppy
+
+### END DBK
