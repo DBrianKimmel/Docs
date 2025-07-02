@@ -2,6 +2,8 @@
 
 Top level documentation.
 
+- [Projects](./Projects.md)
+
 - [Documentation](Docs/index.md)
   - [Basic Administration](../BasicAdmin/Docs/index.md)
   - [Common](../Common/Docs/index.md)
@@ -14,14 +16,13 @@ Top level documentation.
   - [Matter and Thread](../MatterThread/Docs/index.md)
   - [Python](../Python/)
 
-    - [Certificates](../Docs/Certificates/html/)
     - [Computers-Networking](../Docs/Computers-Networking/index.md)
     - [Debian](Debian.md)
     - [Development](../Docs/Development/index.md)
     - [Documentation](Documentation.md)
     - [Entertainment](../Docs/Entertainment/index.md)
-    - [Network]()
-    - [Services]()
-    - [SmartHouse]()
+    - [Network](./Network/index.md)
+    - [Services](./Services/index.md)
+    - [SmartHouse](./SmartHouse/index.md)
     - [TopLevel](TopLevel.md)
     - [VsCode](./VsCode.md) Visual Studio IDE

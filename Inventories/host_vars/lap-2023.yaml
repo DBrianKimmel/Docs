@@ -6,16 +6,16 @@
 
 install_roles:
   automount:
-    Adult:
-    Documents:
-    Iso:
-    Music:
-    NetBackup:
-    Pictures:
-    Projects:
-    Samba:
-    Srv:
-    Vcs:
+    - Adult
+    - Documents
+    - Iso
+    - Music
+    - NetBackup
+    - Pictures
+    - Projects
+    - Samba
+    - Srv
+    - Vcs
   desktop:
   developer:
     code:
@@ -23,6 +23,7 @@ install_roles:
     schedule: "* 2099-1-1 0:0:0"
   snmp:
     location: With Brian
+    community: pinkpoppy
 
 install_network_interface: false
 

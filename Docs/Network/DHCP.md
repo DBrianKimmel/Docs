@@ -24,7 +24,7 @@ If you're not familiar with how DHCP works, see
 
 There are potentially a lot of DHCP sources within the Pink Poppy Network.
 
-* Router-01 (Asus) Now only an AP
+* Router-01 (Asus AC1700) Now only an AP
 * Router-02 (Unifi) Decomissioned
 * Router-11 (Omada) current
 * PiHole-01 (deb01) current

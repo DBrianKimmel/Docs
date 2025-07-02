@@ -11,7 +11,7 @@ There are 3 artifacts that can be used to backup the application:
 | `/config/app.conf` | Configuration file |   Doesn't contain settings from the Maintenance section        |
 | `/config/devices.csv`  | CSV file containing device information |     Doesn't contain historical data        |
 
-## Data and cackup storage
+## Data and backup storage
 
 To decide on a backup strategy, check where the data is stored:
 
@@ -42,7 +42,7 @@ Historical data is stored in the `app.db` database (See [Database overview](http
 - History of Events, Notifications, Workflow Events
 - Presence History
 
-## 🧭 Backup strategies
+### Backup strategies
 
 The safest approach to backups is to backup all of the above, by taking regular file system backups (I use [Kopia](https://github.com/kopia/kopia)).
 
@@ -52,31 +52,28 @@ Arguably, the most time is spent setting up the device list, so if only one file
 
 End-result: Full restore
 
-#### Source artifacts:
+#### Source artifacts
 
 - `/db/app.db` (uncorrupted)
 - `/config/app.conf`
 
-#### Recovery:
+#### Recovery
 
 To restore the application map the above files as described in the [Setup documentation](https://github.com/jokob-sk/NetAlertX/blob/main/dockerfiles/README.md#docker-paths).
-
 
 ### Scenario 2: Corrupted database
 
 End-result: Partial restore (historical data & configurations from the Maintenance section will be missing)
 
-#### Source artifacts:
+#### Source artifacts
 
 - `/config/app.conf`
 - `/config/devices_<timestamp>.csv` or `/config/devices.csv`
 
-#### Recovery:
+#### Recovery
 
 Even with a corrupted database you can recover what I would argue is 99% of the configuration (except of a couple of settings under Maintenance).
 
 - map the `/config/app.conf` file as described in the [Setup documentation](https://github.com/jokob-sk/NetAlertX/blob/main/dockerfiles/README.md#docker-paths).
 - rename the `devices_<timestamp>.csv` to `devices.csv` and place it in the `/config` folder
 - Restore the `devices.csv` backup via the [Maintenance section](https://github.com/jokob-sk/NetAlertX/blob/main/Docs/DEVICES_BULK_EDITING.md)
-
-

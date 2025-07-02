@@ -38,9 +38,9 @@ We seem to get about 200 +/- mbps (2022).
 
 In the network we have the following vendors managed gear:
 
-- [Omada](Omada.md)
-- [UniFi](Unifi.md)
-
+- [Omada](Omada/index.md)
+- [OpenWrt](OpenWrt/index.md)
+- [UniFi](Unifi/index.md)
 along with some older and un-managed gear.
 
 ## Protocols
@@ -52,7 +52,7 @@ We have a lot of different protocols in the network:
 - [LoRa]()
 - [RF]() various rf protocols
 - [Zigbee]()
-- [Zwave]()
+- [Z-Wave]()
 
 ### IP Protocol
 
@@ -68,8 +68,8 @@ WiFi
 - [DNS Zones](DNS_Zones.md)
 - [Firewalls](Firewalls.md)
 - [Internet](Internet.md)
-- IPv6-Addressing(./IPv6Addressing.md)
-- [MACs](Macs.md)
+- [IPv6-Addressing](./IPv6Addressing.md)
+- [MAC Addressess](MacAddresses.md)
 - [Monitoring](Monitoring.md)
 - [Networks](Networks.md)
 - [Out of Band](Ipmi.md)

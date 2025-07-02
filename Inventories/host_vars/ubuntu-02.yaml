@@ -15,6 +15,10 @@ install_roles:
   docker:
     - run-homeassistant.sh
     - run-mqtt.sh
-    - run-traefik.sh
+    #   - run-traefik.sh
+  snmp:
+    location: Somewhere
+    community: pinkpoppy
+
 
 ### END DBK

@@ -23,9 +23,9 @@ In order to interface with it, a separate client is needed.
 
 ## Music Player Daemon (MPD)
 
-The Music Player Daemon (MPD) access the Misic Storage and plays the Music.
-This means that the MPD must run on a cevice that is electrically attached to the audio playback system.
-Currently this playback system is an Onkyo Reciever ti the LivingRoom Entertainment cabinet.
+The Music Player Daemon (MPD) access the Music Storage and plays the Music.
+This means that the MPD must run on a device that is electrically attached to the audio playback system.
+Currently this playback system is an Onkyo Receiver in the LivingRoom Entertainment cabinet.
 
 Also, the computer running the MPD is pi-07.
 

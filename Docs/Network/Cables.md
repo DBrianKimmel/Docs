@@ -1,6 +1,8 @@
 # Cables
 
-01-24 Patch Panel on Garage Rack
+This documents the Ethernet Patch Cables.
+
+01-24 Patch Panel on Garage Rack#3
 
 25
 26

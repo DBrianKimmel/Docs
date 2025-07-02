@@ -1,7 +1,0 @@
-{
-    "C_Cpp.intelliSenseEngine": "default",
-    "idf.espIdfPath": "/NAS/Projects/Master-Project/Toolkits/IDF/v5.4/esp-idf",
-    "idf.toolsPath": "/home/briank/.espressif",
-    "idf.pythonInstallPath": "/usr/bin/python3",
-    "idf.port": "/dev/ttyACM0"
-}

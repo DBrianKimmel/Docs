@@ -1,5 +1,5 @@
 # Name:     host_vars  deb-01.yaml
-# Updated:  2025-01-18
+# Updated:  2025-06-16
 ---
 
 install_roles:
@@ -7,6 +7,7 @@ install_roles:
   - NetBackup
   - Projects
   docker:
+    - certificates
     - reverse_proxy
   snmp:
     location: VM in proxy-02
@@ -16,6 +17,8 @@ install_roles:
     - ssh: true
     - subnet_router: true
     - tags: server
+  zabbix:
+    agent2:
 
 wireguard_config:
   role: secondary  # secondary, none

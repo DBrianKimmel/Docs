@@ -53,6 +53,7 @@ wireguard_config:
   network: 10.12.14.22/24
 
 install_roles:
+  docker:
   snmp:
     location: Garage, Irrigation Panel
     community: pinkpoppy

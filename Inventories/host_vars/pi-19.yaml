@@ -5,4 +5,9 @@
 # memory         0MiB System memory
 ---
 
+install_roles:
+  snmp:
+    location: Somewhere
+    community: pinkpoppy
+
 ### END DBK

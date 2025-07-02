@@ -6,5 +6,9 @@ install_roles:
   docker:
     - run-cameras.sh
     - run-homepage.sh
+  snmp:
+    location: Somewhere
+    community: pinkpoppy
+
 
 ### END DBK

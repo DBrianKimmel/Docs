@@ -21,4 +21,9 @@ extra_packages:
 # features:
 #   - waveshare_poe_hat
 
+install_roles:
+  snmp:
+    location: Somewhere
+    community: pinkpoppy
+
 ### END DBK

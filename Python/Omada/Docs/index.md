@@ -2,6 +2,8 @@
 
 [Back](index.md)
 
+This project is a submodule of the python project
+
 This project is starting to allow me to automate omada configs.
 
 I can keep a database of host names and IPs and insert them into an omada site without having to enter them one by one manually.

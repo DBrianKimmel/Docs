@@ -4,20 +4,21 @@
 # pi-16-pp
 #     description: Computer
 #     product: Raspberry Pi 4 Model B Rev 1.4
+#     OS:  Ubuntu
 #     serial: 10000000c38067ba
 #     width: 64 bits
 #     capabilities: smp cp15_barrier setend swp tagged_addr_disabled
-    # *-memory
-    #       description: System memory
-    #       size: 7809MiB
-    # *-disk
-    #       description: SCSI Disk
-    #       product: Tech
-    #       vendor: JMicron
-    #       logical name: /dev/sda
-    #       size: 238GiB (256GB)
-    #       capabilities: gpt-1.00 partitioned partitioned:gpt
-    #       configuration: ansiversion=6 guid=122de396-12a0-4f88-8268-35e5d34198ae logicalsectorsize=512 sectorsize=4096
+#     *-memory
+#           description: System memory
+#           size: 7809MiB
+#     *-disk
+#           description: SCSI Disk
+#           product: Tech
+#           vendor: JMicron
+#           logical name: /dev/sda
+#           size: 238GiB (256GB)
+#           capabilities: gpt-1.00 partitioned partitioned:gpt
+#           configuration: ansiversion=6 guid=122de396-12a0-4f88-8268-35e5d34198ae logicalsectorsize=512 sectorsize=4096
 #            *-volume:0
 #                 description: data partition
 #                 physical id: 1
@@ -60,5 +61,7 @@ install_roles:
   snmp:
     location: Office, Desktop
     community: pinkpoppy
+  docker:
+    #
 
 ### END DBK

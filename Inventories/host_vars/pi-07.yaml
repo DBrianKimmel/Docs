@@ -1,13 +1,23 @@
-# Name:     pi-09.yaml
-# Updated:  2025-03-08
+# Name:     pi-07.yaml
+# Updated:  2025-05-07
 
-# system         Raspberry Pi 3 Model B Rev 1.2
-# memory         921MiB System memory
+# description: ARMv7 Processor rev 4 (v7l)
+# product: Raspberry Pi 3 Model B Rev 1.2
+# serial: 00000000cb3902e9
+# width: 32 bits
+# capabilities: smp
+# Audio output port is connected to the Onkyo receiver xxx jack
 ---
 
 install_roles:
+  docker:
+  music:
+    role: mpd
+    mpd_output: alsa
   snmp:
     location: L/R Entertainment cupboard
     community: pinkpoppy
+  vnc:
+    tigervnc:
 
 ### END DBK

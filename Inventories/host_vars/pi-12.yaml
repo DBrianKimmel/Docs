@@ -3,6 +3,7 @@
 
 # system        Raspberry Pi 4 Model B Rev 1.2
 # Memory        1799MiB System memory
+# OS            Raspbian 12
 ---
 
 has_Waveshare_PoE_HAT_B: true
@@ -20,5 +21,7 @@ install_roles:
   snmp:
     location: Office desk
     community: pinkpoppy
+  docker:
+    # simple:
 
 ### END DBK

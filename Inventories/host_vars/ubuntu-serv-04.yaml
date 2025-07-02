@@ -2,4 +2,9 @@
 # Updated:  2024-04-05
 ---
 
+install_roles:
+  snmp:
+    location: Somewhere
+    community: pinkpoppy
+
 ### END DBK

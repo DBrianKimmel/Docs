@@ -1,5 +1,5 @@
 # Name:     host_vars  aaa-sample.yaml
-# Updated:  2025-01-12
+# Updated:  2025-05-07
 
 # Type          Computer or VM
 # System        Raspberry Pi 3 Model B Rev 1.2
@@ -44,7 +44,9 @@ install_roles:
     espressif:  # Espressif IDF - options will follow this entry
       idf:
       toolchain:
-    wireshark:
+  music:
+    role: mpd, mpc
+    mpd_output: alsa,alsa_pulse,
   network:
     management: netplan     # dhcpcd, NetworkManager, networkd, netplan
     resolver: systemd       # systemd, resolvconf, avahi, tailscale, file
@@ -61,6 +63,8 @@ install_roles:
     - tags: server
   vnc:
     tigervnc:
+  zabbix:
+    agent2:  # server, agent, agent2
 
 install_network_interface: false
 

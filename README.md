@@ -2,6 +2,8 @@
 
 This is the top level of all my projects.
 
+[Documentation](Docs/index.md)
+
 ## Structure
 
 TopLevel
@@ -29,7 +31,6 @@ TopLevel
 │   ├── Homelab
 │   └── setup-homelab.sh
 ├── Docs
-│   ├── Certificates
 │   ├── Computers-Networking
 │   ├── Debian.md
 │   ├── Development

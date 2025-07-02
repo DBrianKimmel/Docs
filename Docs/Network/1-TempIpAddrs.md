@@ -15,28 +15,28 @@
 
 ## 10.87.0.0/20  0.0 - 15.z                 = 4096 addresses
 
-## 10.87.0.xxx/21  .0.z - .7.z              = 2048 addresses
+## 10.87.0.0/21  .0.z - .7.z              = 2048 addresses
 
-### 10.87.0.xxx/22  .0.z - .3.z             = 1024 addresses
+### 10.87.0.0/22  .0.z - .3.z             = 1024 addresses
 
-#### 10.87.0.xxx/23  .0.z - .1.z            = 512 addresses
+#### 10.87.0.0/23  .0.z - .1.z            = 512 addresses
 
-##### 10.87.0.xxx/24 (Network equipment)    = 256 addresses
+##### 10.87.0.0/24 (Network equipment)    = 256 addresses
 
     .0.10 - .0.29  Switches
-.11     tpl-sw-11       60:A4:B7:CF:E3:28
-.12     tpl-sw-12       B0:A7:B9:A6:22:AA
-.13     tpl-sw-13       60:A4:B7:CF:E6:85
-.14     tpl-sw-14       34:60:F9:EE:3A:69
-.15     tpl-sw-15       34:60:F9:C0:EA:B7
-.16     tpl-sw-16       34:60:F9:EF:C6:26
-.17     tpl-sw-17       14:EB:B6:CE:DD:CF
-.18     tpl-sw-18       E4:FA:C4:8A:6D:5C
+.11     tpl-sw-11       60:A4:B7:CF:E3:28   Garage Irrigation
+.12     tpl-sw-12       B0:A7:B9:A6:22:AA   Office Spare
+.13     tpl-sw-13       60:A4:B7:CF:E6:85   Coat Closet Foyer
+.14     tpl-sw-14       34:60:F9:EE:3A:69   Brian's Deskside
+.15     tpl-sw-15       34:60:F9:C0:EA:B7   Garage Benchtop
+.16     tpl-sw-16       34:60:F9:EF:C6:26   Office Closet
+.17     tpl-sw-17       14:EB:B6:CE:DD:CF   Garage Rack
+.18     tpl-sw-18       E4:FA:C4:8A:6D:5C   Office Desktop
 
     .0.30 - .0.39  Access Points
-.31     tpl-ap-11       54:AF:97:C2:59:82
-.32     tpl-ap-12       54:AF:97:C2:6D:E2
-.33     tpl-ap-13       9C:A2:F4:76:4F:D2
+.31     tpl-ap-11       54:AF:97:C2:59:82   Foyer
+.32     tpl-ap-12       54:AF:97:C2:6D:E2   Garage
+.33     tpl-ap-13       9C:A2:F4:76:4F:D2   Lanai
 
     .0.40 - .0.40  Other
 
@@ -97,6 +97,7 @@
 .71     Deb-01          02:00:00:01:09:01
 .72     Deb-02          02:00:00:01:09:02
 .73     Deb-03          02:00:00:01:09:03
+.74     Deb-04          02:00:00:01:09:04
 .77     devel-01        02:00:00:01:09:07
 .78     devel-11        02:00:00:01:09:08
 
@@ -112,8 +113,8 @@
 .95     Printer-01      28:56:5A:80:4C:F2   HP Laserjet
 .96     Printer-02      5C:60:BA:09:DA:F6   Inkjet
 
-    .1.100 - .1.199    DHCP
-.101    Hub-Insteon     00:0E:F3:3B:73:EA   PiH     Insteon Hub
+    .1.100 - .1.199         DHCP
+.101    hub-insteon-01  00:0E:F3:3B:73:EA   PiH     Insteon Hub
 .102    Onkyo-01        00:09:B0:DD:21:73   PiH     Onkyo Corporation
 .103    Shelly-01       8C:AA:B5:6D:E2:49   (Unknown) Foyer light
 .104    HubSmartThings  28:6D:97:A3:3A:54   SAMJIN Co., Ltd. (Samsung hub)
@@ -133,11 +134,9 @@
 .102    Cloudkey-01     74:83:c2:1d:26:01   7.140   Ubiquiti Networks Inc.
 .104    Amazon          18:74:2E:E2:84:7A
 .106    Amazon          44:00:49:A4:7B:07   Amazon Technologies Inc.
-.111    Firestick       AC:63:BE:F2:C2:56   40.42   Lanai TV
 .125    sdr-01          00:E0:4C:69:26:B4   REALTEK SEMICONDUCTOR CORP.
 .126    GDO-01          2C:D2:6B:49:69:E9   7.139   Chamberlain Garage Door Opener
 .127    Amazon-11       4C:EF:C0:85:92:FE   3.188  Amazon Technologies Inc.
-.132    Amazon-12       38:F7:3D:C8:A2:E3   7.135   Amazon Technologies Inc.
 .133    HubAccurite-01  24:C8:6E:0B:4C:44   Chaney Instrument Co.
 .134    pi-12-e         DC:A6:32:AE:2B:AE
 .137    pi-03-e         B8:27:EB:A0:03:CF
@@ -189,21 +188,30 @@
     .2.60 - 2.79  suse-xx
 .61     Suse-01         02:00:00:01:21:01
 
+    .2.128 - .2.143     Deb-xx (ens19) /28
+.129    Deb-01-b        02:00:00:01:0A:01
+.130    Deb-02-b        02:00:00:01:0A:02
+.133    Deb-05-b        02:00:00:01:0A:05
+
+    .2.144 - .2.159     Deb-xx (ens20)
+
+    .2.160 - .2.175     Deb-xx (ens21)
+
 ##### 10.87.3.xxx/24 (Other Sensors/Equipment)
 
     .3.0 - .3.31/27  A/V equipment
 .10     Tv-01           9C:8C:6E:14:D3:7B   L/R Samsung Electronics Co.,Ltd
-.11  6  Firestick       88:71:E5:6B:DA:00   Serial: G070L80663641VH3    Primary Bedroom
-.12 10  Firestick       58:A8:E8:6b:DC:15   Serial: G4N2JM0243840PCQ    L/R-C
+.11     Firestick-11    88:71:E5:6B:DA:00   Serial: G070L80663641VH3    Primary Bedroom
+.12     Firestick-12    58:A8:E8:6b:DC:15   Serial: G4N2JM0243840PCQ    L/R-C
+.13     Firestick-13    AC:63:BE:F2:C2:56   Serial: G070L80870170MHH    Lanai TV
+.14     Firestick-14    38:F7:3D:C8:A2:E3   Serial: G070L81473670R0U    Middle Guest Bedroom
 .xx  1  Firestick       10:AE:60:15:C5:0F   Serial: 7094191653071FED    CT Lower room
 .xx  2  Firestick       38:F7:3D:70:C4:9C   Serial: G070L81473660T7C    PP Guest-1
-.xx  3  Firestick       38:F7:3D:C8:A2:E3   Serial: G070L81473670R0U    gbr2
-.xx  4  Firestick       AC:63:BE:F2:C2:56   Serial: G070L80870170MHH    Lanai TV
 .xx  5  Firestick       4C:EF:C0:85:92:FE   Serial: G070NR13750713KK    Living Room
 .xx  7  FireTv          B8:3D:4E:7B:73:17   Serial: G0V0Q3007167000S    Front Guest Bedroom
 .xx  8  Firestick       FC:D7:49:3E:CF:4D   Serial: G071R2093072004S    Marcia's
 .xx  9  Firestick       0C:DC:91:EB:EF:BB   Serial: G4N2JM0141671J9F    xx Front
-.xx     Fire-91         xx                  SerialL ee                  Garage box
+.xx     Firestick-91    xx                  Serial: ee                  Travel Box
 
     .3.32 - .3.63/27  Alexa Echo Dots
 .33     Dot-01          18:74:2E:E2:84:7A   Serial: G090LF10728727VL    PP Office
@@ -214,6 +222,7 @@
 .38     Dot-06          20:BE:B8:E5:53:EA   Serial: G8G22H0843720C1G    06 Office
 .39     Dot-07          80:FC:0D:45:75:A0   Serial: G090LF11809505KL    07 Garage
 .yy     Echo  Offline   50:F5:DA:3B:8A:81   Serial: G090L9096456100V    PP LR
+.41     Show-1          20:BE:B8:74:E9:46   Serial: G6G2R4135065002D    Kitchen/Office
 
     .3.64 - .3.95/27  Services (load Balanced)
 .65
@@ -244,8 +253,6 @@
 .192
 .193    Pi-12-e         dc:a6:32:ae:2b:ae   Raspberry Pi Trading Ltd
 .194                    18:74:2e:e2:84:7a   Amazon Technologies Inc.
-.196                    ac:63:be:f2:c2:56   Amazon Technologies Inc.
-.198    Amazon-12       38:f7:3d:c8:a2:e3   7.135   Amazon Technologies Inc.
 .199    EchoBall-01     80:0c:f9:cb:b6:b6   7.133   (Unknown)
 .200    Pi-03-e         b8:27:eb:a0:03:cf   Raspberry Pi Foundation
 .201
@@ -268,17 +275,18 @@
 
    .4.48 - .4.63  xxx equipment
 
-   .4.64 - .4.79  xxx equipment
+   .4.64 - .4.127  Outlets equipment
 .65     Kasa-03         00:31:92:D9:47:68   Brian's Couch (Unknown)
 
-   .4.80 - .4.95  xxx equipment
+   .4.128 - .4.191  Light Switch equipment
+4.129   fan-129         BC:07:1D:09:40:58   Lanai Bathroom Fan Switch   Tapo S505
+4.130   sl1             A8:42:A1:0F:56:56   Shed Light                  Tapo HS200
+4.131   lbr-01          F0:09:0D:FE:BD:AF   Lanai Bathroom Light        Tapo TS25
+4.132   xxx             BC:07:1D:09:44:0E   Main Bathroom Fan Switch    Tapo S505
+4.133   xxx             F0:09:0D:FE:D9:16                               Tapo TS25
+4.134   xxx             F0:09:0D:FE:BC:09                               Tapo TS25
+4.135   xxx             F0:09:0D:FE:C7:88   Patio Lights                Tapo TS25
 
-   .4.96 - .4.111  xxx equipment
-   .4.112 - .4.127  xxx equipment
-   .4.128 - .4.143  xxx equipment
-   .4.144 - .4.159  xxx equipment
-   .4.160 - .4.175  xxx equipment
-   .4.176 - .4.191  xxx equipment
    .4.192 - .4.207  xxx equipment
    .4.208 - .4.223  xxx equipment
    .4.224 - .4.239  xxx equipment
@@ -292,6 +300,12 @@
 
 ##### 10.87.7.xxx/24
 
+   .7.0 - .7.127    VIP Addresses
+.1      dns-v           DNS vip
+.12     mqtt-v          Mqtt Broker vip
+.13     dash-v          Dashboard
+
+   .7.128 - .7.254  DHCP for new devices
 .128                    80:0c:f9:cb:b6:b6   Amazon Technologies Inc.
 .129
 .130                    96:82:35:16:1C:B5
@@ -299,18 +313,16 @@
 .131                    fc:d7:49:3e:cf:4d   (Unknown)
 .131                    b8:2c:a0:a0:7d:36   Resideo
 .132    GDO-01          2c:d2:6b:49:69:e9   FN-LINK TECHNOLOGY LIMITED
-.133
+.133    sp-41           60:83:E7:05:8E:9B   Tapo Smart Plug P125M #41
 .134                    40:b4:cd:86:cb:0d   Amazon Technologies Inc.
-.135    Cloudkey-01     74:83:c2:1d:26:01   Ubiquiti Networks Inc.
 .136                    44:00:49:a4:7b:07   Amazon Technologies Inc.
-.137    Amazon-12       38:f7:3d:c8:a2:e3   Amazon Technologies Inc.
-.138                    ac:63:be:f2:c2:56   Amazon Technologies Inc.
+.139    lbr-fan-1       bc:07:1d:09:40:58   (Unknown) Lanai Bathroom Fan switch
 .142                    E2:FA:E9:23:3A:C9   (Unknown: locally administered)
 .143                    20:be:b8:e5:53:ea   (Unknown)
 .144
 .145
 10.87.7.131     0c:dc:91:eb:ef:bb       (Unknown)
-10.87.7.138     ac:63:be:f2:c2:56       Amazon Technologies Inc.
+10.87.7.139     bc:07:1d:09:40:58       (Unknown) Lanai Bathroom Fan switch
 10.87.7.140     84:a9:3e:5a:0d:bf       Hewlett Packard
 10.87.7.142     dc:a6:32:ae:2b:ae       Raspberry Pi Trading Ltd
 10.87.7.140     80:1f:02:d3:96:0e       Edimax Technology Co. Ltd. (DUP: 2)
@@ -554,9 +566,7 @@
     .40.10 - .40.29  misc
 .11     Rain Bird       4C:A1:61:00:30:E5   1.105
 .15     Shelly-01       8C:AA:B5:6D:E2:49   1.110
-.16     hub-insteon-01  00:0E:F3:3B:73:EA   Insteon Hub
 .xx18   HubSmartThings  28:6D:97:A3:3A:54   SAMJIN Co., Ltd. (Samsung hub)
-.xx20   HubPhilips-01   00:17:88:68:68:8F   Philips Lighting BV
 
     .40.30 - .40.39  Echos
 .30     Amazon          44:00:49:a4:7b:07   Serial: G090LF11833406T5    3.183  Principal Bed Room
@@ -567,7 +577,6 @@
     .40.40 - .40.49  Firestick
 .40     Firestick       4C:EF:C0:85:92:FE   Serial: G070NR13750713KK    Living Room
 .41     Firestick       88:71:E5:6B:DA:00   Serial: G070L80663641VH3    Principal Bedroom
-.42     Firestick       AC:63:BE:F2:C2:56   Serial: G070L80870170MHH    Lanai TV
 .43     Firestick       B8:3D:4E:7B:73:17   Serial: G0V0Q3007167000S    Guest Bedroom
 .44     Firestick                           Serial:                     Pam Bedroom
 .xx     Amazon          44:00:49:a4:7b:07   1.118   Amazon Technologies Inc.

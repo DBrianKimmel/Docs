@@ -1,9 +1,0 @@
-menu "MZ-2 Bluetooth Configuration"
-
-    config BLUETOOTH_PARAM
-        string "Bluetooth Parameter"
-        default "abc"
-        help
-            Bluetooth parameter - unused
-
-endmenu

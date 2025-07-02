@@ -7,6 +7,10 @@ install_roles:
     - NetBackup
     - Projects
   nodered:
+  snmp:
+    location: Somewhere
+    community: pinkpoppy
+
 
 wireguard_config:
   role: secondary  # secondary, none

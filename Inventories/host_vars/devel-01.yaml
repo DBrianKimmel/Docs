@@ -13,9 +13,9 @@ configure_networking:
 
 install_roles:
   automount:
-    NetBackup:
-    Projects:
-    Vcs:
+    - NetBackup
+    - Projects
+    - Vcs
   developer:
     ansible:
     code:

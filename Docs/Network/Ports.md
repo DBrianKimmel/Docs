@@ -15,7 +15,7 @@ Native Ports
 * 1884  Mqtt
 * 5000  Local Docker Registry
 * 5432  PostgreSql
-* 8091  Z-wave
+* 8091  Z-Wave
 * 8123  Home Assistant
 * 9000  Portainer
 * 9001  Portainer Agent
@@ -78,8 +78,7 @@ HTTP
 
 * 12100     Portainer
 
-* 12120     Cameras
-* 12121     Frigate
+* 12120     Cameras (Frigate)
 
 * 12140     Cameras
 

@@ -11,4 +11,9 @@ run_services:
   - vnc
   - ssh
 
+install_roles:
+  snmp:
+    location: Somewhere
+    community: pinkpoppy
+
 ### END DBK

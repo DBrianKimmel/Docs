@@ -41,7 +41,7 @@ extra_packages:
 
 install_roles:
   docker:
-    octoprint:
+    - octoprint
   snmp:
     location: Behind 3-d printer
     community: pinkpoppy

@@ -17,5 +17,8 @@ extra_packages:
   - lshw
 
 install_roles:
+  snmp:
+    location: Somewhere
+    community: pinkpoppy
 
 ### END DBK

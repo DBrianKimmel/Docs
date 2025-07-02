@@ -1,0 +1,17 @@
+# Name:     suse-01.yaml
+# Updated:  2025-06-22
+---
+
+# configure_networking:
+#   management: dhcpcd
+#  # resolver: systemd #  systemd, resolvconf, tailscale, file
+
+# extra_packages:
+#   - lshw
+
+install_roles:
+  snmp:
+    location: VM-251 on Proxy-02
+    community: pinkpoppy
+
+### END DBK

@@ -8,7 +8,6 @@ When debugging an issue always set the highest log level:
 
 `LOG_LEVEL='trace'`
 
-
 ## 2. Surfacing errors when container restarts 🔁
 
 Start the container via the **terminal** with a command similar to this one:

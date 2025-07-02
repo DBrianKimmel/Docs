@@ -18,11 +18,34 @@ IPv6 does not implement broadcast addressing.
 Broadcast's traditional role is subsumed by multicast addressing to the all-nodes link-local multicast group ff02::1.
 However, the use of the all-nodes group is not recommended, and most IPv6 protocols use protocol-specific link-local multicast groups to avoid disturbing every interface on a given network.
 
-##
+## Hurricane Tunnels for IPv6
 
-Unique local addresses are addresses analogous to IPv4 private network addresses.
+[Hurricane](https://tunnelbroker.net)
+Use Miami, Fl  209.51.161.58
+
+* Be sure omada controller allows "ping from wan" by unchecking the box.
+* Create Tunnel.
+* Log out and then log back in to see the newly created tunnel.
+
+Tunnel ID: 978617
+Creation Date:Jun 15, 2025
+Description:
+IPv6 Tunnel Endpoints
+Server IPv4 Address:    209.51.161.58
+Server IPv6 Address:    2001:470:4:1c7::1/64
+Client IPv4 Address:    35.136.99.45
+Client IPv6 Address:    2001:470:4:1c7::2/64
+Routed IPv6 Prefixes
+Routed /64:             2001:470:5:1c7::/64
+Routed /48:             2001:470:db58::/48
+DNS Resolvers
+Anycast IPv6 Caching Nameserver:    2001:470:20::2
+Anycast IPv4 Caching Nameserver:    74.82.42.42
+DNS over HTTPS / DNS over TLS:      ordns.he.net
 
 ### Unique local address format
+
+Unique local addresses are addresses analogous to IPv4 private network addresses.
 
 |bits |7|1|40|16|64|
 |---- |----- |-|------|--------|:----|

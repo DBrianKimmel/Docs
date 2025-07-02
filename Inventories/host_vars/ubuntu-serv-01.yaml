@@ -4,5 +4,9 @@
 
 install_roles:
   docker:
+  snmp:
+    location: Somewhere
+    community: pinkpoppy
+
 
 ### END DBK
