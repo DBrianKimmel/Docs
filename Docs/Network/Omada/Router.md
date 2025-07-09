@@ -15,5 +15,4 @@ The gateway connects to the Hurricane Electric (HE) IPv6 Tunnel.
 
 ## References
 
-* [1](https://community.tp-link.com/en/business/forum/topic/805824) Guide [ADVANCED] - Multi-Switch routing & Split DHCP for each VLAN
-  
+* [1](https://community.tp-link.com/en/business/forum/topic/805824) Guide \[ADVANCED\] - Multi-Switch routing & Split DHCP for each VLAN

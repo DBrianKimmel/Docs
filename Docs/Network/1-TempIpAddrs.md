@@ -23,6 +23,9 @@
 
 ##### 10.87.0.0/24 (Network equipment)    = 256 addresses
 
+    .0.1 - .0.9     router
+.0      rtr-04          xx.xx.xx.xx.xx.xx   ER707-M2 router
+
     .0.10 - .0.29  Switches
 .11     tpl-sw-11       60:A4:B7:CF:E3:28   Garage Irrigation
 .12     tpl-sw-12       B0:A7:B9:A6:22:AA   Office Spare
@@ -39,6 +42,8 @@
 .33     tpl-ap-13       9C:A2:F4:76:4F:D2   Lanai
 
     .0.40 - .0.40  Other
+.41     cloudkey-01     74:83:c2:1d:26:01   Ubiquiti Networks Inc.
+
 
     .0.50 - .0.69  Cell Phones
 .50     Cell-01         9C:2E:7A:EC:CB:54   Brian's Cell (Unknown)
@@ -47,7 +52,6 @@
 
 .52     x               40:1A:58:15:89:1E   Marcia's Laptop
 
-    .0.70 - .0.254  Unassigned
 
 ##### 10.87.1.xxx/24 (Servers, Computers)
 
@@ -175,7 +179,7 @@
 .48     Pi-08-W         B8:27:EB:EA:F1:C2
 .49     Pi-09-W         DC:A6:32:37:33:BC
 .50     Pi-10-W         B8:27:EB:B3:46:6A
-#.51     Pi-11-W         B8:27:EB:E0:A4:57
+.51     Pi-11-W         B8:27:EB:E0:A4:57
 .52     Pi-12-W         DC:A6:32:AE:2B:AE
 .53     Pi-13-W         B8:27:EB:19:A3:31
 .54     Pi-14-W
@@ -300,7 +304,7 @@
 
 ##### 10.87.7.xxx/24
 
-   .7.0 - .7.127    VIP Addresses
+   .7.0 - .7.127    un Addresses
 .1      dns-v           DNS vip
 .12     mqtt-v          Mqtt Broker vip
 .13     dash-v          Dashboard
@@ -321,13 +325,13 @@
 .143                    20:be:b8:e5:53:ea   (Unknown)
 .144
 .145
-10.87.7.131     0c:dc:91:eb:ef:bb       (Unknown)
-10.87.7.139     bc:07:1d:09:40:58       (Unknown) Lanai Bathroom Fan switch
-10.87.7.140     84:a9:3e:5a:0d:bf       Hewlett Packard
-10.87.7.142     dc:a6:32:ae:2b:ae       Raspberry Pi Trading Ltd
-10.87.7.140     80:1f:02:d3:96:0e       Edimax Technology Co. Ltd. (DUP: 2)
-10.87.7.133     2c:d2:6b:49:69:e9       FN-LINK TECHNOLOGY LIMITED
-10.87.7.145     f8:77:b8:48:47:06       Samsung Electronics Co.,Ltd
+10.87.7.131     0C:DC:91:EB:EF:BB       (Unknown)
+10.87.7.139     BC:07:1D:09:40:58       (Unknown) Lanai Bathroom Fan switch
+10.87.7.140     84:A9:3E:5A:0D:BF       Hewlett Packard
+10.87.7.142     DC:A6:32:AE:2B:AE       Raspberry Pi Trading Ltd
+10.87.7.140     80:1F:02:D3:96:0E       Edimax Technology Co. Ltd. (DUP: 2)
+10.87.7.133     2C:D2:6B:49:69:E9       FN-LINK TECHNOLOGY LIMITED
+10.87.7.145     F8:77:B8:48:47:06       Samsung Electronics Co.,Ltd
 
 ## 10.87.8.xxx/21  .8.z - 15.z
 
@@ -339,6 +343,18 @@
 
 .1      router?
 .2      xxx
+
+#### 10.87.9.xxx/24     Camera VLAN interface
+
+.1      router
+.17     ubuntu-06-b     02:00:00:01:06:06       Frigate
+.81     Camera-01       EC:71:DB:33:A8:51
+.82     Camera-02       EC:71:DB:20:40:E0
+.83     Camera-03       EC:71:DB:9B:02:6E
+.84     Camera-04       EC:71:DB:20:4D:B0
+.85     Camera-05       EC:71:DB:0C:7E:E1
+.86     Camera-06       EC:71:DB:EC:C6:56
+.101    Doorbell-01     EC:71:DB:11:2B:B1
 
 ##### 10.87.10.xxx/24 - Management VLan (10)
 

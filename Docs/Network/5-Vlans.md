@@ -156,19 +156,6 @@ A very real usage of this: I have 2 VLAN-aware switches in my network: a Mikroti
 This allows me to use extend my network and have the extra 10G SFP+ ports on the second switch,
  while still keeping the same network segmentation.
 
-## Design
-
-The pinkpoppy network is broken down into the following vlans.
-
-*       used                10.87.0.0/19  = 32 /24s
-* 1     Admin               10.87.0.0/21        Default vlan
-* 8     Guest               10.87.8.0/24
-* 9     Cameras             10.87.9.0/24
-* 10    Management          10.87.10.0/24
-* 11    Secure (Trusted)    10.87.11.0/24       Secure Internal servers, workstations, laptops
-* 12
-* 13    IOT                 10.87.13.0/24       IOT - Internet only
-
 ### Base router config
 
 This will set up the router and the default vlan (1).

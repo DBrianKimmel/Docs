@@ -1,5 +1,5 @@
 # Name:     host_vars  deb-01.yaml
-# Updated:  2025-06-16
+# Updated:  2025-07-03
 ---
 
 install_roles:
@@ -7,8 +7,12 @@ install_roles:
   - NetBackup
   - Projects
   docker:
-    - certificates
-    - reverse_proxy
+    # - certificates
+    # - reverse_proxy
+    - zabbix_server
+    - zabbix_web
+    - zabbix_adminer
+    - postgres_16
   snmp:
     location: VM in proxy-02
     community: pinkpoppy

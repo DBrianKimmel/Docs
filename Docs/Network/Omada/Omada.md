@@ -36,7 +36,7 @@ The next iteration wil be in a container running on a virtual server.
 This provides access to and control of the TP-Link (Omada) network equipment.
 
 * Label:                Controller-02
-* Model:                OC-200
+* Model:                OC-200 2.0
 * MAC:                  54:AF:97:0B:FD:F1
 
 * Port-01:              Switch-17 Port-03
@@ -57,6 +57,17 @@ Its LAN port is connected to the main internal lan network.
 * Port-3
 * Port-4
 * Port-5:     LAN       Switch-17  Port-2
+
+* Label:                Router-04
+* Model:                ER-707-M2
+* MAC:                  A8:29:48:24:B7:5B
+* Port-1:
+* Port-2:
+* Port-3:               Sw-16  Port-18
+* Port-4:
+* Port-5:
+* Port-6:
+* Port-7:
 
 ## Access Points
 

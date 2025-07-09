@@ -38,9 +38,11 @@ We seem to get about 200 +/- mbps (2022).
 
 In the network we have the following vendors managed gear:
 
-- [Omada](Omada/index.md)
-- [OpenWrt](OpenWrt/index.md)
-- [UniFi](Unifi/index.md)
+- [Omada](Omada/index.md) Present
+
+- [OpenWrt](OpenWrt/index.md) Possibly future
+- [UniFi](Unifi/index.md) Past
+
 along with some older and un-managed gear.
 
 ## Protocols
@@ -53,6 +55,7 @@ We have a lot of different protocols in the network:
 - [RF]() various rf protocols
 - [Zigbee]()
 - [Z-Wave]()
+- [Thread]()
 
 ### IP Protocol
 
