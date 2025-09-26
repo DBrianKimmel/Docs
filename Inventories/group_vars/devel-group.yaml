@@ -1,15 +1,10 @@
-# Name:     host_vars  devel-01.yaml
-# Updated:  2025-02-11
-
-# Type          VM Virtual Machine
-# System        Running on Proxy-02
-# Cores         8
-# Memory        32 Gb
+# Name:     host_vars  devel-group.yaml
+# Updated:  2025-08-28
 ---
 
 configure_networking:
-  management: netplan
-  resolver: systemd #  systemd, resolvconf, tailscale, file
+  management: systemd-networkd
+  resolver: systemd-resolvd
 
 install_roles:
   automount:
@@ -22,18 +17,13 @@ install_roles:
     espressif:
       idf:
   snmp:
-    location: VM in proxy-02
+    location: VMs
     community: pinkpoppy
   tailscale:
     - keys_expire: false
     - ssh: true
-    - subnet_router: true
+    - subnet_router: false
     - tags: server
-
-wireguard_address: "10.12.14.131/24"
-wireguard_config:
-  role: primary  # secondary, none
-  network: 10.12.14.11/24
 
 extra_packages:
   - ansible

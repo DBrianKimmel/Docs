@@ -1,11 +1,13 @@
-# Name:     ubuntu-03.yaml
-# Updated:  2024-04-05
+# Name:     host_vars  ubuntu-03.yaml
+# Updated:  2025-08-29
 
 ---
 
+configure_networking:
+  management: netplan #  netplan, dhcpd, NetworkManager
+  resolver: systemd #  systemd, resolvconf, tailscale, file
+
 install_roles:
-  docker:
-    - run-nextcloud.sh
   snmp:
     location: Somewhere
     community: pinkpoppy

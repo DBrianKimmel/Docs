@@ -1,9 +1,13 @@
-# Name:     ubuntu-04.yaml
-# Updated:  2024-04-05
+# Name:     host_vars  ubuntu-04.yaml
+# Updated:  2025-08-13
 
 ---
 
-#install_roles:
+configure_networking:
+  management: netplan #  netplan, dhcpd, NetworkManager
+  resolver: systemd #  systemd, resolvconf, tailscale, file
+
+install_roles:
   snmp:
     location: Somewhere
     community: pinkpoppy

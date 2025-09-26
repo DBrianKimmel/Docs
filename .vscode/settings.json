@@ -26,6 +26,8 @@
         "mosquitto",
         "MQTT",
         "musicassistant",
+        "Netplan",
+        "networkd",
         "octoprint",
         "Omada",
         "Onkyo",

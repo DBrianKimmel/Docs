@@ -1,0 +1,17 @@
+# Name:     host_vars  deb-26.yaml
+# Updated:  2025-09-17
+---
+
+configure_networking:
+  management: netplan #  netplan, dhcpd, NetworkManager
+  resolver: systemd #  systemd, resolvconf, tailscale, file
+
+install_roles:
+  automount:
+    - NetBackup
+  docker:
+  snmp:
+    location: VM in proxy-02
+    community: pinkpoppy
+
+### END DBK

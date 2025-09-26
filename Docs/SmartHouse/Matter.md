@@ -229,14 +229,14 @@ Operation is possible in parallel from different systems, which is why Matter ca
 Good to know: Sharing only works with Matter end devices such as lamps, sockets, thermostats, shutter motors and so on.
 It is not possible to share Matter hubs that have control functions in the respective fabric.
 Apple’s HomePod, which also serves as a Controller, therefore cannot be used for music playback with Amazon Alexa for example.
-A Google speaker is not able to form multiroom groups with Echo models from the competitor.
+A Google speaker is not able to form multi-room groups with Echo models from the competitor.
 That’s another reason why it’s worth thinking about the primary smart home ecosystem in the household before installing any Matter devices.
 
-## Pink Poppy Setup
+## Pink Poppy Matter Enrollment procedure
 
 The ecosystems of choice are Amazon Alexa app, Home Assistant and Manufacturers app in that order.
 
-First, use the Omada controller to assign an IPv4 address if the device will use Wi-Fi or Ethernet to connect to the Matter controller.
+First, use the Omada controller DHCP reservation system to assign an IPv4 address if the device will use Wi-Fi or Ethernet to connect to the Matter controller.
 Next, use the Amazon Alexa app to commission the matter device.
 Third, use the xxx code to connect to home assistant,
 Finally, use the xxx code to connect to the manufacturers app.
@@ -254,8 +254,15 @@ If Home Assistant gets to the point where it could be the primary controller, co
 3. Select "Add Device"
 4. Scroll to the bottom of devices and select "Other".
 5. Select "Matter".
-6. answer the questions ans use the original QR code or Numeric entry.
+6. answer the questions and use the original QR code or Numeric entry.
 7. Add the device to the proper group (Location).
+
+Then it is necessary to get a new  code to use by the next app
+
+1. Select the device to use.
+2. Select Other Assistants and Apps
+3. Touch the + sign on Add Another
+4. Record the new 11 digit enrollment code to be used by the next app.
 
 ### Home Assistant Matter assignment
 
@@ -266,11 +273,18 @@ The second enrollment should probably be HomeAssistant.
 ### Tapo Matter Assignment
 
 * On cell phone bring up the Tapo app.
-* Upper right press plus (+) ans select add device.
+* Upper right press plus (+) and select add device.
 * Follow instructions to add the device
 * From the all devices screen find the device you want to  use and press the icon picture.
 * From the device screen press the nut icon at the upper right corner.
 * From the screen select the matter setup code and record the  setup code (11 digits)
+
+To unenroll a device
+
+1. Go to to the tapo app and then select favorites if not already selected
+2. Scroll down to find the device then select that device.
+3. On the screen for the device, select the hex at the top right of the screen.
+4. Scroll to the bottom and select Delete then delete again.  This may activate the device.
 
 ### Kasa Matter Assignment
 
@@ -283,6 +297,10 @@ The second enrollment should probably be HomeAssistant.
 * KS205     Matter, Switch, 1 Pole, Kasa
 * S505      Matter, Switch, 1 Pole, Tapo
 * KS230             Dimmer, 3 Way,  Kasa
+
+## Projects
+
+* [1](./MatterCodes.md#table)
 
 ## References
 

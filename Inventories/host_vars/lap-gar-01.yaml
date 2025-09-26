@@ -1,5 +1,5 @@
-# Name:     lap-gar-01.yaml
-# Updated:  2024-06-26
+# Name:     host_vars  lap-gar-01.yaml
+# Updated:  2025-08-13
 ---
 
 install_node_red: false
@@ -20,6 +20,10 @@ extra_packages:
 
 # features:
 #   - waveshare_poe_hat
+
+configure_networking:
+  management: netplan #  netplan, dhcpd, NetworkManager
+  resolver: systemd #  systemd, resolvconf, tailscale, file
 
 install_roles:
   snmp:

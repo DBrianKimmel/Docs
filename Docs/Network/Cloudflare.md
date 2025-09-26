@@ -8,7 +8,7 @@ Cloudflare is used to provide managed dns for the PinkPoppy.Net domain.
 
 Tunnels provide a method of remotely accessing the internal network.
 
-One tunnel running on deb-01.
+One tunnel running on deb-21.
 One tunnel running on Laptop-Zbook as mobile
 One tunnel running on linode
 One tunnel running on Alki as backup

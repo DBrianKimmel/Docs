@@ -24,5 +24,12 @@ Top level documentation.
     - [Network](./Network/index.md)
     - [Services](./Services/index.md)
     - [SmartHouse](./SmartHouse/index.md)
+    - [Storage](./Storage/index.md)
     - [TopLevel](TopLevel.md)
     - [VsCode](./VsCode.md) Visual Studio IDE
+
+Notes
+
+- [Homelab](https://www.virtualizationhowto.com/2025/09/the-first-services-i-always-spin-up-in-any-home-lab/?utm_source=substack&utm_medium=email)
+-  [split-horizon](https://www.virtualizationhowto.com/2024/11/split-horizon-dns-how-i-resolve-a-subset-of-dns-records-locally/)
+-  []()

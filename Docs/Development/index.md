@@ -4,7 +4,7 @@ This documents the development virtual machine that I have built and use.
 
 ## Creation
 
-The server devel-01 is built as a debian 12 based server running on proxy-02.
+The server devel-21 is built as a debian 12 based server running on proxy-02.
 
 ## Settings
 

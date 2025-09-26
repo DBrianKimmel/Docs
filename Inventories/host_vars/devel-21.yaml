@@ -1,0 +1,51 @@
+# Name:     host_vars  devel-21.yaml
+# Updated:  2025-09-23
+
+# Type          VM Virtual Machine
+# System        Running on Proxy-02
+# Cores         8
+# Memory        32 Gb
+---
+
+configure_networking:
+  management: netplan
+  resolver: systemd #  systemd, resolvconf, tailscale, file
+
+install_roles:
+  automount:
+    - NetBackup
+    - Projects
+    - Vcs
+  developer:
+    ansible:
+    code:
+    espressif:
+      idf:
+  snmp:
+    location: VM in proxy-02
+    community: pinkpoppy
+  tailscale:
+    - keys_expire: false
+    - ssh: true
+    - subnet_router: true
+    - tags: server
+
+wireguard_address: "10.12.14.131/24"
+wireguard_config:
+  role: primary  # secondary, none
+  network: 10.12.14.11/24
+
+extra_packages:
+  - ansible
+  - tree
+  - kde
+  - plasma
+  - sshpass
+  - tigervnc-standalone-server
+  - tigervnc-common
+
+run_services:
+  - vnc
+  - ssh
+
+### END DBK

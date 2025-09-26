@@ -105,3 +105,22 @@ Please note the accessibility of the macvlans when they are configured on the sa
 - NetAlertX does not detect the macvlan container when it is running on the same computer.
 - NetAlertX recognizes the macvlan container when it is running on a different computer.
 
+## Network
+
+* /16   65536
+* /17   32768
+* /18   16384
+* /19   8192
+* /20   4096
+* /21   2048
+* /22   1024
+* /23   512
+* /24   256
+* /25   128
+* /26   64
+* /27   32
+* /28   16
+* /29   8
+* /30   4
+* /31   2
+* /32   1

@@ -4,9 +4,6 @@
 
 install_network_interface: false
 
-configure_networking:
-   management: netplan # netplan, dhcpd, NetworkManager
-
 install_roles:
   automount:
     - Projects

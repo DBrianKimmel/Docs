@@ -59,7 +59,7 @@ Edit the configuration file wg0.conf
     AllowedIPs = 10.13.0.0/24
 
 [Peer]
-    # deb-01.pinkpoppy.net
+    # deb-21.pinkpoppy.net
     PublicKey  = H+tgZruATwww29GIhd/RaE8oDpvMiJzupCCEBy/ivBY=
     Endpoint   = 172.16.23.151:51820
     AllowedIPs = 10.13.0.0/24

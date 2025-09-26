@@ -1,0 +1,10 @@
+# Name:     host_vars  dhcp-11.yaml
+# Updated:  2025-09-18
+
+# This contains a suite of containers to provide a highly available and synced dns service.
+---
+
+configure_networking:
+  dhcp_server: kea
+
+### END DBK

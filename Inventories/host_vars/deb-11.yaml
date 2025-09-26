@@ -1,0 +1,26 @@
+# Name:     host_vars  deb-11.yaml
+# Updated:  2025-09-03
+# Debian-13 Trixie
+---
+
+configure_networking:
+  management: systemd
+  resolver: systemd  #  systemd, resolvconf, tailscale, file
+
+install_roles:
+  automount:
+    - NetBackup
+  docker:
+    - swarm
+    - kea
+    # - certificates
+    # - reverse_proxy
+  snmp:
+    location: VM in proxy-01
+    community: pinkpoppy
+
+wireguard_config:
+  role: secondary  # secondary, none
+  network: 10.12.14.21/24
+
+### END DBK

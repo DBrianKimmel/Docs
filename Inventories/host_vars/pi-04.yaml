@@ -1,5 +1,5 @@
-# Name:     pi-04.yaml
-# Updated:  2025-03-08
+# Name:     host_vars  pi-04.yaml
+# Updated:  2025-08-13
 
 # This computer has a custom built hat to control the Drip Irrigation system.
 # It is mounted along with some associated equipment on the wall in the garage.
@@ -52,8 +52,11 @@ wireguard_config:
   role: secondary  # secondary, none
   network: 10.12.14.22/24
 
+configure_networking:
+  management: netplan #  netplan, dhcpd, NetworkManager
+  resolver: systemd #  systemd, resolvconf, tailscale, file
+
 install_roles:
-  docker:
   snmp:
     location: Garage, Irrigation Panel
     community: pinkpoppy

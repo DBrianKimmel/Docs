@@ -1,5 +1,5 @@
 # Name:     ubuntu-02.yaml
-# Updated:  2025-02-13
+# Updated:  2025-08-29
 
 # Type          VM
 # System        Running on Proxy-02
@@ -12,10 +12,6 @@ configure_networking:
   resolver: systemd
 
 install_roles:
-  docker:
-    - run-homeassistant.sh
-    - run-mqtt.sh
-    #   - run-traefik.sh
   snmp:
     location: Somewhere
     community: pinkpoppy

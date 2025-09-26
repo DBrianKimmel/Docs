@@ -1,10 +1,14 @@
 # Name:     ubuntu-05.yaml
-# Updated:  2024-04-05
+# Updated:  2025-08-29
 ---
 
+configure_networking:
+  management: netplan #  netplan, dhcpd, NetworkManager
+  resolver: systemd #  systemd, resolvconf, tailscale, file
+
 install_roles:
-  snmp:
-    location: Somewhere
-    community: pinkpoppy
+  # snmp:
+  #   location: Somewhere
+  #   community: pinkpoppy
 
 ### END DBK

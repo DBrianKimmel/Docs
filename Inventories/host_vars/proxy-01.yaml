@@ -1,21 +1,31 @@
-# Name:     proxy-01.yaml
-# Updated:  2024-11-10
+# Name:     host_vars  proxy-01.yaml
+# Updated:  2025-08-13
 ---
+
+configure_networking:
+  management: netplan #  netplan, dhcpd, NetworkManager
+  resolver: systemd #  systemd, resolvconf, tailscale, file
 
 install_roles:
   automount:
     - Adult
     - Documents
+    - Iso
     - Music
-    - NetBackup
+    - Pictures
     - Projects
+    - Samba
+    - Srv
+    - Vcs
+    - Virtual
   desktop:
   developer:
+    ansible:
     code:
   reboot:
     schedule: "* 2099-1-1 0:0:0"
   snmp:
-    location: Proxy-01 Office
+    location: Proxy-01 Office Desktop
     community: pinkpoppy
 
 install_network_interface: false

@@ -1,14 +1,21 @@
-# Name:     host_vars  deb-01.yaml
-# Updated:  2025-07-03
+# Name:     host_vars  deb-21.yaml
+# Updated:  2025-08-13
 ---
+
+configure_networking:
+  management: netplan #  netplan, dhcpd, NetworkManager
+  resolver: systemd #  systemd, resolvconf, tailscale, file
 
 install_roles:
   automount:
-  - NetBackup
-  - Projects
+    - NetBackup
+    - Projects
   docker:
+    - swarm
+    - kea
     # - certificates
     # - reverse_proxy
+    - mqtt
     - zabbix_server
     - zabbix_web
     - zabbix_adminer

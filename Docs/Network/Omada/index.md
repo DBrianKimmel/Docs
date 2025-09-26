@@ -15,6 +15,17 @@ Internet traffic will come in over the wire or, perhaps in the future, the fiber
 From the modem it will then go to the wan port(s) on the router.
 The router does its routing to and the traffic flows to one or more of the LAN ports from where it goes to the switches.
 
+# Discovery
+
+On proxy-01  run
+
+```bash
+/```
+
+the address is the controllers address 10.87.0.2 and the username and password are the default admin/admin.
+
+Once this is done, the device should show a status of "pending".
+
 ## Controller
 
 While the controller is not in the traffic flow, it does set up and control the router and switches.

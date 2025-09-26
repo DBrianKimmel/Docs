@@ -1,5 +1,5 @@
 # Name:     host_vars  aaa-sample.yaml
-# Updated:  2025-05-07
+# Updated:  2025-08-13
 
 # Type          Computer or VM
 # System        Raspberry Pi 3 Model B Rev 1.2
@@ -16,19 +16,23 @@ extra_packages:
 features:
   - waveshare_poe_hat
 
+configure_networking:
+  management: netplan #  netplan, dhcpd, NetworkManager
+  resolver: systemd #  systemd, resolvconf, tailscale, file
+
 install_roles:
   automount:
-    Adult:
-    Documents:
-    Iso:
-    Music:
-    NetBackup:
-    Pictures:
-    Projects:
-    Samba:
-    Srv:
-    Vcs:
-    Tosh-4T-01:  # Portable 4T usb disk drive
+    - Adult:
+    - Documents:
+    - Iso:
+    - Music:
+    - NetBackup:
+    - Pictures:
+    - Projects:
+    - Samba:
+    - Srv:
+    - Vcs:
+    - Tosh-4T-01:  # Portable 4T usb disk drive
   browser:
     chrome:
     firefox:

@@ -1,33 +1,63 @@
 # Name:    TopLevel  Inventories  hosts.yaml
-# Updated: 2025-02-24
+# Updated: 2025-09-25
 ---
 
 all:  # keys must be unique, i.e. only one 'hosts' per group
     hosts:  # Global
 
+ # ## Individual hosts
         a-dummy:
-            ansible_host: 10.87.0.1
+            ansible_host: 10.87.0.254
 
-        deb-01:         # 02:00:00:01:09:01
-            ansible_host: 10.87.1.71
-        deb-02:         # 02:00:00:01:09:02
-            ansible_host: 10.87.1.72
-        deb-03:         # 02:00:00:01:09:03
-            ansible_host: 10.87.1.73
-        deb-04:         # 02:00:00:01:09:04
-            ansible_host: 10.87.1.74
-        deb-05:         # 02:00:00:01:09:05
-            ansible_host: 10.87.1.75
-        devel-01:       # 02:00:00:01:09:07
-            ansible_host: 10.87.1.77
-        devel-11:       # 02:00:00:02:09:07
-            ansible_host: 10.87.1.78
+# Deb-1x are in Proxy-01
+        deb-11:         # 02:00:00:21:10:00
+            ansible_host: deb-11
+        deb-12:         # 02:00:00:21:20:00
+            ansible_host: deb-12
 
+# Deb-2x are in Proxy-02
+        deb-21:         # 02:00:00:21:10:00
+            ansible_host: deb-21
+        deb-22:         # 02:00:00:21:20:00
+            ansible_host: deb-22
+        deb-23:         # 02:00:00:21:30:00
+            ansible_host: deb-23
+        deb-24:         # 02:00:00:21:40:00
+            ansible_host: deb-24
+        deb-25:         # 02:00:00:21:50:00
+            ansible_host: deb-25
+        deb-26:         # 02:00:00:21:60:00
+            ansible_host: deb-26
+
+# Devel
+        devel-21:
+            ansible_host: devel-21
+        devel-11:
+            ansible_host: devel-11
+
+
+# These are the dhcp servers for the pinkpoppy.net network.
+# They are generally lxc containers in various proxmox nodes.
+        dhcp-01:
+            ansible_host: 10.87.2.65
+        dhcp-11:
+            ansible_host: 10.87.2.66
+        dhcp-21:
+            ansible_host: 10.87.2.67
+
+# These are the DNS servers (Pi-Hole)
+        dns-01:
+            ansible_host: 10.87.2.69
         dns-02:
-            ansible-host: 10.87.1.212
+            ansible_host: 10.87.2.71
 
-        dock-m:         # 02:00:00:aa:22:01
+# These must be a computer or VM that is running a docker engine.
+        dock-sm-1:
             ansible_host: 10.87.3.129
+        dock-sm-2:
+            ansible_host: 10.87.3.130
+        dock-sm-3:
+            ansible_host: 173.230.139.213  # on Linode
 
         km-01:
             ansible_host: 10.87.32.32
@@ -50,62 +80,61 @@ all:  # keys must be unique, i.e. only one 'hosts' per group
             eth_mac: 02:00:00:30:01:03
 
         lap-2023:
-            ansible_host: 10.87.1.81
+            ansible_host: 10.87.0.65
         lap-gar_01:
-            ansible_host: 10.87.1.82  # WiFi x
+            ansible_host: 10.87.0.66  # WiFi x
         lap-zbook:
-            ansible_host: 10.87.1.83
+            ansible_host: 10.87.0.67
 
         linode-01:
             ansible_host: 173.230.139.213
 
         nas-01:
-            ansible_host: 10.87.1.90
-        nas-01A:
-            ansible_host: 10.87.1.91
+            ansible_host: 10.87.0.161  # (A)
+            # ansible_host: 10.87.0.162  # (B)
 
-        # pi-01:
-        #     ansible_host: 10.87.1.41  # (E)
-        #     # ansible_host: 10.87.2.41  # (W)
+        pi-01:
+            ansible_host: pi-01  # (E)
+            # ansible_host: 10.87.2.41  # (W)
         pi-02:
-            ansible_host: 10.87.1.42  # (E)
+            ansible_host: pi-02  # (E)
             # ansible_host: 10.87.2.42  # (W)
         pi-03:
-            ansible_host: 10.87.1.43  # (E)  B8:27:EB:A0:03:CF
+            ansible_host: pi-03  # (E)  B8:27:EB:A0:03:CF
             # ansible_host: 10.87.2.43  # (W)  b8:27:eb:f5:56:9a
         pi-04:
-            ansible_host: 10.87.1.44  # (E)  E4:5F:01:03:2B:7A
+            ansible_host: pi-04  # (E)  E4:5F:01:03:2B:7A
             # ansible_host: 10.87.2.44  # (W)
         pi-05:
-            ansible_host: 10.87.1.45
+            ansible_host: pi-05
         pi-06:
-            ansible_host: 10.87.1.46
+            ansible_host: pi-06
         pi-07:
-            ansible_host: 10.87.1.47
+            ansible_host: pi-07
         pi-08:
-            ansible_host: 10.87.1.48  # (E)
+            ansible_host: pi-08  # (E)
             # ansible_host: 10.87.3.202  # (W)
         pi-09:
-            ansible_host: 10.87.1.49 # (E)  dc:a6:32:37:33:bc
+            ansible_host: pi-09 # (E)  dc:a6:32:37:33:bc
             # ansible_host: 10.87.2.49 # (W)  dc:a6:32:37:33:c0
         pi-10:
-            ansible_host: 10.87.1.50
-        # pi-11:
-        #     ansible_host: 10.87.1.51
-        #     # ansible_host: 10.87.20.43
+            ansible_host: pi-10
+        pi-11:
+            ansible_host: 10.87.1.51
+            # ansible_host: 10.87.20.43
         pi-12:
             # ansible_host: 10.87.3.199  # (E)  B8:27:EB:E0:A4:57
-            ansible_host: 10.87.1.52    # (W)  B8:27:EB:B5:F1:02
+            ansible_host: pi-12-w    # (W)  B8:27:EB:B5:F1:02
         pi-13:
-            ansible_host: 10.87.1.53  # (E)
+            ansible_host: pi-13  # (E)
             # ansible_host: 10.87.2.53  # (W)
         pi-14:
-            ansible_host: 10.87.1.54
+            ansible_host: pi-14
         pi-15:
-            ansible_host: 10.87.1.55  # (E)
+            ansible_host: pi-15  # (E)
             # ansible_host: 10.87.20.47  # (W)
         pi-16:
-            ansible_host: 10.87.1.56  # (E)
+            ansible_host: pi-16  # (E)
             # ansible_host: 10.87.2.56  # (W)
         pi-17:
             ansible_host: 10.87.1.57
@@ -121,37 +150,28 @@ all:  # keys must be unique, i.e. only one 'hosts' per group
             ansible_host: 10.87.1.203
 
         proxy-01:
-            ansible_host: root@10.87.1.4
+            ansible_host: root@10.87.1.17
             ansible_user: root
         proxy-02:
-            ansible_host: root@10.87.1.5
+            ansible_host: root@10.87.1.18
             ansible_user: root
 
         suse-01:
             ansible_host: 10.87.2.61
 
         ubuntu-01:
-            ansible_host: 10.87.1.61
+            ansible_host: 10.87.2.121
         ubuntu-02:
-            ansible_host: 10.87.1.62
+            ansible_host: 10.87.2.122
         ubuntu-03:
-            ansible_host: 10.87.1.63
+            ansible_host: 10.87.2.123
         ubuntu-04:
-            ansible_host: 10.87.1.64
+            ansible_host: 10.87.2.124
         ubuntu-05:
-            ansible_host: 10.87.1.65
+            ansible_host: 10.87.2.125
         ubuntu-06:
-            ansible_host: 10.87.1.66
+            ansible_host: 10.87.2.126
 
-        ubuntu-serv-01:
-            ansible_host: 10.87.2.11
-        ubuntu-serv-02:
-            ansible_host: 10.87.2.12
-        ubuntu-serv-03:
-            ansible_host: 10.87.2.13
-        ubuntu-serv-04:
-            ansible_host: 10.87.2.14
-#
     vars:  # Global
         group_all_var: value
         ansible_user: briank
@@ -160,7 +180,8 @@ all:  # keys must be unique, i.e. only one 'hosts' per group
 
     children:   # key order does not matter, indentation does
 
-        aaa_group:
+# ## Groups of similar hostnames
+        aaa_example_group:
             # hosts:
             vars:
                 aaa_var:  aaa
@@ -175,6 +196,8 @@ all:  # keys must be unique, i.e. only one 'hosts' per group
                                 pi-06:
                             vars:
                                 ccc_var:  ccc
+                            # children:
+                                # zzz_group:
 
         kubernetes_group:
             # hosts:
@@ -199,37 +222,38 @@ all:  # keys must be unique, i.e. only one 'hosts' per group
                                 kw-01:
                                 kw-02:
 
+# ### This is a special group that is all hosts that we want to deal with.
         all_group:
             children:
 
                 deb_group:
                     hosts:
-                        deb-01:
-                        deb-02:
-                        deb-03:
+                        deb-11:
+                        deb-12:
+                        deb-21:
+                        deb-22:
+                        deb-23:
+                        deb-24:
+                        deb-25:
+                        deb-26:
 
                 development_group:
                     hosts:
-                        devel-01:
+                        devel-21:
                         devel-11:
                         lap-2023:
-                        lap-gar-01:
+                        # lap-gar-01:
+                        # lap-zbook:
                         proxy-01:
 
-                docker_repo_group:
-                    hosts:
-                        devel-01:
-                        devel-11:
-
                 docker_swarm_group:
-                    hosts:
-                        dock-m:
-                        deb-01:
+                     hosts:
+                         dock-sm-1:
 
                 laptop_group:
                     hosts:
                         lap-2023:
-                        lap-gar-01:
+                        # lap-gar-01:
                         # lap-zbook:
 
                 lxc_group:
@@ -242,12 +266,12 @@ all:  # keys must be unique, i.e. only one 'hosts' per group
 
                 mpd_client_group:
                     hosts:
-                        deb-02:
+                        deb-22:
 
                 pi_group:
                     hosts:
                         pi-01:
-                        # pi-02:
+                        pi-02:
                         pi-03:
                         pi-04:
                         # pi-05:
@@ -259,7 +283,7 @@ all:  # keys must be unique, i.e. only one 'hosts' per group
                         # pi-11:
                         pi-12:
                         pi-13:
-                        # pi-14:
+                        pi-14:
                         pi-15:
                         pi-16:
                         # pi-17:
@@ -268,16 +292,16 @@ all:  # keys must be unique, i.e. only one 'hosts' per group
 
                 printer_group: # 3D and paper printer utilities
                     hosts:
-                        deb-03:
+                        deb-23:
 
                 proxy_node_group:
                     hosts:
                         proxy-01:
                         proxy-02:
 
-                suse_group:
-                    hosts:
-                        suse-01:
+                # suse_group:
+                #     hosts:
+                #         suse-01:
 
                 ubuntu_group:
                     hosts:
@@ -288,66 +312,66 @@ all:  # keys must be unique, i.e. only one 'hosts' per group
                         ubuntu-05:
                         ubuntu-06:
 
-                ubuntu_serv_group:
-                    hosts:
-                        ubuntu-serv-01:
-                        ubuntu-serv-02:
-                        ubuntu-serv-03:
-                        ubuntu-serv-04:
-
-# Functional groups
+ # ## Functional groups
         certificates_group:
             hosts:
-                deb-01:
+                deb-21:
 
         dashboard_group:
             hosts:
-                ubuntu-06:
-                # ubuntu-serv-01:
+                deb-21:
+                # ubuntu-06:
 
         database_group:
             hosts:
-                ubuntu-01:
+                deb-21:
+                # ubuntu-01:
 
         ddns_group:
             hosts:
-                ubuntu-01:
+                deb-21:
+                # ubuntu-01:
 
-        # dns_host_group:
-        #     hosts:
-        #         dns-01:
+        dhcp_group:
+            hosts:
+                deb-11:
+                deb-21:
 
         gitlab_group:
             hosts:
-                ubuntu-03:
+                deb-23:
+                # ubuntu-03:
 
         guacamole_group:
             hosts:
-                ubuntu-03:
+                deb-23:
+                # ubuntu-03:
 
         homeassistant_group:
             hosts:
-                ubuntu-02:
-                ubuntu-serv-01:
+                deb-22:
+                # ubuntu-06:
 
-        # laptop_group:
-        #     hosts:
-        #         lap-2023:
-        #         lap-zbook:
-        #         lap-gar_01:
+        laptop_group:
+            hosts:
+                lap-2023:
+                # lap-zbook:
+                # lap-gar_01:
 
         mqtt_host_group:
             hosts:
-                ubuntu-02:
-                ubuntu-serv-01:
+                deb-21:
+                deb-11:
+                # ubuntu-02:
 
         music_group:
             hosts:
-                x
+                pi-07:
 
         netbox_group:
             hosts:
-                ubuntu-04:
+                deb-22:
+                # ubuntu-04:
 
         octoprint_group:
             hosts:
@@ -355,55 +379,53 @@ all:  # keys must be unique, i.e. only one 'hosts' per group
 
         pihole_group:
             hosts:
-                ubuntu-02:
+                # ubuntu-02:
                 pi-hole-01:
 
-        portainer_master_group:
+        postgres_group:
             hosts:
-                ubuntu-01:
-
-        portainer_agent_group:
-            hosts:
-                ubuntu-02:
-                ubuntu-03:
-                #ubuntu-05:
+                deb-21:
 
         sdr_group:
             hosts:
                 pi-12:
                 pi-16:
 
-        ups_group:
-            # These are the computer or VM that control the UPS
+        surveilance_group:
             hosts:
-                ubuntu-serv-04:
+                deb-23:
+
+# These are the computer or VMs that control the UPS
+        ups_group:
+            hosts:
+                deb-11:
 
         website_group:
             hosts:
-                deb-01:
+                deb-21:
 
         wireguard_group:
             hosts:
-                devel-01:
+                devel-21:
                 devel-11:
-                deb-01:
+                deb-21:
                 linode-01:
                 pi-04:
 
-        xyz_sample_group:
-            hosts:
-                ubuntu-02:  # same host as above, additional group membership
-            vars:
-                group_last_var: value
+        # xyz_sample_group:
+        #     hosts:
+        #         ubuntu-02:  # same host as above, additional group membership
+        #     vars:
+        #         group_last_var: value
 
 
-        prox_01_vms_group:
-            children:
-                ubuntu_serv_vms:
+        # prox_01_vms_group:
+        #     children:
+        #         ubuntu_serv_vms:
 
-        prox_02_vms_group:
-            children:
-                ubuntu_vms:
-                deb_vms:
+        # prox_02_vms_group:
+        #     children:
+        #         ubuntu_vms:
+        #         deb_vms:
 
 ### END DBK

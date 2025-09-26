@@ -1,8 +1,12 @@
-# Name:     ubuntu-01.yaml
-# Updated:  2024-04-04
+# Name:     host_vars  ubuntu-01.yaml
+# Updated:  2025-08-29
 ---
 
 test_ubuntu01: super
+
+configure_networking:
+  management: netplan #  netplan, dhcpd, NetworkManager
+  resolver: systemd #  systemd, resolvconf, tailscale, file
 
 install_roles:
   automount:
@@ -10,9 +14,6 @@ install_roles:
     - NetBackup
     - Projects
     - Vcs
-  docker:
-    - run-postgres.sh
-    - run-certificates.sh
   snmp:
     location: Proxy-02
     community: pinkpoppy

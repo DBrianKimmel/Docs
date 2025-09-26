@@ -74,17 +74,3 @@ Runs Matter over Wi-Fi.
 
 * Matter Code: 1356-784-1167
 * MAC:  B8:3D:FB:60:76:FE
-
-## Table
-
-|Mfgr         |Product      |MatterCode    |MAC               |Location                  |X1|
-|:----------- |:------      |:---------    |:---------------- |:------------------------:|:-|
-|ThirdReality |Bridge MZ1   |1356-784-1167 |B8:3D:FB:60:76:FE |Office, Desk              |- |
-|Tapo         |Plug 125M    |3027-222-9285 |60:83:E7:05:8E:9B |Office, UPS, APC70 Output |- |
-|Tapo         |Switch S505  |3242-533-9402 |BC:07:1D:09:40:58 |Lanai Bathroom, Fan       |- |
-|Tapo         |Switch S505  |3072-414-6343 |BC:07:1D:09:44:0E |tba                       |- |
-|Tapo         |Switch HS200 |None          |A8:42:A1:0F:56:56 |Shed Light                |- |
-|Tapo         |Dimmer TS25  |0371-400-8688 |F0:09:0D:FE:BD:AF |Lanai Bathroom Light      |- |
-|Tapo         |Dimmer TS25  |3052-970-2647 |F0:09:0D:FE:C7:88 |Patio Lights              |- |
-|Tapo         |Dimmer TS25  |xxx           |yyy               |tba                       |- |
-|Tapo         |Dimmer TS25  |xxx           |yyy               |tba                       |- |

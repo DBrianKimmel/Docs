@@ -1,8 +1,17 @@
-# Name:     lap-2023.yaml
-# Updated:  2024-06-26
+# Name:     host_vars  lap-2023.yaml
+# Updated:  2025-08-13
 
 # The red H-P laptop.
 ---
+
+configure_networking:
+  management: netplan #  netplan, dhcpd, NetworkManager
+  resolver: systemd #  systemd, resolvconf, tailscale, file
+#   interfaces:
+#     - ethernet: eth0
+#     - wifi: wifi0
+# install_network_interface: false
+
 
 install_roles:
   automount:
@@ -18,21 +27,13 @@ install_roles:
     - Vcs
   desktop:
   developer:
+    ansible:
     code:
   reboot:
     schedule: "* 2099-1-1 0:0:0"
   snmp:
     location: With Brian
     community: pinkpoppy
-
-install_network_interface: false
-
-configure_networking:
-  management: netplan
-  resolver: systemd
-#   interfaces:
-#     - ethernet: eth0
-#     - wifi: wifi0
 
 extra_packages:
   - tree

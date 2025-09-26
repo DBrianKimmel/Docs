@@ -1,5 +1,5 @@
-# Name:     pi-07.yaml
-# Updated:  2025-05-07
+# Name:     host_vars  pi-07.yaml
+# Updated:  2025-08-13
 
 # description: ARMv7 Processor rev 4 (v7l)
 # product: Raspberry Pi 3 Model B Rev 1.2
@@ -9,8 +9,11 @@
 # Audio output port is connected to the Onkyo receiver xxx jack
 ---
 
+configure_networking:
+  management: netplan #  netplan, dhcpd, NetworkManager
+  resolver: systemd #  systemd, resolvconf, tailscale, file
+
 install_roles:
-  docker:
   music:
     role: mpd
     mpd_output: alsa

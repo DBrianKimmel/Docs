@@ -5,6 +5,7 @@
 
 install_roles:
   docker:
+    - swarm
 
 wireguard_config:
   role: secondary  # secondary, none

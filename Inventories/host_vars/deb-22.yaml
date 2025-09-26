@@ -1,0 +1,22 @@
+# Name:     host_vars  deb-22.yaml
+# Updated:  2025-08-29
+#
+# Trixie - Debian-13.0
+---
+
+configure_networking:
+  management: systemd-network  #  netplan, dhcpd, NetworkManager
+  resolver: systemd #  systemd, resolvconf, tailscale, file
+
+install_roles:
+  automount:
+    - NetBackup
+    - Projects
+  docker:
+    - rompr  # Web based mpd client (Music Player)
+  snmp:
+    location: VM in proxy-02
+    community: pinkpoppy
+  tailscale:
+
+### END DBK

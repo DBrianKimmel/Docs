@@ -9,8 +9,9 @@
 ---
 
 configure_networking:
-  management: netplan #  netplan, dhcpd, NetworkManager
-  resolver: systemd #  systemd, resolvconf, tailscale, file
+  interfaces: ens18
+  management: netplan  #  netplan, dhcpd, NetworkManager
+  resolver: systemd  #  systemd, resolvconf, tailscale, file
 
 install_roles:
   automount:

@@ -1,0 +1,11 @@
+# Name:     host_vars  dock-sm-1.yaml
+# Updated:  2025-09-15
+# Docker swarm manager node 1
+---
+
+install_roles:
+  snmp:
+    location: Somewhere
+    community: pinkpoppy
+
+### END DBK

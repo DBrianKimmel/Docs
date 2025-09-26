@@ -21,7 +21,7 @@ The Matter and/or Thread device codes are listed in this document.
 
 Tapo is a brand of Tp-Link
 
-### Mini Smart Wi-Fi Plug P125M
+### Mini Smart Wi-Fi Plug TP125M
 
 Runs matter over Wi-Fi
 
@@ -72,14 +72,18 @@ Runs Matter over Wi-Fi
 
 ## Table
 
-|Mfgr|Product|MatterCode|MAC|Location|X1|
-|:---|:------|:---------|:--|:------:|:-|
-|ThirdReality|Bridge MZ1|1356-784-1167|B8:3D:FB:60:76:FE|Office, Desk|-|
-|Tapo|Plug 125M|3027-222-9285|60:83:E7:05:8E:9B|Office, UPS, APC70 Output|-|
-|Tapo|Switch S505|3242-533-9402|BC:07:1D:09:40:58|Lanai Bathroom, Fan|-|
-|Tapo|Switch S505|3072-414-6343|BC:07:1D:09:44:0E|tba|-|
-|Tapo|Switch HS200|None|A8:42:A1:0F:56:56|Shed Light|-|
-|Tapo|Dimmer TS25|0371-400-8688|F0:09:0D:FE:BD:AF|Lanai Bathroom Light|-|
-|Tapo|Dimmer TS25|xxx|yyy|tba|-|
-|Tapo|Dimmer TS25|xxx|yyy|tba|-|
-|Tapo|Dimmer TS25|xxx|yyy|tba|-|
+| Mfgr         | Product      | MatterCode    | MAC               | Location                    | IPv4        | Dns Name | Apps            |
+| :----------- | :----------- | :------------ | :---------------- | :-------------------------- | :---------- | :------- | :-----          |
+| ThirdReality | Bridge MZ1   | 1356-784-1167 | B8:3D:FB:60:76:FE | Office, Desk                | -           | -        | -               |
+| Tapo         | Plug TP125M  | 3027-222-9285 | 60:83:E7:05:8E:9B | Office, UPS, APC70 Output   | -           | -        | -               |
+| Tapo         | Switch S505  | 3242-533-9402 | BC:07:1D:09:40:58 | Lanai Bathroom, Fan         | -           | -        | Alexa, HA, Tapo |
+| Tapo         | Switch S505  | 3072-414-6343 | BC:07:1D:09:44:0E | tba                         | -           | -        | -               |
+| Tapo         | Switch HS200 | None          | A8:42:A1:0F:56:56 | Shed Light                  | -           | -        | Alexa, HA, Tapo |
+| Tapo         | Dimmer TS25  | 0371-400-8688 | F0:09:0D:FE:BD:AF | Lanai Bathroom Light        | -           | -        | Alexa, HA, Tapo |
+| Tapo         | Dimmer TS25  | 3052-970-2647 | FO:09:0D:FE:C7:88 | Patio Lights                | 10.87.4.xxx | -        | Alexa, HA       |
+| Tapo         | Dimmer TS25  | xxx           | yyy               | tba                         | -           | -        | -               |
+| Tapo         | Dimmer TS25  | xxx           | yyy               | tba                         | -           | -        | -               |
+| Tapo         | Plug TP125M  | 2188-172-0951 | 98:BA:5F:61:FB:4F | Garage, Irrigation, Sw-11   | 10.87.4.71  | plug-11  | Alexa, HA, Tapo |
+| Tapo         | Plug TP125M  | 3412-982-5942 | 98:BA:5F:62:08:F1 | Office                      | 10.87.4.72  | plug-12  | Alexa, HA, Tapo |
+| Tapo         | Plug TP125M  | 2627-583-7688 | 98:BA:5F:62:09:81 | Games Room Lamp             | 10.87.4.73  | plug-13  | Alexa, HA, Tapo |
+| Tapo         | Plug TP125M  | 3152-183-5811 | 98:BA:5F:61:FB:C2 | Music Room Lamp             | 10.87.4.74  | plug-14  | Alexa, HA, Tapo |

@@ -61,7 +61,5 @@ install_roles:
   snmp:
     location: Office, Desktop
     community: pinkpoppy
-  docker:
-    #
 
 ### END DBK
