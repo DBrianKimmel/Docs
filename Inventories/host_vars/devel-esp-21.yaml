@@ -1,0 +1,16 @@
+# Name:     host_vars  devel-esp-21.yaml
+# Updated:  2025-10-03
+
+# Type          VM
+---
+
+install_roles:
+  automount:
+  developer:
+    ansible:
+    code:
+    espressif:
+      idf:
+      toolchain:
+
+### END DBK

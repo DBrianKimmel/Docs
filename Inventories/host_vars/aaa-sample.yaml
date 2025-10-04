@@ -17,22 +17,23 @@ features:
   - waveshare_poe_hat
 
 configure_networking:
-  management: netplan #  netplan, dhcpd, NetworkManager
+  management: netplan #  netplan, dhcpd, NetworkManager, systemd
   resolver: systemd #  systemd, resolvconf, tailscale, file
 
 install_roles:
   automount:
-    - Adult:
-    - Documents:
-    - Iso:
-    - Music:
-    - NetBackup:
-    - Pictures:
-    - Projects:
-    - Samba:
-    - Srv:
-    - Vcs:
-    - Tosh-4T-01:  # Portable 4T usb disk drive
+    Adult:
+    Documents:
+    Iso:
+    Music:
+    NetBackup:
+    Pictures:
+    Projects:
+    Samba:
+    Srv:
+    Vcs:
+    Tosh-4T-01:    # Portable 4T usb disk drive
+    LocalStore:
   browser:
     chrome:
     firefox:
@@ -60,11 +61,11 @@ install_roles:
   snmp:
     location: Somewhere cool
     community: community-name
-  tailscale:  # Install tailscale on this node
-    - keys_expire: false
-    - ssh: true
-    - subnet_router: true
-    - tags: server
+  tailscale:
+    keys_expire: false
+    ssh: true
+    subnet_router: true
+    tags: server
   vnc:
     tigervnc:
   zabbix:
@@ -79,8 +80,8 @@ manage_network:
   resolver: systemd       # systemd, resolvconf, avahi, tailscale, file
 
 run_services:
-  - vnc
-  - ssh
+  vnc:
+  ssh:
 
 # reboot: weekly # daily, weekly, monthly, yearly
 

@@ -5,6 +5,7 @@
 
 * [DHCP Table](../../BasicAdmin/AutoUpdate/Code/playbooks/roles/35-dns-resolver/templates/dhcpd.conf)
 * [Matter Codes](../../MatterThread/Docs/MatterCodes.md)
+* [Pi-Hole reservations](../../BasicAdmin/AutoUpdate/Code/playbooks/roles/35-dns-resolver/templates/pi-reservations.txt)
 
 ## 10.87.0.0/20  0.0 - 15.z                 = 4096 addresses
 
@@ -220,24 +221,26 @@ nas-r-02 is also remote.
 .72     dns-12          02:00:00:21:23:00
 
 .80     Suse-01         02:00:00:01:21:01
-.81     deb-11          02:00:00:21:10:00
-.82     deb-12          02:00:00:21:20:00
-.83     deb-13          02:00:00:21:30:00
-.84     deb-14          02:00:00:21:40:00
-.85     deb-15          02:00:00:21:50:00
-.86     deb-16          02:00:00;21:60:00
-.87     devel-11        02:00:00:21:11:00
-.88     devel-12        02:00:00:21:21:00
+.81     deb-11          02:00:00:11:10:00
+.82     deb-12          02:00:00:11:20:00
+.83     deb-13          02:00:00:11:30:00
+.84     deb-14          02:00:00:11:40:00
+.85     deb-15          02:00:00:11:50:00
+.86     deb-16          02:00:00;11:60:00
+.87     devel-11        02:00:00:11:11:00
+.88     devel-12        02:00:00:11:21:00
+.89     devel-esp-11    02:00:00:11:17:00
 
     .2.96 - .2.127/27   Proxy-02 Ethernet (ens18)
-.97     deb-21          02:00:00:11:10:00
-.98     deb-22          02:00:00:11:20:00
-.99     deb-23          02:00:00:11:30:00
-.100    deb-24          02:00:00:11:40:00
-.101    deb-25          02:00:00:11:50:00
+.97     deb-21          02:00:00:21:10:00
+.98     deb-22          02:00:00:21:20:00
+.99     deb-23          02:00:00:21:30:00
+.100    deb-24          02:00:00:21:40:00
+.101    deb-25          02:00:00:21:50:00
 .102    deb-26          02:00:00:21:60:00
-.109    devel-01        02:00:00:11:11:00
-.110    devel-02        02:00:00:11:21:00
+.109    devel-11        02:00:00:21:11:00
+.110    devel-12        02:00:00:21:21:00
+.111    devel-esp-11    02:00:00:21:17:00
 .121    ubuntu-01       02:00:00:11:16:00
 .122    ubuntu-02       02:00:00:11:26:00
 .123    ubuntu-03       02:00:00:11:36:00
@@ -310,9 +313,9 @@ nas-r-02 is also remote.
 .37     Echo-Dot-05     B0:FC:0D:C7:F4:E5   Serial: G090LF11809505EJ    05 Garage
 .38     Echo-Dot-06     20:BE:B8:E5:53:EA   Serial: G8G22H0843720C1G    06 Office
 .39     Echo-Dot-07     80:FC:0D:45:75:A0   Serial: G090LF11809505KL    07 Garage
-.yy     Echo  Offline   50:F5:DA:3B:8A:81   Serial: G090L9096456100V    PP LR
+.yy     Echo  Offline   50:F5:DA:3B:8A:81  6D:E2:49 Serial: G090L9096456100V    PP LR
 .41     Echo-Show-01    20:BE:B8:74:E9:46   Serial: G6G2R4135065002D    Kitchen/Office
-
+.62     kindle-01       B0:CF:CB:97:18:CB   Serial: G092AQ05330602BM    Marcia's Kindle
     .3.64 - .3.95/27  Services (load Balanced)
 .65     vaultwarden-01  02:02:02:9A:3C:1E   lxc-803
 .66
@@ -347,8 +350,6 @@ nas-r-02 is also remote.
 .3.228  deb-14
 .3.229  deb-15
 .3.233  deb-19
-.3.234  devel-01        02:00:00:B1:02:01
-.3.235  devel-11        02:00:00:A1:AB:11
 
 ### 10.87.4.xxx/22  .4.z - .7.z
 

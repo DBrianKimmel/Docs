@@ -30,11 +30,14 @@ all:  # keys must be unique, i.e. only one 'hosts' per group
             ansible_host: deb-26
 
 # Devel
-        devel-21:
-            ansible_host: devel-21
         devel-11:
             ansible_host: devel-11
-
+        devel-21:
+            ansible_host: devel-21
+        devel-esp-11:
+            ansible_host: 10.87.2.89
+        devel-esp-21:
+            ansible_host: 10.87.2.111
 
 # These are the dhcp servers for the pinkpoppy.net network.
 # They are generally lxc containers in various proxmox nodes.

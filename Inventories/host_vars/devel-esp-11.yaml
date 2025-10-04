@@ -1,0 +1,15 @@
+# Name:     host_vars  devel-esp-11.yaml
+# Updated:  2025-10-03
+
+# Type          VM
+---
+
+install_roles:
+  developer:
+    ansible:
+    code:
+    espressif:
+      idf:
+      toolchain:
+
+### END DBK

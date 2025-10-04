@@ -21,6 +21,7 @@ install_roles:
     code:
     espressif:
       idf:
+      toolchain:
   snmp:
     location: VM in proxy-02
     community: pinkpoppy

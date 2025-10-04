@@ -4,6 +4,18 @@
 
 This is a dynamic list of projects that I want to work on/do.
 
+## Done
+
+These projects are functional and only need to be reinstalled when things change.
+
+* [AutoUpdate](../BasicAdmin/AutoUpdate/Code/playbooks/playbook-create.yaml)
+* [Frigate](../Containers/Homelab/SmartHouse/Security/Cameras/Frigate/Code/playbooks/playbook-create.yaml)
+* [HomeAssistant](../Containers/Homelab/SmartHouse/HomeAssistant/Code/playbooks/playbook-create.yaml)
+* [Homepage](../Containers/Homelab/Services/Dashboards/Homepage/Code/playbooks/playbook-create.yaml)
+* [Mqtt](../Containers/Homelab/Services/Mqtt/Code/playbooks/playbook-create.yaml)
+* [Postgres](../Containers/Homelab/Services/Databases/Postgres/Code/playbooks/playbook-create.yaml)
+* [Rompr](../Containers/Homelab/Entertainment/Music/Controllers/Rompr/Code/playbooks/playbook-create.yaml)
+
 ## To Do
 
 * [Docker install routines]() Fix and remove tests for presence.
